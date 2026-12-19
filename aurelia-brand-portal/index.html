@@ -20,10 +20,10 @@
 <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
 <link rel="manifest" href="assets/favicon/site.webmanifest">
-<link rel="preload" href="assets/web/fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/web/fonts/dmsans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/schriften/web/italiana.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/schriften/web/dmsans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/portal.css">
-<script>(function(){try{var t=localStorage.getItem('aurelia-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('aurelia-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <script src="js/portal.js" defer></script>
 </head>
 <body>
@@ -41,7 +41,7 @@
     </div>
   <button type="button" class="menu-btn" aria-expanded="false" aria-controls="sidebar"><span data-i18n="meta.menu">Menü</span></button>
 </header>
-<aside class="sidebar" id="sidebar" aria-label="Navigation">
+<aside class="sidebar" id="sidebar" aria-label="Navigation" data-i18n-attr="aria-label:meta.nav_label">
   <a class="side-logo" href="#intro"><svg class="sb-logo" viewBox="0 0 493.70 236.30" role="img" aria-label="Aurelia Beauty"><use href="#lg-s"/></svg></a>
   <nav><ol class="nav"><li><a href="#intro" data-i18n="nav.intro">Einführung</a></li><li><a href="#logo" data-i18n="nav.logo">Logo</a></li><li><a href="#farben" data-i18n="nav.farben">Farben</a></li><li><a href="#typo" data-i18n="nav.typo">Typografie</a></li><li><a href="#bild" data-i18n="nav.bild">Bildsprache</a></li><li><a href="#ton" data-i18n="nav.ton">Tonalität</a></li><li><a href="#vorlagen" data-i18n="nav.vorlagen">Vorlagen</a></li><li><a href="#regeln" data-i18n="nav.regeln">Do&#x27;s &amp; Don&#x27;ts</a></li><li><a href="#downloads" data-i18n="nav.downloads">Downloads</a></li><li><a href="#kontakt" data-i18n="nav.kontakt">Kontakt</a></li></ol></nav>
   <p class="side-foot"><a href="mailto:dani@fairweb.ch">dani@fairweb.ch</a></p>
@@ -49,6 +49,11 @@
 <div class="scrim" hidden></div>
 <main id="main" tabindex="-1">
 <noscript><p class="note">Ohne JavaScript funktionieren Kopieren, Sprachwechsel und dunkle Ansicht nicht. Alle Downloads gehen trotzdem.</p></noscript>
+
+<details class="howto" id="howto" open>
+  <summary><span data-i18n="howto.title">So nutzt du dieses Portal</span></summary>
+  <ol class="howto-steps"><li><a class="howto-t" href="#logo" data-i18n="howto.s1_t">Logo</a><p data-i18n="howto.s1">Das Logo findest du unter «Logo»: PNG für Instagram und Bildschirm, SVG oder PDF für Druck und Grafik.</p></li><li><a class="howto-t" href="#farben" data-i18n="howto.s2_t">Farbe kopieren</a><p data-i18n="howto.s2">Unter «Farben» tippst du auf einen HEX-Wert, dann ist er kopiert und du fügst ihn in Canva oder Instagram ein.</p></li><li><a class="howto-t" href="#druckpaket" data-i18n="howto.s3_t">Druckerei</a><p data-i18n="howto.s3">Der Druckerei schickst du das Druckpaket aus «Downloads», eine ZIP-Datei mit allen Karten als PDF und dem Logo.</p></li></ol>
+</details>
 
 <section id="intro" class="section intro" aria-labelledby="intro-h">
   <div class="intro-grid">
@@ -64,13 +69,13 @@
     <div class="intro-panel"><svg class="intro-logo" viewBox="0 0 493.70 236.30" role="img" aria-label="Aurelia Beauty"><use href="#lg-s"/></svg></div>
   </div>
   <div class="who">
-    <h2 class="h3" data-i18n="intro.who_title">Für wen</h2>
+    <h2 class="label who-t" data-i18n="intro.who_title">Für wen</h2>
     <ul class="who-list">
       <li><h3 class="h4" data-i18n="intro.who_1_t">Natalija und das Team</h3><p data-i18n="intro.who_1">Für Posts, Aushänge, Karten und alles, was im Studio gedruckt wird.</p></li>
       <li><h3 class="h4" data-i18n="intro.who_2_t">Druckereien</h3><p data-i18n="intro.who_2">Druckfertige PDF mit 3 mm Beschnitt, CMYK und eingebetteten Schriften.</p></li>
       <li><h3 class="h4" data-i18n="intro.who_3_t">Grafik, Web und Partner</h3><p data-i18n="intro.who_3">Logo, Farben und Regeln in einem Link, damit Aurelia überall gleich aussieht.</p></li>
     </ul>
-    <p class="q"><span class="q-t" data-i18n="intro.q_title">Fragen zu den Dateien</span> <span data-i18n="intro.q_text">Fairweb betreut dieses Portal. Schreiben Sie an</span> <a href="mailto:dani@fairweb.ch">dani@fairweb.ch</a>. <span class="muted" data-i18n="intro.updated">Stand Dezember 2026</span></p>
+    <p class="q"><span class="q-t" data-i18n="intro.q_title">Fragen zu den Dateien</span> <span data-i18n="intro.q_text">Fairweb betreut dieses Portal. Schreib an</span> <a href="mailto:dani@fairweb.ch">dani@fairweb.ch</a>. <span class="muted" data-i18n="intro.updated">Stand Dezember 2026</span></p>
   </div>
 </section>
 <section id="logo" class="section" aria-labelledby="logo-h">
@@ -160,14 +165,14 @@
           </figcaption>
         </figure></div>
     </div>
-  <p class="note" data-i18n="logo.png_note">PNG mit transparentem Hintergrund, Kantenlänge in Pixel</p>
+  <p class="note" data-i18n="logo.png_note">PNG mit transparentem Hintergrund, Kantenlänge in Pixel. Für Instagram reicht PNG 1024. PDF in CMYK für den Druck.</p>
   <div class="split">
     <div>
       <h3 class="h3" data-i18n="logo.clear_title">Schutzzone</h3>
       <p data-i18n="logo.clear_text">Rund um das Logo bleibt so viel Platz frei, wie das A hoch ist. In dieser Zone stehen kein Text, keine Linie und kein Bildrand.</p>
       <p class="note" data-i18n="logo.clear_label">A = Höhe des Grossbuchstabens A</p>
     </div>
-    <div class="clear-box"><svg class="clear-svg" viewBox="0 0 694 436" role="img" aria-label="A = Höhe des Grossbuchstabens A">
+    <div class="clear-box"><svg class="clear-svg" viewBox="0 0 694 436" role="img" aria-label="A = Höhe des Grossbuchstabens A" data-i18n-attr="aria-label:logo.clear_label">
       <rect x="30" y="30" width="633.7" height="376.3" class="cz-fill"/>
       <rect x="30" y="30" width="633.7" height="376.3" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 5" fill="none" class="cz-line"/>
       <rect x="100.0" y="100.0" width="493.7" height="236.3" fill="none" stroke="currentColor" stroke-width="0.8" class="cz-ink"/>
@@ -197,7 +202,7 @@
   <div class="mocks"><figure class="mock"><img src="assets/logo/mockups/logo-auf-creme.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async"><figcaption data-i18n="logo.mock_creme">Auf Creme</figcaption></figure><figure class="mock"><img src="assets/logo/mockups/logo-auf-beige.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async"><figcaption data-i18n="logo.mock_beige">Auf Beige</figcaption></figure><figure class="mock"><img src="assets/logo/mockups/logo-auf-dunkel.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async"><figcaption data-i18n="logo.mock_dunkel">Auf Tiefe</figcaption></figure><figure class="mock"><img src="assets/logo/mockups/logo-auf-foto.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async"><figcaption data-i18n="logo.mock_foto">Eingang im Mythen Center, Visualisierung aus dem Brand Board. Schrift und Bögen hier noch in Gold aus Palette 1, umgesetzt werden sie in Moos #595C49.</figcaption></figure></div>
 </section>
 <section id="farben" class="section" aria-labelledby="farben-h">
-  <header class="sec-head"><h2 class="h2" data-i18n="farben.title" id="farben-h">Farben</h2><p class="lead" data-i18n="farben.lead">Paleta 2. Ruhige Töne zwischen Creme und Olivgrau. Kein Gold, kein Grün. Klicken Sie auf einen HEX-Wert, um ihn zu kopieren.</p></header>
+  <header class="sec-head"><h2 class="h2" data-i18n="farben.title" id="farben-h">Farben</h2><p class="lead" data-i18n="farben.lead">Palette 2. Ruhige Töne zwischen Creme und Olivgrau. Kein Gold, kein Grün. Tippe auf einen HEX-Wert, dann ist er kopiert.</p></header>
   <ul class="swatches">
     <li class="swatch">
       <div class="chip" style="background:#F4EFE6"></div>
@@ -205,7 +210,7 @@
         <h3 class="sw-name" data-i18n="farben.creme">Creme</h3>
         <p class="sw-role" data-i18n="farben.creme_role">Hauptfläche, Hintergrund</p>
         <dl class="sw-vals">
-          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#F4EFE6" aria-label="#F4EFE6 kopieren">#F4EFE6</button></dd></div>
+          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#F4EFE6" data-copy-label aria-label="#F4EFE6 kopieren">#F4EFE6</button></dd></div>
           <div><dt>RGB</dt><dd>244 239 230</dd></div>
           <div><dt>CMYK</dt><dd>3 4 9 0 <span class="approx" data-i18n="farben.approx">Näherungswert</span></dd></div>
         </dl>
@@ -217,7 +222,7 @@
         <h3 class="sw-name" data-i18n="farben.sand">Sand</h3>
         <p class="sw-role" data-i18n="farben.sand_role">Zweite Fläche, Bänder</p>
         <dl class="sw-vals">
-          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#E9E0CF" aria-label="#E9E0CF kopieren">#E9E0CF</button></dd></div>
+          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#E9E0CF" data-copy-label aria-label="#E9E0CF kopieren">#E9E0CF</button></dd></div>
           <div><dt>RGB</dt><dd>233 224 207</dd></div>
           <div><dt>CMYK</dt><dd>8 10 18 0 <span class="approx" data-i18n="farben.approx">Näherungswert</span></dd></div>
         </dl>
@@ -229,7 +234,7 @@
         <h3 class="sw-name" data-i18n="farben.beige">Beige</h3>
         <p class="sw-role" data-i18n="farben.beige_role">Primärfarbe der Marke</p>
         <dl class="sw-vals">
-          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#DDCDB0" aria-label="#DDCDB0 kopieren">#DDCDB0</button></dd></div>
+          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#DDCDB0" data-copy-label aria-label="#DDCDB0 kopieren">#DDCDB0</button></dd></div>
           <div><dt>RGB</dt><dd>221 205 176</dd></div>
           <div><dt>CMYK</dt><dd>13 17 33 0 <span class="approx" data-i18n="farben.approx">Näherungswert</span></dd></div>
         </dl>
@@ -241,7 +246,7 @@
         <h3 class="sw-name" data-i18n="farben.oliv">Olivgrau</h3>
         <p class="sw-role" data-i18n="farben.oliv_role">Akzent, Linien, Details</p>
         <dl class="sw-vals">
-          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#7F7F65" aria-label="#7F7F65 kopieren">#7F7F65</button></dd></div>
+          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#7F7F65" data-copy-label aria-label="#7F7F65 kopieren">#7F7F65</button></dd></div>
           <div><dt>RGB</dt><dd>127 127 101</dd></div>
           <div><dt>CMYK</dt><dd>51 41 67 15 <span class="approx" data-i18n="farben.approx">Näherungswert</span></dd></div>
         </dl>
@@ -253,7 +258,7 @@
         <h3 class="sw-name" data-i18n="farben.text">Moos</h3>
         <p class="sw-role" data-i18n="farben.text_role">Fliesstext</p>
         <dl class="sw-vals">
-          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#595C49" aria-label="#595C49 kopieren">#595C49</button></dd></div>
+          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#595C49" data-copy-label aria-label="#595C49 kopieren">#595C49</button></dd></div>
           <div><dt>RGB</dt><dd>89 92 73</dd></div>
           <div><dt>CMYK</dt><dd>61 50 76 39 <span class="approx" data-i18n="farben.approx">Näherungswert</span></dd></div>
         </dl>
@@ -265,13 +270,13 @@
         <h3 class="sw-name" data-i18n="farben.tief">Tiefe</h3>
         <p class="sw-role" data-i18n="farben.tief_role">Logo, Titel, dunkle Flächen</p>
         <dl class="sw-vals">
-          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#3A3A2E" aria-label="#3A3A2E kopieren">#3A3A2E</button></dd></div>
+          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="#3A3A2E" data-copy-label aria-label="#3A3A2E kopieren">#3A3A2E</button></dd></div>
           <div><dt>RGB</dt><dd>58 58 46</dd></div>
           <div><dt>CMYK</dt><dd>65 60 82 72 <span class="approx" data-i18n="farben.approx">Näherungswert</span></dd></div>
         </dl>
       </div>
     </li></ul>
-  <p class="note" data-i18n="farben.approx_note">CMYK ist aus sRGB umgerechnet (relativ farbmetrisch) und ein Näherungswert. Bitte mit der Druckerei auf Papier und Druckverfahren abstimmen.</p>
+  <p class="note" data-i18n="farben.approx_note">CMYK ist aus sRGB umgerechnet und ein Näherungswert. Die Druckerei stimmt ihn auf Papier und Verfahren ab.</p>
   <p class="note" data-i18n="farben.nacht_note">Druckfarbe Nacht #2A2B22 (RGB 42 43 34, CMYK 67 61 75 82, Näherungswert): die dunklen Vorderseiten von Visitenkarte, Gutschein und Karten, wie im Brand Board. Nur für Druck, nicht für Text am Bildschirm.</p>
   <h3 class="h3 sub" data-i18n="farben.ratio_title">Mengenverhältnis</h3>
   <p data-i18n="farben.ratio_text">4 : 3 : 2 : 1 : 1. So viel von jeder Farbe auf einer Fläche. Creme trägt, Sand und Beige gliedern, Olivgrau und die dunklen Töne setzen Akzente.</p>
@@ -290,11 +295,12 @@
       <tbody><tr><th scope="row"><span class="aa" aria-hidden="true" style="color:#3A3A2E;background:#F4EFE6"></span> <span data-i18n="farben.tief">Tiefe</span> / <span data-i18n="farben.creme">Creme</span></th><td class="num">10.05 : 1</td><td data-i18n="farben.c_body">Fliesstext</td></tr><tr><th scope="row"><span class="aa" aria-hidden="true" style="color:#595C49;background:#F4EFE6"></span> <span data-i18n="farben.text">Moos</span> / <span data-i18n="farben.creme">Creme</span></th><td class="num">6.01 : 1</td><td data-i18n="farben.c_body">Fliesstext</td></tr><tr><th scope="row"><span class="aa" aria-hidden="true" style="color:#7F7F65;background:#F4EFE6"></span> <span data-i18n="farben.oliv">Olivgrau</span> / <span data-i18n="farben.creme">Creme</span></th><td class="num">3.58 : 1</td><td data-i18n="farben.c_large">Nur grosse Titel und Linien</td></tr><tr><th scope="row"><span class="aa" aria-hidden="true" style="color:#F4EFE6;background:#3A3A2E"></span> <span data-i18n="farben.creme">Creme</span> / <span data-i18n="farben.tief">Tiefe</span></th><td class="num">10.05 : 1</td><td data-i18n="farben.c_body">Fliesstext</td></tr><tr><th scope="row"><span class="aa" aria-hidden="true" style="color:#DDCDB0;background:#3A3A2E"></span> <span data-i18n="farben.beige">Beige</span> / <span data-i18n="farben.tief">Tiefe</span></th><td class="num">7.36 : 1</td><td data-i18n="farben.c_body">Fliesstext</td></tr><tr><th scope="row"><span class="aa" aria-hidden="true" style="color:#7F7F65;background:#3A3A2E"></span> <span data-i18n="farben.oliv">Olivgrau</span> / <span data-i18n="farben.tief">Tiefe</span></th><td class="num">2.81 : 1</td><td data-i18n="farben.c_no">Nicht für Text</td></tr><tr><th scope="row"><span class="aa" aria-hidden="true" style="color:#DDCDB0;background:#F4EFE6"></span> <span data-i18n="farben.beige">Beige</span> / <span data-i18n="farben.creme">Creme</span></th><td class="num">1.36 : 1</td><td data-i18n="farben.c_no">Nicht für Text</td></tr></tbody>
     </table>
   </div>
-  <div class="split">
-    <div><h3 class="h3" data-i18n="farben.files_title">Farbdateien</h3><p class="pills"><a class="pill" href="assets/farben/aurelia-beauty-farben.ase" download>ASE (Adobe)</a> <a class="pill" href="assets/farben/aurelia-beauty-farben.css" download>CSS</a> <a class="pill" href="assets/farben/aurelia-beauty-farben.json" download>JSON</a> <a class="pill" href="assets/farben/aurelia-beauty-farben.txt" download>TXT</a></p></div>
-    <div>
-      <h3 class="h3" data-i18n="farben.css_title">CSS-Variablen</h3>
-      <div class="code"><pre id="css-colors"><code>:root {
+  <h3 class="h3 sub" data-i18n="farben.files_title">Farbdateien</h3>
+  <p class="pills"><a class="pill" href="assets/farben/aurelia-beauty-farben.ase" download>ASE (Adobe)</a> <a class="pill" href="assets/farben/aurelia-beauty-farben.css" download>CSS</a> <a class="pill" href="assets/farben/aurelia-beauty-farben.json" download>JSON</a> <a class="pill" href="assets/farben/aurelia-beauty-farben.txt" download>TXT</a></p>
+  <details class="more">
+    <summary><span data-i18n="farben.code_title">Für Web und Entwicklung</span></summary>
+    <p class="label small" data-i18n="farben.css_title">CSS-Variablen</p>
+    <div class="code"><pre id="css-colors"><code>:root {
   /* Aurelia Beauty, Paleta 2 */
   --aurelia-creme: #F4EFE6; /* Creme */
   --aurelia-sand: #E9E0CF; /* Sand */
@@ -308,8 +314,7 @@
   --aurelia-font-text: &#x27;DM Sans&#x27;, system-ui, sans-serif;
   --aurelia-tracking-logo: 0.2em;
 }</code></pre><button type="button" class="copy-btn" data-copy-target="css-colors" data-i18n="meta.copy">Kopieren</button></div>
-    </div>
-  </div>
+  </details>
 </section>
 <section id="typo" class="section" aria-labelledby="typo-h">
   <header class="sec-head"><h2 class="h2" data-i18n="typo.title" id="typo-h">Typografie</h2><p class="lead" data-i18n="typo.lead">Zwei Schriften, klar verteilt. Italiana für das Logo und Titel, DM Sans für alles, was gelesen wird.</p></header>
@@ -319,7 +324,7 @@
       <h3 class="h3">Italiana</h3>
       <p class="spec-role" data-i18n="typo.italiana_role">Logo, Titel, kurze Worte mit Wirkung</p>
       <p class="spec-chars f-italiana">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 ÄÖÜ äöü</p>
-      <p class="note" data-i18n="typo.italiana_note">Ab 18 px am Bildschirm und ab 10 pt im Druck. Italiana hat kein č, ć, š, ž und đ. Für solche Namen DM Sans verwenden.</p>
+      <p class="note" data-i18n="typo.italiana_note">Ab 24 px am Bildschirm und ab 10 pt im Druck, so steht es im Brand Board. Italiana hat kein č, ć, š, ž und đ. Für solche Namen DM Sans nehmen.</p>
     </article>
     <article class="specimen">
       <p class="spec-aa f-dm" aria-hidden="true">Aa</p>
@@ -330,20 +335,18 @@
     </article>
   </div>
   <h3 class="h3 sub" data-i18n="typo.hier_title">Hierarchie</h3>
-  <ol class="hier"><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.h1">Titel 1</span><span class="hier-spec">Italiana 400 · 56 px · 1.05</span></div><p class="t-h1" data-i18n="typo.sample_h1">Gepflegte Hände</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.h2">Titel 2</span><span class="hier-spec">Italiana 400 · 40 px · 1.1</span></div><p class="t-h2" data-i18n="typo.sample_h2">Lashes und Brows</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.h3">Titel 3</span><span class="hier-spec">Italiana 400 · 26 px · 1.2</span></div><p class="t-h3" data-i18n="typo.sample_h3">Beratung vor PMU</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.lead_l">Einleitung</span><span class="hier-spec">DM Sans 300 · 20 px · 1.5</span></div><p class="t-lead" data-i18n="typo.sample_lead">Wir nehmen uns Zeit, bevor die erste Linie gezogen wird.</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.body_l">Fliesstext</span><span class="hier-spec">DM Sans 400 · 16 px · 1.6</span></div><p class="t-body" data-i18n="typo.sample_body">Zu jeder Behandlung gehört ein kurzes Gespräch: Was wünschen Sie sich, wie pflegen Sie zu Hause, wann kommen Sie wieder.</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.label_l">Label</span><span class="hier-spec">DM Sans 500 · 12 px · 0.2em</span></div><p class="t-label" data-i18n="typo.sample_label">Mythen Center Ibach</p></li></ol>
+  <ol class="hier"><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.h1">Titel 1</span><span class="hier-spec">Italiana 400 · 56 px · 1.05</span></div><p class="t-h1" data-i18n="typo.sample_h1">Gepflegte Hände</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.h2">Titel 2</span><span class="hier-spec">Italiana 400 · 40 px · 1.1</span></div><p class="t-h2" data-i18n="typo.sample_h2">Lashes und Brows</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.h3">Titel 3</span><span class="hier-spec">Italiana 400 · 26 px · 1.2</span></div><p class="t-h3" data-i18n="typo.sample_h3">Beratung vor PMU</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.lead_l">Einleitung</span><span class="hier-spec">DM Sans 300 · 20 px · 1.5</span></div><p class="t-lead" data-i18n="typo.sample_lead">Wir nehmen uns Zeit, bevor die erste Linie gezogen wird.</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.body_l">Fliesstext</span><span class="hier-spec">DM Sans 400 · 16 px · 1.6</span></div><p class="t-body" data-i18n="typo.sample_body">Zu jeder Behandlung gehört ein kurzes Gespräch: Was wünschst du dir, wie pflegst du zu Hause, wann kommst du wieder.</p></li><li class="hier-row"><div class="hier-meta"><span class="hier-name" data-i18n="typo.label_l">Label</span><span class="hier-spec">DM Sans 500 · 12 px · 0.2em</span></div><p class="t-label" data-i18n="typo.sample_label">Mythen Center Ibach</p></li></ol>
   <h3 class="h3 sub" data-i18n="typo.print_title">Grössen im Druck</h3>
   <p data-i18n="typo.print_text">Visitenkarte: Logo in 10.6 mm Schriftgrösse, Kontakt 7.2 pt DM Sans, Label 5.3 pt. Gutschein: Titel 38 pt Italiana, Felder 12 pt Italiana, Kontakt 7.4 pt DM Sans.</p>
-  <h3 class="h3 sub" data-i18n="typo.files_title">Schriften und Code</h3>
-  <div class="split">
-    <div>
-      <p><a class="btn btn-quiet" href="assets/schriften/aurelia-beauty-schriften.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span data-i18n="typo.zip">Schriftenpaket mit Lizenz (ZIP)</span><span class="btn-meta">413 KB</span></a></p>
-      <p class="note" data-i18n="typo.license">Beide Schriften stehen unter der SIL Open Font License. Sie dürfen frei genutzt werden, auch kommerziell.</p>
-      <p class="label small" data-i18n="typo.google">Google Fonts Link</p>
-      <div class="code"><pre id="g-link"><code>&lt;link href=&quot;https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..600&amp;family=Italiana&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;</code></pre><button type="button" class="copy-btn" data-copy-target="g-link" data-i18n="meta.copy">Kopieren</button></div>
-    </div>
-    <div>
-      <p class="label small" data-i18n="typo.css">CSS-Snippet</p>
-      <div class="code"><pre id="css-fonts"><code>:root {
+  <h3 class="h3 sub" data-i18n="typo.files_title">Schriften</h3>
+  <p><a class="btn btn-quiet" href="assets/schriften/aurelia-beauty-schriften.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span data-i18n="typo.zip">Schriftenpaket mit Lizenz (ZIP)</span><span class="btn-meta">413 KB</span></a></p>
+  <p class="note" data-i18n="typo.license">Beide Schriften stehen unter der SIL Open Font License und sind frei nutzbar, auch kommerziell.</p>
+  <details class="more">
+    <summary><span data-i18n="typo.code_title">Für Web und Entwicklung</span></summary>
+    <p class="label small" data-i18n="typo.google">Google Fonts Link</p>
+    <div class="code"><pre id="g-link"><code>&lt;link href=&quot;https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..600&amp;family=Italiana&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;</code></pre><button type="button" class="copy-btn" data-copy-target="g-link" data-i18n="meta.copy">Kopieren</button></div>
+    <p class="label small" data-i18n="typo.css">CSS-Snippet</p>
+    <div class="code"><pre id="css-fonts"><code>:root {
   --aurelia-font-display: &#x27;Italiana&#x27;, &#x27;Times New Roman&#x27;, serif;
   --aurelia-font-text: &#x27;DM Sans&#x27;, system-ui, sans-serif;
 }
@@ -365,8 +368,7 @@ body {
   letter-spacing: 0.2em;
   font-size: 0.75rem;
 }</code></pre><button type="button" class="copy-btn" data-copy-target="css-fonts" data-i18n="meta.copy">Kopieren</button></div>
-    </div>
-  </div>
+  </details>
 </section>
 <section id="bild" class="section" aria-labelledby="bild-h">
   <header class="sec-head"><h2 class="h2" data-i18n="bild.title" id="bild-h">Bildsprache</h2><p class="lead" data-i18n="bild.lead">Fotos zeigen die Arbeit, nicht das Versprechen. Nah, hell und ruhig.</p></header>
@@ -398,7 +400,7 @@ body {
   <p class="label small" data-i18n="vorlagen.story">Story 1080 × 1920</p>
   <div class="tpls stories"><figure class="tpl"><img src="assets/vorlagen/vorschau/instagram-story-1-foto.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><figcaption><span class="tpl-name" data-i18n="vorlagen.story1">Foto</span><span class="dl-row"><a class="dl" href="assets/vorlagen/instagram/instagram-story-1-foto.svg" download>SVG</a> <a class="dl" href="assets/vorlagen/instagram/instagram-story-1-foto.png" download>PNG</a></span></figcaption></figure><figure class="tpl"><img src="assets/vorlagen/vorschau/instagram-story-2-termine.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><figcaption><span class="tpl-name" data-i18n="vorlagen.story2">Freie Termine</span><span class="dl-row"><a class="dl" href="assets/vorlagen/instagram/instagram-story-2-termine.svg" download>SVG</a> <a class="dl" href="assets/vorlagen/instagram/instagram-story-2-termine.png" download>PNG</a></span></figcaption></figure><figure class="tpl"><img src="assets/vorlagen/vorschau/instagram-story-3-buchen-dunkel.webp" alt="" width="540" height="960" loading="lazy" decoding="async"><figcaption><span class="tpl-name" data-i18n="vorlagen.story3">Termin buchen, dunkel</span><span class="dl-row"><a class="dl" href="assets/vorlagen/instagram/instagram-story-3-buchen-dunkel.svg" download>SVG</a> <a class="dl" href="assets/vorlagen/instagram/instagram-story-3-buchen-dunkel.png" download>PNG</a></span></figcaption></figure></div>
   <h3 class="h3 sub" data-i18n="vorlagen.print_title">Druck</h3>
-  <p class="note" data-i18n="vorlagen.print_note">Gestaltung wie im Brand Board. Alle PDF in CMYK, 3 mm Beschnitt rundum, Schriften eingebettet, Logo in Pfaden, TrimBox und BleedBox gesetzt. Der QR-Code führt auf aureliabeauty.ch/termin. Papier laut Board: matt 350 g, alles in einer Bestellung.</p>
+  <p class="note" data-i18n="vorlagen.print_note">Gestaltet wie im Brand Board. Alle PDF in CMYK, mit 3 mm Beschnitt, eingebetteten Schriften und Logo in Pfaden. Der QR-Code führt auf aureliabeauty.ch/termin. Papier laut Board: matt 350 g.</p>
   <div class="prints">
     <article class="print print-card">
       <div class="print-imgs"><figure class="side"><img src="assets/vorlagen/vorschau/aurelia-beauty-visitenkarte-85x55-1.webp" alt="" width="900" height="582" loading="lazy" decoding="async"><figcaption data-i18n="vorlagen.front">Vorderseite</figcaption></figure><figure class="side"><img src="assets/vorlagen/vorschau/aurelia-beauty-visitenkarte-85x55-2.webp" alt="" width="900" height="582" loading="lazy" decoding="async"><figcaption data-i18n="vorlagen.back">Rückseite</figcaption></figure><figure class="side"><img src="assets/vorlagen/vorschau/aurelia-beauty-visitenkarte-85x55-3.webp" alt="" width="900" height="582" loading="lazy" decoding="async"><figcaption data-i18n="vorlagen.front_alt">Alternative Vorderseite</figcaption></figure></div>
@@ -412,7 +414,7 @@ body {
       <div class="print-imgs"><figure class="side"><img src="assets/vorlagen/vorschau/aurelia-beauty-gutschein-dl-210x99-1.webp" alt="" width="900" height="424" loading="lazy" decoding="async"><figcaption data-i18n="vorlagen.front">Vorderseite</figcaption></figure><figure class="side"><img src="assets/vorlagen/vorschau/aurelia-beauty-gutschein-dl-210x99-2.webp" alt="" width="900" height="424" loading="lazy" decoding="async"><figcaption data-i18n="vorlagen.back">Rückseite</figcaption></figure></div>
       <div class="print-meta">
         <h4 class="h4" data-i18n="vorlagen.gs">Gutschein</h4>
-        <p class="muted" data-i18n="vorlagen.gs_f">DL 210 × 99 mm. Felder für Für, Betrag, Ort, Datum und Unterschrift werden von Hand ausgefüllt. Ohne Ablaufdatum, passt in ein DL-Couvert.</p>
+        <p class="muted" data-i18n="vorlagen.gs_f">DL 210 × 99 mm. Für, Betrag, Ort, Datum und Unterschrift werden von Hand ausgefüllt. Ohne Ablaufdatum, passt in ein DL-Couvert.</p>
         <a class="btn btn-quiet" href="assets/vorlagen/druck/aurelia-beauty-gutschein-dl-210x99.pdf" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span>PDF</span><span class="btn-meta">39 KB</span></a>
       </div>
     </article>
@@ -457,7 +459,7 @@ body {
       <figure class="pair-dont"><div class="ex t-creme"><svg class="ex-logo stretch" viewBox="0 0 1000.50 70.00" aria-hidden="true"><use href="#lg-h"/></svg></div><figcaption><svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span><b data-i18n="regeln.dont">Nicht so</b> <span data-i18n="regeln.r1_dont">Logo verzerren oder stauchen.</span></span></figcaption></figure>
     </li>
     <li class="pair">
-      <figure class="pair-do"><div class="ex t-creme"><svg class="ex-logo" viewBox="0 0 1000.50 70.00" aria-hidden="true"><use href="#lg-h"/></svg></div><figcaption><svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span><b data-i18n="regeln.do">So</b> <span data-i18n="regeln.r2_do">Nur Farben aus Paleta 2.</span></span></figcaption></figure>
+      <figure class="pair-do"><div class="ex t-creme"><svg class="ex-logo" viewBox="0 0 1000.50 70.00" aria-hidden="true"><use href="#lg-h"/></svg></div><figcaption><svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span><b data-i18n="regeln.do">So</b> <span data-i18n="regeln.r2_do">Nur Farben aus Palette 2.</span></span></figcaption></figure>
       <figure class="pair-dont"><div class="ex t-creme"><svg class="ex-logo gold" viewBox="0 0 1000.50 70.00" aria-hidden="true"><use href="#lg-h"/></svg></div><figcaption><svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span><b data-i18n="regeln.dont">Nicht so</b> <span data-i18n="regeln.r2_dont">Gold, Grün oder andere Farben.</span></span></figcaption></figure>
     </li>
     <li class="pair">
@@ -494,12 +496,19 @@ body {
     </li></ol>
 </section>
 <section id="downloads" class="section" aria-labelledby="downloads-h">
-  <header class="sec-head"><h2 class="h2" data-i18n="downloads.title" id="downloads-h">Downloads</h2><p class="lead" data-i18n="downloads.lead">Alle Dateien in einer Liste. Das ZIP enthält alles ausser den Webvorschauen.</p></header>
-  <p><a class="btn" href="assets/aurelia-beauty-brand-assets.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span data-i18n="downloads.all">Alles herunterladen</span><span class="btn-meta">ZIP, 3.1 MB</span></a></p>
+  <header class="sec-head"><h2 class="h2" data-i18n="downloads.title" id="downloads-h">Downloads</h2><p class="lead" data-i18n="downloads.lead">Alle Dateien in einer Liste. Das grosse ZIP enthält alles ausser den Webvorschauen.</p></header>
+  <div class="printpack" id="druckpaket">
+    <h3 class="h3" data-i18n="downloads.print_title">Für die Druckerei</h3>
+    <p data-i18n="downloads.print_text">Ein ZIP mit allen Drucksachen als PDF, dem Logo als PDF und SVG, den Farbwerten und einer Anleitung für die Druckerei. Diese eine Datei reicht.</p>
+    <p class="note" data-i18n="downloads.print_list">Visitenkarte, Gutschein, Terminkarte, Treuekarte, Dankeskarte, Aufkleber</p>
+    <p><a class="btn" href="assets/aurelia-beauty-druckpaket.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span data-i18n="downloads.print_btn">Druckpaket herunterladen</span><span class="btn-meta">ZIP, 206 KB</span></a></p>
+  </div>
+  <h3 class="h3 sub" data-i18n="downloads.all_title">Alle Dateien</h3>
+  <p><a class="btn btn-quiet" href="assets/aurelia-beauty-brand-assets.zip" download><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="1.3"/></svg><span data-i18n="downloads.all">Alles herunterladen</span><span class="btn-meta">ZIP, 3.1 MB</span></a></p>
   <div class="groups">
     <details class="grp">
-      <summary><span class="grp-name" data-i18n="downloads.g_logo">Logo</span><span class="grp-meta">45 <span data-i18n="downloads.files_n">Dateien</span>, 923 KB</span></summary>
-      <div class="table-wrap"><table class="table files"><thead><tr><th scope="col" data-i18n="downloads.file">Datei</th><th scope="col" data-i18n="downloads.format">Format</th><th scope="col" class="num" data-i18n="downloads.size">Grösse</th></tr></thead><tbody><tr><td><a href="assets/logo/svg/aurelia-beauty-einzeilig-beige.svg" download>aurelia-beauty-einzeilig-beige.svg</a></td><td>SVG</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-einzeilig-creme.svg" download>aurelia-beauty-einzeilig-creme.svg</a></td><td>SVG</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-einzeilig-dunkel.svg" download>aurelia-beauty-einzeilig-dunkel.svg</a></td><td>SVG</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-monogramm-beige.svg" download>aurelia-beauty-monogramm-beige.svg</a></td><td>SVG</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-monogramm-creme.svg" download>aurelia-beauty-monogramm-creme.svg</a></td><td>SVG</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-monogramm-dunkel.svg" download>aurelia-beauty-monogramm-dunkel.svg</a></td><td>SVG</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-zweizeilig-beige.svg" download>aurelia-beauty-zweizeilig-beige.svg</a></td><td>SVG</td><td class="num">10 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-zweizeilig-creme.svg" download>aurelia-beauty-zweizeilig-creme.svg</a></td><td>SVG</td><td class="num">10 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-zweizeilig-dunkel.svg" download>aurelia-beauty-zweizeilig-dunkel.svg</a></td><td>SVG</td><td class="num">10 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-beige-1024.png" download>aurelia-beauty-einzeilig-beige-1024.png</a></td><td>PNG</td><td class="num">13 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-beige-2048.png" download>aurelia-beauty-einzeilig-beige-2048.png</a></td><td>PNG</td><td class="num">28 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-beige-512.png" download>aurelia-beauty-einzeilig-beige-512.png</a></td><td>PNG</td><td class="num">6 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-creme-1024.png" download>aurelia-beauty-einzeilig-creme-1024.png</a></td><td>PNG</td><td class="num">12 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-creme-2048.png" download>aurelia-beauty-einzeilig-creme-2048.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-creme-512.png" download>aurelia-beauty-einzeilig-creme-512.png</a></td><td>PNG</td><td class="num">6 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-dunkel-1024.png" download>aurelia-beauty-einzeilig-dunkel-1024.png</a></td><td>PNG</td><td class="num">13 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-dunkel-2048.png" download>aurelia-beauty-einzeilig-dunkel-2048.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-dunkel-512.png" download>aurelia-beauty-einzeilig-dunkel-512.png</a></td><td>PNG</td><td class="num">6 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-beige-1024.png" download>aurelia-beauty-monogramm-beige-1024.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-beige-2048.png" download>aurelia-beauty-monogramm-beige-2048.png</a></td><td>PNG</td><td class="num">63 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-beige-512.png" download>aurelia-beauty-monogramm-beige-512.png</a></td><td>PNG</td><td class="num">12 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-creme-1024.png" download>aurelia-beauty-monogramm-creme-1024.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-creme-2048.png" download>aurelia-beauty-monogramm-creme-2048.png</a></td><td>PNG</td><td class="num">62 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-creme-512.png" download>aurelia-beauty-monogramm-creme-512.png</a></td><td>PNG</td><td class="num">12 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-dunkel-1024.png" download>aurelia-beauty-monogramm-dunkel-1024.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-dunkel-2048.png" download>aurelia-beauty-monogramm-dunkel-2048.png</a></td><td>PNG</td><td class="num">62 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-dunkel-512.png" download>aurelia-beauty-monogramm-dunkel-512.png</a></td><td>PNG</td><td class="num">12 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-beige-1024.png" download>aurelia-beauty-zweizeilig-beige-1024.png</a></td><td>PNG</td><td class="num">39 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-beige-2048.png" download>aurelia-beauty-zweizeilig-beige-2048.png</a></td><td>PNG</td><td class="num">83 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-beige-512.png" download>aurelia-beauty-zweizeilig-beige-512.png</a></td><td>PNG</td><td class="num">18 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-creme-1024.png" download>aurelia-beauty-zweizeilig-creme-1024.png</a></td><td>PNG</td><td class="num">38 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-creme-2048.png" download>aurelia-beauty-zweizeilig-creme-2048.png</a></td><td>PNG</td><td class="num">81 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-creme-512.png" download>aurelia-beauty-zweizeilig-creme-512.png</a></td><td>PNG</td><td class="num">17 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-dunkel-1024.png" download>aurelia-beauty-zweizeilig-dunkel-1024.png</a></td><td>PNG</td><td class="num">38 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-dunkel-2048.png" download>aurelia-beauty-zweizeilig-dunkel-2048.png</a></td><td>PNG</td><td class="num">81 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-dunkel-512.png" download>aurelia-beauty-zweizeilig-dunkel-512.png</a></td><td>PNG</td><td class="num">17 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-einzeilig-beige.pdf" download>aurelia-beauty-einzeilig-beige.pdf</a></td><td>PDF</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-einzeilig-creme.pdf" download>aurelia-beauty-einzeilig-creme.pdf</a></td><td>PDF</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-einzeilig-dunkel.pdf" download>aurelia-beauty-einzeilig-dunkel.pdf</a></td><td>PDF</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-monogramm-beige.pdf" download>aurelia-beauty-monogramm-beige.pdf</a></td><td>PDF</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-monogramm-creme.pdf" download>aurelia-beauty-monogramm-creme.pdf</a></td><td>PDF</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-monogramm-dunkel.pdf" download>aurelia-beauty-monogramm-dunkel.pdf</a></td><td>PDF</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-zweizeilig-beige.pdf" download>aurelia-beauty-zweizeilig-beige.pdf</a></td><td>PDF</td><td class="num">7 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-zweizeilig-creme.pdf" download>aurelia-beauty-zweizeilig-creme.pdf</a></td><td>PDF</td><td class="num">7 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-zweizeilig-dunkel.pdf" download>aurelia-beauty-zweizeilig-dunkel.pdf</a></td><td>PDF</td><td class="num">7 KB</td></tr></tbody></table></div>
+      <summary><span class="grp-name" data-i18n="downloads.g_logo">Logo</span><span class="grp-meta">45 <span data-i18n="downloads.files_n">Dateien</span>, 932 KB</span></summary>
+      <div class="table-wrap"><table class="table files"><thead><tr><th scope="col" data-i18n="downloads.file">Datei</th><th scope="col" data-i18n="downloads.format">Format</th><th scope="col" class="num" data-i18n="downloads.size">Grösse</th></tr></thead><tbody><tr><td><a href="assets/logo/svg/aurelia-beauty-einzeilig-beige.svg" download>aurelia-beauty-einzeilig-beige.svg</a></td><td>SVG</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-einzeilig-creme.svg" download>aurelia-beauty-einzeilig-creme.svg</a></td><td>SVG</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-einzeilig-dunkel.svg" download>aurelia-beauty-einzeilig-dunkel.svg</a></td><td>SVG</td><td class="num">2 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-monogramm-beige.svg" download>aurelia-beauty-monogramm-beige.svg</a></td><td>SVG</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-monogramm-creme.svg" download>aurelia-beauty-monogramm-creme.svg</a></td><td>SVG</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-monogramm-dunkel.svg" download>aurelia-beauty-monogramm-dunkel.svg</a></td><td>SVG</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-zweizeilig-beige.svg" download>aurelia-beauty-zweizeilig-beige.svg</a></td><td>SVG</td><td class="num">10 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-zweizeilig-creme.svg" download>aurelia-beauty-zweizeilig-creme.svg</a></td><td>SVG</td><td class="num">10 KB</td></tr><tr><td><a href="assets/logo/svg/aurelia-beauty-zweizeilig-dunkel.svg" download>aurelia-beauty-zweizeilig-dunkel.svg</a></td><td>SVG</td><td class="num">10 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-beige-1024.png" download>aurelia-beauty-einzeilig-beige-1024.png</a></td><td>PNG</td><td class="num">13 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-beige-2048.png" download>aurelia-beauty-einzeilig-beige-2048.png</a></td><td>PNG</td><td class="num">28 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-beige-512.png" download>aurelia-beauty-einzeilig-beige-512.png</a></td><td>PNG</td><td class="num">6 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-creme-1024.png" download>aurelia-beauty-einzeilig-creme-1024.png</a></td><td>PNG</td><td class="num">12 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-creme-2048.png" download>aurelia-beauty-einzeilig-creme-2048.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-creme-512.png" download>aurelia-beauty-einzeilig-creme-512.png</a></td><td>PNG</td><td class="num">6 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-dunkel-1024.png" download>aurelia-beauty-einzeilig-dunkel-1024.png</a></td><td>PNG</td><td class="num">13 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-dunkel-2048.png" download>aurelia-beauty-einzeilig-dunkel-2048.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-einzeilig-dunkel-512.png" download>aurelia-beauty-einzeilig-dunkel-512.png</a></td><td>PNG</td><td class="num">6 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-beige-1024.png" download>aurelia-beauty-monogramm-beige-1024.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-beige-2048.png" download>aurelia-beauty-monogramm-beige-2048.png</a></td><td>PNG</td><td class="num">63 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-beige-512.png" download>aurelia-beauty-monogramm-beige-512.png</a></td><td>PNG</td><td class="num">12 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-creme-1024.png" download>aurelia-beauty-monogramm-creme-1024.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-creme-2048.png" download>aurelia-beauty-monogramm-creme-2048.png</a></td><td>PNG</td><td class="num">62 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-creme-512.png" download>aurelia-beauty-monogramm-creme-512.png</a></td><td>PNG</td><td class="num">12 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-dunkel-1024.png" download>aurelia-beauty-monogramm-dunkel-1024.png</a></td><td>PNG</td><td class="num">27 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-dunkel-2048.png" download>aurelia-beauty-monogramm-dunkel-2048.png</a></td><td>PNG</td><td class="num">62 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-monogramm-dunkel-512.png" download>aurelia-beauty-monogramm-dunkel-512.png</a></td><td>PNG</td><td class="num">12 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-beige-1024.png" download>aurelia-beauty-zweizeilig-beige-1024.png</a></td><td>PNG</td><td class="num">39 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-beige-2048.png" download>aurelia-beauty-zweizeilig-beige-2048.png</a></td><td>PNG</td><td class="num">83 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-beige-512.png" download>aurelia-beauty-zweizeilig-beige-512.png</a></td><td>PNG</td><td class="num">18 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-creme-1024.png" download>aurelia-beauty-zweizeilig-creme-1024.png</a></td><td>PNG</td><td class="num">38 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-creme-2048.png" download>aurelia-beauty-zweizeilig-creme-2048.png</a></td><td>PNG</td><td class="num">81 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-creme-512.png" download>aurelia-beauty-zweizeilig-creme-512.png</a></td><td>PNG</td><td class="num">17 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-dunkel-1024.png" download>aurelia-beauty-zweizeilig-dunkel-1024.png</a></td><td>PNG</td><td class="num">38 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-dunkel-2048.png" download>aurelia-beauty-zweizeilig-dunkel-2048.png</a></td><td>PNG</td><td class="num">81 KB</td></tr><tr><td><a href="assets/logo/png/aurelia-beauty-zweizeilig-dunkel-512.png" download>aurelia-beauty-zweizeilig-dunkel-512.png</a></td><td>PNG</td><td class="num">17 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-einzeilig-beige.pdf" download>aurelia-beauty-einzeilig-beige.pdf</a></td><td>PDF</td><td class="num">3 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-einzeilig-creme.pdf" download>aurelia-beauty-einzeilig-creme.pdf</a></td><td>PDF</td><td class="num">3 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-einzeilig-dunkel.pdf" download>aurelia-beauty-einzeilig-dunkel.pdf</a></td><td>PDF</td><td class="num">3 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-monogramm-beige.pdf" download>aurelia-beauty-monogramm-beige.pdf</a></td><td>PDF</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-monogramm-creme.pdf" download>aurelia-beauty-monogramm-creme.pdf</a></td><td>PDF</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-monogramm-dunkel.pdf" download>aurelia-beauty-monogramm-dunkel.pdf</a></td><td>PDF</td><td class="num">1 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-zweizeilig-beige.pdf" download>aurelia-beauty-zweizeilig-beige.pdf</a></td><td>PDF</td><td class="num">10 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-zweizeilig-creme.pdf" download>aurelia-beauty-zweizeilig-creme.pdf</a></td><td>PDF</td><td class="num">10 KB</td></tr><tr><td><a href="assets/logo/pdf/aurelia-beauty-zweizeilig-dunkel.pdf" download>aurelia-beauty-zweizeilig-dunkel.pdf</a></td><td>PDF</td><td class="num">10 KB</td></tr></tbody></table></div>
     </details>
     <details class="grp">
       <summary><span class="grp-name" data-i18n="downloads.g_mockups">Beispiele</span><span class="grp-meta">4 <span data-i18n="downloads.files_n">Dateien</span>, 1.5 MB</span></summary>
@@ -527,7 +536,7 @@ body {
     </details></div>
 </section>
 <section id="kontakt" class="section kontakt" aria-labelledby="kontakt-h">
-  <header class="sec-head"><h2 class="h2" data-i18n="kontakt.title" id="kontakt-h">Kontakt</h2><p class="lead" data-i18n="kontakt.lead">Fehlt eine Datei, braucht die Druckerei ein anderes Format oder stimmt etwas nicht? Schreiben Sie uns.</p></header>
+  <header class="sec-head"><h2 class="h2" data-i18n="kontakt.title" id="kontakt-h">Kontakt</h2><p class="lead" data-i18n="kontakt.lead">Fehlt eine Datei, braucht die Druckerei ein anderes Format oder stimmt etwas nicht? Schreib uns.</p></header>
   <div class="contact">
     <div>
       <p class="label small" data-i18n="kontakt.agency">Portal und Dateien</p>

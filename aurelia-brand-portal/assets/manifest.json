@@ -1,7 +1,11 @@
 {
  "zip": {
   "path": "assets/aurelia-beauty-brand-assets.zip",
-  "bytes": 3232144
+  "bytes": 3233300
+ },
+ "print_zip": {
+  "path": "assets/aurelia-beauty-druckpaket.zip",
+  "bytes": 211105
  },
  "files": [
   {
@@ -261,63 +265,63 @@
    "group": "logo",
    "name": "aurelia-beauty-einzeilig-beige.pdf",
    "ext": "PDF",
-   "bytes": 2535
+   "bytes": 3053
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-einzeilig-creme.pdf",
    "group": "logo",
    "name": "aurelia-beauty-einzeilig-creme.pdf",
    "ext": "PDF",
-   "bytes": 2534
+   "bytes": 3053
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-einzeilig-dunkel.pdf",
    "group": "logo",
    "name": "aurelia-beauty-einzeilig-dunkel.pdf",
    "ext": "PDF",
-   "bytes": 2530
+   "bytes": 3057
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-monogramm-beige.pdf",
    "group": "logo",
    "name": "aurelia-beauty-monogramm-beige.pdf",
    "ext": "PDF",
-   "bytes": 1125
+   "bytes": 1488
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-monogramm-creme.pdf",
    "group": "logo",
    "name": "aurelia-beauty-monogramm-creme.pdf",
    "ext": "PDF",
-   "bytes": 1126
+   "bytes": 1489
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-monogramm-dunkel.pdf",
    "group": "logo",
    "name": "aurelia-beauty-monogramm-dunkel.pdf",
    "ext": "PDF",
-   "bytes": 1123
+   "bytes": 1490
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-zweizeilig-beige.pdf",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-beige.pdf",
    "ext": "PDF",
-   "bytes": 7550
+   "bytes": 9871
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-zweizeilig-creme.pdf",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-creme.pdf",
    "ext": "PDF",
-   "bytes": 7546
+   "bytes": 9870
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-zweizeilig-dunkel.pdf",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-dunkel.pdf",
    "ext": "PDF",
-   "bytes": 7544
+   "bytes": 9875
   },
   {
    "path": "assets/logo/mockups/logo-auf-beige.png",

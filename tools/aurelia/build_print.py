@@ -453,6 +453,34 @@ def sticker():
     d.save()
 
 
+def logo_pdfs():
+    """Logo PDFs in CMYK (outlines, no bleed), same size and margin as the SVG files."""
+    import build_assets as BA
+    out = ASSETS / "logo/pdf"
+    colours = {"dunkel": "tief", "beige": "beige", "creme": "creme"}
+    for v, fname in BA.VARIANT_FILE.items():
+        runs, w, h, cap = B.logo_runs(v)
+        pad = cap * 0.25
+        k = 0.75  # SVG px -> pt, the same physical size cairosvg would give
+        W, H = (w + 2 * pad) * k, (h + 2 * pad) * k
+        for cname, key in colours.items():
+            c = canvas.Canvas(str(out / f"aurelia-beauty-{fname}-{cname}.pdf"), pagesize=(W, H))
+            c.setTitle(f"Aurelia Beauty Logo {fname} {cname}")
+            c.setAuthor("Aurelia Beauty")
+            c.setSubject("Logo in Pfaden, CMYK, transparenter Hintergrund")
+            path = c.beginPath()
+            for face, txt, size, x0, base, tr in runs:
+                fs = size / face.upm
+                items, _ = face.layout(txt, size, tr)
+                for gname, gx in items:
+                    pen = PDFPathPen(face.gs, path)
+                    tp = TransformPen(pen, (fs * k, 0, 0, fs * k, (pad + x0 + gx) * k, H - (pad + base) * k))
+                    face.gs[gname].draw(tp)
+            c.setFillColor(COL[key])
+            c.drawPath(path, stroke=0, fill=1, fillMode=0)
+            c.save()
+
+
 def previews(src):
     out = ASSETS / "vorlagen/vorschau"
     for pdf in sorted(src.glob("*.pdf")):
@@ -492,6 +520,7 @@ def build(colour_data):
     for old in OUT["dir"].glob("*.pdf"):
         old.unlink()
     run_all()
+    logo_pdfs()
     # 2. screen previews from an sRGB twin, so the web preview shows the true brand colours
     MODE["cmyk"] = False
     for k2, rgb in RGB.items():

@@ -12,7 +12,11 @@
       "copied": "Kopiert",
       "copy": "Kopieren",
       "download": "Herunterladen",
-      "noscript": "Ohne JavaScript funktionieren Kopieren, Sprachwechsel und dunkle Ansicht nicht. Alle Downloads gehen trotzdem."
+      "noscript": "Ohne JavaScript funktionieren Kopieren, Sprachwechsel und dunkle Ansicht nicht. Alle Downloads gehen trotzdem.",
+      "copy_hex": "{v} kopieren",
+      "nav_label": "Navigation",
+      "copy_fail": "Kopieren ging nicht. Wert gedrückt halten und kopieren:",
+      "howto_toggle": "Anleitung"
     },
     "nav": {
       "intro": "Einführung",
@@ -25,6 +29,15 @@
       "regeln": "Do's & Don'ts",
       "downloads": "Downloads",
       "kontakt": "Kontakt"
+    },
+    "howto": {
+      "title": "So nutzt du dieses Portal",
+      "s1_t": "Logo",
+      "s1": "Das Logo findest du unter «Logo»: PNG für Instagram und Bildschirm, SVG oder PDF für Druck und Grafik.",
+      "s2_t": "Farbe kopieren",
+      "s2": "Unter «Farben» tippst du auf einen HEX-Wert, dann ist er kopiert und du fügst ihn in Canva oder Instagram ein.",
+      "s3_t": "Druckerei",
+      "s3": "Der Druckerei schickst du das Druckpaket aus «Downloads», eine ZIP-Datei mit allen Karten als PDF und dem Logo."
     },
     "intro": {
       "label": "Brand Portal",
@@ -40,7 +53,7 @@
       "who_3_t": "Grafik, Web und Partner",
       "who_3": "Logo, Farben und Regeln in einem Link, damit Aurelia überall gleich aussieht.",
       "q_title": "Fragen zu den Dateien",
-      "q_text": "Fairweb betreut dieses Portal. Schreiben Sie an",
+      "q_text": "Fairweb betreut dieses Portal. Schreib an",
       "updated": "Stand Dezember 2026"
     },
     "logo": {
@@ -58,7 +71,7 @@
       "col_beige_use": "auf Tiefe",
       "col_creme": "Creme #F4EFE6",
       "col_creme_use": "auf Olivgrau, Tiefe und ruhigen Fotos",
-      "png_note": "PNG mit transparentem Hintergrund, Kantenlänge in Pixel",
+      "png_note": "PNG mit transparentem Hintergrund, Kantenlänge in Pixel. Für Instagram reicht PNG 1024. PDF in CMYK für den Druck.",
       "clear_title": "Schutzzone",
       "clear_text": "Rund um das Logo bleibt so viel Platz frei, wie das A hoch ist. In dieser Zone stehen kein Text, keine Linie und kein Bildrand.",
       "clear_label": "A = Höhe des Grossbuchstabens A",
@@ -75,9 +88,9 @@
     },
     "farben": {
       "title": "Farben",
-      "lead": "Paleta 2. Ruhige Töne zwischen Creme und Olivgrau. Kein Gold, kein Grün. Klicken Sie auf einen HEX-Wert, um ihn zu kopieren.",
+      "lead": "Palette 2. Ruhige Töne zwischen Creme und Olivgrau. Kein Gold, kein Grün. Tippe auf einen HEX-Wert, dann ist er kopiert.",
       "approx": "Näherungswert",
-      "approx_note": "CMYK ist aus sRGB umgerechnet (relativ farbmetrisch) und ein Näherungswert. Bitte mit der Druckerei auf Papier und Druckverfahren abstimmen.",
+      "approx_note": "CMYK ist aus sRGB umgerechnet und ein Näherungswert. Die Druckerei stimmt ihn auf Papier und Verfahren ab.",
       "creme": "Creme",
       "creme_role": "Hauptfläche, Hintergrund",
       "sand": "Sand",
@@ -103,14 +116,15 @@
       "c_no": "Nicht für Text",
       "files_title": "Farbdateien",
       "css_title": "CSS-Variablen",
-      "nacht_note": "Druckfarbe Nacht #2A2B22 (RGB 42 43 34, CMYK 67 61 75 82, Näherungswert): die dunklen Vorderseiten von Visitenkarte, Gutschein und Karten, wie im Brand Board. Nur für Druck, nicht für Text am Bildschirm."
+      "nacht_note": "Druckfarbe Nacht #2A2B22 (RGB 42 43 34, CMYK 67 61 75 82, Näherungswert): die dunklen Vorderseiten von Visitenkarte, Gutschein und Karten, wie im Brand Board. Nur für Druck, nicht für Text am Bildschirm.",
+      "code_title": "Für Web und Entwicklung"
     },
     "typo": {
       "title": "Typografie",
       "lead": "Zwei Schriften, klar verteilt. Italiana für das Logo und Titel, DM Sans für alles, was gelesen wird.",
       "italiana_role": "Logo, Titel, kurze Worte mit Wirkung",
       "dmsans_role": "Fliesstext, Preise, Adressen, Labels",
-      "italiana_note": "Ab 18 px am Bildschirm und ab 10 pt im Druck. Italiana hat kein č, ć, š, ž und đ. Für solche Namen DM Sans verwenden.",
+      "italiana_note": "Ab 24 px am Bildschirm und ab 10 pt im Druck, so steht es im Brand Board. Italiana hat kein č, ć, š, ž und đ. Für solche Namen DM Sans nehmen.",
       "dmsans_note": "Regular 400 für Text, Medium 500 für Labels in Grossbuchstaben mit 0.2em Sperrung. Kein Fett über 600.",
       "hier_title": "Hierarchie",
       "h1": "Titel 1",
@@ -123,15 +137,16 @@
       "sample_h2": "Lashes und Brows",
       "sample_h3": "Beratung vor PMU",
       "sample_lead": "Wir nehmen uns Zeit, bevor die erste Linie gezogen wird.",
-      "sample_body": "Zu jeder Behandlung gehört ein kurzes Gespräch: Was wünschen Sie sich, wie pflegen Sie zu Hause, wann kommen Sie wieder.",
+      "sample_body": "Zu jeder Behandlung gehört ein kurzes Gespräch: Was wünschst du dir, wie pflegst du zu Hause, wann kommst du wieder.",
       "sample_label": "Mythen Center Ibach",
       "print_title": "Grössen im Druck",
       "print_text": "Visitenkarte: Logo in 10.6 mm Schriftgrösse, Kontakt 7.2 pt DM Sans, Label 5.3 pt. Gutschein: Titel 38 pt Italiana, Felder 12 pt Italiana, Kontakt 7.4 pt DM Sans.",
-      "files_title": "Schriften und Code",
+      "files_title": "Schriften",
       "zip": "Schriftenpaket mit Lizenz (ZIP)",
       "google": "Google Fonts Link",
       "css": "CSS-Snippet",
-      "license": "Beide Schriften stehen unter der SIL Open Font License. Sie dürfen frei genutzt werden, auch kommerziell."
+      "license": "Beide Schriften stehen unter der SIL Open Font License und sind frei nutzbar, auch kommerziell.",
+      "code_title": "Für Web und Entwicklung"
     },
     "bild": {
       "title": "Bildsprache",
@@ -193,11 +208,11 @@
       "story2": "Freie Termine",
       "story3": "Termin buchen, dunkel",
       "print_title": "Druck",
-      "print_note": "Gestaltung wie im Brand Board. Alle PDF in CMYK, 3 mm Beschnitt rundum, Schriften eingebettet, Logo in Pfaden, TrimBox und BleedBox gesetzt. Der QR-Code führt auf aureliabeauty.ch/termin. Papier laut Board: matt 350 g, alles in einer Bestellung.",
+      "print_note": "Gestaltet wie im Brand Board. Alle PDF in CMYK, mit 3 mm Beschnitt, eingebetteten Schriften und Logo in Pfaden. Der QR-Code führt auf aureliabeauty.ch/termin. Papier laut Board: matt 350 g.",
       "vk": "Visitenkarte",
       "vk_f": "85 × 55 mm. Vorderseite Nacht mit Logo in Beige, Rückseite Beige mit Kontakt und QR für Online-Termine. Dazu eine alternative Vorderseite in Beige.",
       "gs": "Gutschein",
-      "gs_f": "DL 210 × 99 mm. Felder für Für, Betrag, Ort, Datum und Unterschrift werden von Hand ausgefüllt. Ohne Ablaufdatum, passt in ein DL-Couvert.",
+      "gs_f": "DL 210 × 99 mm. Für, Betrag, Ort, Datum und Unterschrift werden von Hand ausgefüllt. Ohne Ablaufdatum, passt in ein DL-Couvert.",
       "tk": "Terminkarte",
       "tk_f": "85 × 55 mm. Datum, Uhrzeit und Behandlung, die Kundin bekommt sie nach dem Termin.",
       "dk": "Dankeskarte",
@@ -217,7 +232,7 @@
       "dont": "Nicht so",
       "r1_do": "Proportionen unverändert lassen.",
       "r1_dont": "Logo verzerren oder stauchen.",
-      "r2_do": "Nur Farben aus Paleta 2.",
+      "r2_do": "Nur Farben aus Palette 2.",
       "r2_dont": "Gold, Grün oder andere Farben.",
       "r3_do": "Genug Kontrast: hell auf dunkel oder dunkel auf hell.",
       "r3_dont": "Beige auf Creme oder ähnlich schwache Paare.",
@@ -240,7 +255,7 @@
     },
     "downloads": {
       "title": "Downloads",
-      "lead": "Alle Dateien in einer Liste. Das ZIP enthält alles ausser den Webvorschauen.",
+      "lead": "Alle Dateien in einer Liste. Das grosse ZIP enthält alles ausser den Webvorschauen.",
       "all": "Alles herunterladen",
       "file": "Datei",
       "format": "Format",
@@ -252,11 +267,16 @@
       "g_instagram": "Instagram",
       "g_druck": "Druck",
       "g_favicon": "Favicon und Open Graph",
-      "files_n": "Dateien"
+      "files_n": "Dateien",
+      "print_title": "Für die Druckerei",
+      "print_text": "Ein ZIP mit allen Drucksachen als PDF, dem Logo als PDF und SVG, den Farbwerten und einer Anleitung für die Druckerei. Diese eine Datei reicht.",
+      "print_btn": "Druckpaket herunterladen",
+      "print_list": "Visitenkarte, Gutschein, Terminkarte, Treuekarte, Dankeskarte, Aufkleber",
+      "all_title": "Alle Dateien"
     },
     "kontakt": {
       "title": "Kontakt",
-      "lead": "Fehlt eine Datei, braucht die Druckerei ein anderes Format oder stimmt etwas nicht? Schreiben Sie uns.",
+      "lead": "Fehlt eine Datei, braucht die Druckerei ein anderes Format oder stimmt etwas nicht? Schreib uns.",
       "agency": "Portal und Dateien",
       "studio": "Studio",
       "studio_addr": "Aurelia Beauty, Natalija Rajkovic, Mythen Center Schwyz, Mythencenterstrasse 18, 6438 Ibach, 076 543 21 32",
@@ -276,7 +296,11 @@
       "copied": "Copied",
       "copy": "Copy",
       "download": "Download",
-      "noscript": "Without JavaScript, copying, language switch and dark view do not work. All downloads still do."
+      "noscript": "Without JavaScript, copying, language switch and dark view do not work. All downloads still do.",
+      "copy_hex": "Copy {v}",
+      "nav_label": "Navigation",
+      "copy_fail": "Copying did not work. Press and hold the value to copy it:",
+      "howto_toggle": "Guide"
     },
     "nav": {
       "intro": "Introduction",
@@ -289,6 +313,15 @@
       "regeln": "Do's & Don'ts",
       "downloads": "Downloads",
       "kontakt": "Contact"
+    },
+    "howto": {
+      "title": "How to use this portal",
+      "s1_t": "Logo",
+      "s1": "You find the logo under “Logo”: PNG for Instagram and screens, SVG or PDF for print and design.",
+      "s2_t": "Copy a colour",
+      "s2": "Under “Colours”, tap a HEX value to copy it, then paste it into Canva or Instagram.",
+      "s3_t": "Printer",
+      "s3": "Send the printer the print pack from “Downloads”, one ZIP file with all cards as PDF and the logo."
     },
     "intro": {
       "label": "Brand Portal",
@@ -322,7 +355,7 @@
       "col_beige_use": "on Depth",
       "col_creme": "Cream #F4EFE6",
       "col_creme_use": "on Olive grey, Depth and calm photos",
-      "png_note": "PNG with transparent background, longest side in pixels",
+      "png_note": "PNG with transparent background, longest side in pixels. PNG 1024 is enough for Instagram. PDF in CMYK for print.",
       "clear_title": "Clear space",
       "clear_text": "Keep free space around the logo equal to the height of the letter A. No text, line or image edge inside this zone.",
       "clear_label": "A = height of the capital A",
@@ -339,9 +372,9 @@
     },
     "farben": {
       "title": "Colours",
-      "lead": "Palette 2. Calm tones between cream and olive grey. No gold, no green. Click a HEX value to copy it.",
+      "lead": "Palette 2. Calm tones between cream and olive grey. No gold, no green. Tap a HEX value to copy it.",
       "approx": "Approximation",
-      "approx_note": "CMYK is converted from sRGB (relative colorimetric) and is an approximation. Please match it with the printer for paper and process.",
+      "approx_note": "CMYK is converted from sRGB and is an approximation. The printer matches it to paper and process.",
       "creme": "Cream",
       "creme_role": "Main surface, background",
       "sand": "Sand",
@@ -367,14 +400,15 @@
       "c_no": "Not for text",
       "files_title": "Colour files",
       "css_title": "CSS variables",
-      "nacht_note": "Print colour Night #2A2B22 (RGB 42 43 34, CMYK 67 61 75 82, approximation): the dark fronts of the business card, voucher and cards, as on the brand board. Print only, not for text on screen."
+      "nacht_note": "Print colour Night #2A2B22 (RGB 42 43 34, CMYK 67 61 75 82, approximation): the dark fronts of the business card, voucher and cards, as on the brand board. Print only, not for text on screen.",
+      "code_title": "For web and development"
     },
     "typo": {
       "title": "Typography",
       "lead": "Two typefaces with clear roles. Italiana for the logo and headings, DM Sans for everything that is read.",
       "italiana_role": "Logo, headings, short words with impact",
       "dmsans_role": "Body text, prices, addresses, labels",
-      "italiana_note": "From 18 px on screen and 10 pt in print. Italiana has no č, ć, š, ž or đ. Use DM Sans for such names.",
+      "italiana_note": "From 24 px on screen and 10 pt in print, as the brand board says. Italiana has no č, ć, š, ž or đ. Use DM Sans for such names.",
       "dmsans_note": "Regular 400 for text, Medium 500 for capital labels with 0.2em spacing. Nothing heavier than 600.",
       "hier_title": "Hierarchy",
       "h1": "Heading 1",
@@ -391,11 +425,12 @@
       "sample_label": "Mythen Center Ibach",
       "print_title": "Sizes in print",
       "print_text": "Business card: logo at a 10.6 mm type size, contact 7.2 pt DM Sans, label 5.3 pt. Voucher: heading 38 pt Italiana, fields 12 pt Italiana, contact 7.4 pt DM Sans.",
-      "files_title": "Fonts and code",
+      "files_title": "Fonts",
       "zip": "Font package with licence (ZIP)",
       "google": "Google Fonts link",
       "css": "CSS snippet",
-      "license": "Both typefaces are licensed under the SIL Open Font License. Free to use, including commercially."
+      "license": "Both typefaces are licensed under the SIL Open Font License. Free to use, including commercially.",
+      "code_title": "For web and development"
     },
     "bild": {
       "title": "Imagery",
@@ -457,7 +492,7 @@
       "story2": "Open appointments",
       "story3": "Book an appointment, dark",
       "print_title": "Print",
-      "print_note": "Design as on the brand board. All PDFs in CMYK, 3 mm bleed on every side, fonts embedded, logo as outlines, TrimBox and BleedBox set. The QR code leads to aureliabeauty.ch/termin. Paper as on the board: matt 350 gsm, all in one order.",
+      "print_note": "Designed as on the brand board. All PDFs in CMYK, with 3 mm bleed, embedded fonts and the logo as outlines. The QR code leads to aureliabeauty.ch/termin. Paper as on the board: matt 350 gsm.",
       "vk": "Business card",
       "vk_f": "85 × 55 mm. Front in Night with the logo in beige, back in beige with contact details and a QR code for online booking. Plus an alternative beige front.",
       "gs": "Gift voucher",
@@ -504,7 +539,7 @@
     },
     "downloads": {
       "title": "Downloads",
-      "lead": "Every file in one list. The ZIP contains everything except the web previews.",
+      "lead": "All files in one list. The full ZIP holds everything except the web previews.",
       "all": "Download everything",
       "file": "File",
       "format": "Format",
@@ -516,7 +551,12 @@
       "g_instagram": "Instagram",
       "g_druck": "Print",
       "g_favicon": "Favicon and Open Graph",
-      "files_n": "files"
+      "files_n": "files",
+      "print_title": "For the printer",
+      "print_text": "One ZIP with all print items as PDF, the logo as PDF and SVG, the colour values and a note for the printer. This one file is enough.",
+      "print_btn": "Download print pack",
+      "print_list": "Business card, voucher, appointment card, loyalty card, thank-you card, sticker",
+      "all_title": "All files"
     },
     "kontakt": {
       "title": "Contact",

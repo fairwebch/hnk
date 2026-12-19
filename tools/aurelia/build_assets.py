@@ -28,7 +28,7 @@ def clean():
     if ASSETS.exists():
         shutil.rmtree(ASSETS)
     for sub in ["logo/svg", "logo/png", "logo/pdf", "logo/mockups", "farben", "schriften",
-                "vorlagen/instagram", "vorlagen/druck", "vorlagen/vorschau", "favicon", "web/fonts"]:
+                "vorlagen/instagram", "vorlagen/druck", "vorlagen/vorschau", "favicon", "schriften/web"]:
         (ASSETS / sub).mkdir(parents=True, exist_ok=True)
 
 
@@ -51,9 +51,7 @@ def build_logos():
                     png_from_svg(svg, ASSETS / "logo/png" / f"{base}-{size}.png", width=size)
                 else:
                     png_from_svg(svg, ASSETS / "logo/png" / f"{base}-{size}.png", height=size)
-            cairosvg.svg2pdf(bytestring=svg.encode(), write_to=str(ASSETS / "logo/pdf" / f"{base}.pdf"))
-    # a small inline-able copy for the portal header
-    (ASSETS / "web").mkdir(exist_ok=True)
+            # logo PDF in CMYK comes from build_print.logo_pdfs()
 
 
 # ---------------------------------------------------------------- favicon / og
@@ -274,7 +272,7 @@ def build_fonts():
     (d / "OFL-Italiana.txt").write_bytes((FONTS / "OFL-Italiana.txt").read_bytes())
     (d / "OFL-DMSans.txt").write_bytes((FONTS / "OFL-DMSans.txt").read_bytes())
     # self-hosted web fonts for the portal (no Google request, revDSG friendly)
-    web = ASSETS / "web/fonts"
+    web = ASSETS / "schriften/web"  # self-hosted, loaded by css/portal.css
     subset_woff2(FONTS / "Italiana-Regular.ttf", web / "italiana.woff2")
     vf = TTFont(str(FONTS / "DMSans[opsz,wght].ttf"))
     vf = instancer.instantiateVariableFont(vf, {"opsz": 14, "wght": (300, 600)})

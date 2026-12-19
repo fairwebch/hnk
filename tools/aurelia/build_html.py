@@ -69,6 +69,18 @@ def dl(href, label, cls="dl"):
 NAV = ["intro", "logo", "farben", "typo", "bild", "ton", "vorlagen", "regeln", "downloads", "kontakt"]
 
 
+def howto():
+    steps = [("s1", "#logo"), ("s2", "#farben"), ("s3", "#druckpaket")]
+    lis = "".join(
+        f'<li><a class="howto-t" href="{href}" data-i18n="howto.{k}_t">{e(g("howto." + k + "_t"))}</a>{tx("p", "howto." + k)}</li>'
+        for k, href in steps)
+    return f'''
+<details class="howto" id="howto" open>
+  <summary><span data-i18n="howto.title">{e(g("howto.title"))}</span></summary>
+  <ol class="howto-steps">{lis}</ol>
+</details>'''
+
+
 def sec_intro():
     z = MANIFEST["zip"]
     return f'''
@@ -86,7 +98,7 @@ def sec_intro():
     <div class="intro-panel">{logo_use("lg-s", "intro-logo")}</div>
   </div>
   <div class="who">
-    {tx("h2", "intro.who_title", "h3")}
+    {tx("h2", "intro.who_title", "label who-t")}
     <ul class="who-list">
       <li>{tx("h3", "intro.who_1_t", "h4")}{tx("p", "intro.who_1")}</li>
       <li>{tx("h3", "intro.who_2_t", "h4")}{tx("p", "intro.who_2")}</li>
@@ -136,7 +148,7 @@ def sec_logo():
     W, H = w + 2 * m + 2 * 30, h + 2 * m + 2 * 30
     ox, oy = 30 + m, 30 + m
     dash = f'stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 5" fill="none"'
-    clear = f'''<svg class="clear-svg" viewBox="0 0 {W:.0f} {H:.0f}" role="img" aria-label="{e(g("logo.clear_label"))}">
+    clear = f'''<svg class="clear-svg" viewBox="0 0 {W:.0f} {H:.0f}" role="img" aria-label="{e(g("logo.clear_label"))}" data-i18n-attr="aria-label:logo.clear_label">
       <rect x="30" y="30" width="{w + 2 * m:.1f}" height="{h + 2 * m:.1f}" class="cz-fill"/>
       <rect x="30" y="30" width="{w + 2 * m:.1f}" height="{h + 2 * m:.1f}" {dash} class="cz-line"/>
       <rect x="{ox:.1f}" y="{oy:.1f}" width="{w:.1f}" height="{h:.1f}" fill="none" stroke="currentColor" stroke-width="0.8" class="cz-ink"/>
@@ -201,7 +213,7 @@ def sec_farben():
         {tx("h3", "farben." + k, "sw-name")}
         {tx("p", "farben." + k + "_role", "sw-role")}
         <dl class="sw-vals">
-          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="{c["hex"]}" aria-label="{c["hex"]} kopieren">{c["hex"]}</button></dd></div>
+          <div><dt>HEX</dt><dd><button type="button" class="copy-hex" data-copy="{c["hex"]}" data-copy-label aria-label="{e(g("meta.copy_hex").replace("{v}", c["hex"]))}">{c["hex"]}</button></dd></div>
           <div><dt>RGB</dt><dd>{r} {gg} {b}</dd></div>
           <div><dt>CMYK</dt><dd>{cy} {m} {y} {kk} <span class="approx" data-i18n="farben.approx">{e(g("farben.approx"))}</span></dd></div>
         </dl>
@@ -247,13 +259,13 @@ def sec_farben():
       <tbody>{"".join(rows)}</tbody>
     </table>
   </div>
-  <div class="split">
-    <div>{tx("h3", "farben.files_title", "h3")}<p class="pills">{files}</p></div>
-    <div>
-      {tx("h3", "farben.css_title", "h3")}
-      <div class="code"><pre id="css-colors"><code>{e(css_snip)}</code></pre><button type="button" class="copy-btn" data-copy-target="css-colors" data-i18n="meta.copy">{e(g("meta.copy"))}</button></div>
-    </div>
-  </div>
+  {tx("h3", "farben.files_title", "h3 sub")}
+  <p class="pills">{files}</p>
+  <details class="more">
+    <summary>{tx("span", "farben.code_title")}</summary>
+    {tx("p", "farben.css_title", "label small")}
+    <div class="code"><pre id="css-colors"><code>{e(css_snip)}</code></pre><button type="button" class="copy-btn" data-copy-target="css-colors" data-i18n="meta.copy">{e(g("meta.copy"))}</button></div>
+  </details>
 </section>'''
 
 
@@ -302,18 +314,15 @@ def sec_typo():
   {tx("h3", "typo.print_title", "h3 sub")}
   {tx("p", "typo.print_text")}
   {tx("h3", "typo.files_title", "h3 sub")}
-  <div class="split">
-    <div>
-      <p><a class="btn btn-quiet" href="assets/schriften/aurelia-beauty-schriften.zip" download>{ICON_DL}<span data-i18n="typo.zip">{e(g("typo.zip"))}</span><span class="btn-meta">{size_fmt((ASSETS / "schriften/aurelia-beauty-schriften.zip").stat().st_size)}</span></a></p>
-      {tx("p", "typo.license", "note")}
-      {tx("p", "typo.google", "label small")}
-      <div class="code"><pre id="g-link"><code>{e(GOOGLE_LINK.replace("&amp;", "&"))}</code></pre><button type="button" class="copy-btn" data-copy-target="g-link" data-i18n="meta.copy">{e(g("meta.copy"))}</button></div>
-    </div>
-    <div>
-      {tx("p", "typo.css", "label small")}
-      <div class="code"><pre id="css-fonts"><code>{e(css_snip)}</code></pre><button type="button" class="copy-btn" data-copy-target="css-fonts" data-i18n="meta.copy">{e(g("meta.copy"))}</button></div>
-    </div>
-  </div>
+  <p><a class="btn btn-quiet" href="assets/schriften/aurelia-beauty-schriften.zip" download>{ICON_DL}<span data-i18n="typo.zip">{e(g("typo.zip"))}</span><span class="btn-meta">{size_fmt((ASSETS / "schriften/aurelia-beauty-schriften.zip").stat().st_size)}</span></a></p>
+  {tx("p", "typo.license", "note")}
+  <details class="more">
+    <summary>{tx("span", "typo.code_title")}</summary>
+    {tx("p", "typo.google", "label small")}
+    <div class="code"><pre id="g-link"><code>{e(GOOGLE_LINK.replace("&amp;", "&"))}</code></pre><button type="button" class="copy-btn" data-copy-target="g-link" data-i18n="meta.copy">{e(g("meta.copy"))}</button></div>
+    {tx("p", "typo.css", "label small")}
+    <div class="code"><pre id="css-fonts"><code>{e(css_snip)}</code></pre><button type="button" class="copy-btn" data-copy-target="css-fonts" data-i18n="meta.copy">{e(g("meta.copy"))}</button></div>
+  </details>
 </section>'''
 
 
@@ -444,6 +453,7 @@ def sec_regeln():
 
 def sec_downloads():
     z = MANIFEST["zip"]
+    pz = MANIFEST["print_zip"]
     groups = {}
     for f in MANIFEST["files"]:
         groups.setdefault(f["group"], []).append(f)
@@ -464,7 +474,14 @@ def sec_downloads():
     return f'''
 <section id="downloads" class="section" aria-labelledby="downloads-h">
   <header class="sec-head">{tx("h2", "downloads.title", "h2", ' id="downloads-h"')}{tx("p", "downloads.lead", "lead")}</header>
-  <p><a class="btn" href="{z["path"]}" download>{ICON_DL}<span data-i18n="downloads.all">{e(g("downloads.all"))}</span><span class="btn-meta">ZIP, {size_fmt(z["bytes"])}</span></a></p>
+  <div class="printpack" id="druckpaket">
+    {tx("h3", "downloads.print_title", "h3")}
+    {tx("p", "downloads.print_text")}
+    {tx("p", "downloads.print_list", "note")}
+    <p><a class="btn" href="{pz["path"]}" download>{ICON_DL}<span data-i18n="downloads.print_btn">{e(g("downloads.print_btn"))}</span><span class="btn-meta">ZIP, {size_fmt(pz["bytes"])}</span></a></p>
+  </div>
+  {tx("h3", "downloads.all_title", "h3 sub")}
+  <p><a class="btn btn-quiet" href="{z["path"]}" download>{ICON_DL}<span data-i18n="downloads.all">{e(g("downloads.all"))}</span><span class="btn-meta">ZIP, {size_fmt(z["bytes"])}</span></a></p>
   <div class="groups">{"".join(blocks)}</div>
 </section>'''
 
@@ -524,10 +541,10 @@ def page():
 <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
 <link rel="manifest" href="assets/favicon/site.webmanifest">
-<link rel="preload" href="assets/web/fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/web/fonts/dmsans-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/schriften/web/italiana.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/schriften/web/dmsans-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/portal.css">
-<script>(function(){{try{{var t=localStorage.getItem('aurelia-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}}catch(e){{}}}})();</script>
+<script>(function(){{try{{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('aurelia-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t;}}catch(e){{}}}})();</script>
 <script src="js/portal.js" defer></script>
 </head>
 <body>
@@ -538,7 +555,7 @@ def page():
   {controls}
   <button type="button" class="menu-btn" aria-expanded="false" aria-controls="sidebar"><span data-i18n="meta.menu">{e(g("meta.menu"))}</span></button>
 </header>
-<aside class="sidebar" id="sidebar" aria-label="Navigation">
+<aside class="sidebar" id="sidebar" aria-label="{e(g("meta.nav_label"))}" data-i18n-attr="aria-label:meta.nav_label">
   <a class="side-logo" href="#intro">{logo_use("lg-s", "sb-logo")}</a>
   <nav><ol class="nav">{nav}</ol></nav>
   <p class="side-foot"><a href="mailto:dani@fairweb.ch">dani@fairweb.ch</a></p>
@@ -546,6 +563,7 @@ def page():
 <div class="scrim" hidden></div>
 <main id="main" tabindex="-1">
 <noscript><p class="note">{e(g("meta.noscript"))}</p></noscript>
+{howto()}
 {body}
 </main>
 <div class="toast" role="status" aria-live="polite"></div>

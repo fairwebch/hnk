@@ -1,0 +1,32 @@
+# Changelog Brand Portal Aurelia Beauty
+
+## Runde 2, 19. 12. 2026: QA und Feinschliff
+
+### Neu
+- Aufklappbare Box «So nutzt du dieses Portal» oben, in drei Schritten: Logo, Farbe kopieren, Druckpaket. Auch auf Englisch. Bleibt zu, wenn man sie schliesst.
+- Druckpaket als ein ZIP für die Druckerei: alle Druck-PDFs, Logo als PDF und SVG, Farbwerte, LIESMICH-DRUCKEREI.txt mit Formaten, Beschnitt, Papier und Kontakt.
+- Logo-PDFs jetzt in CMYK (vorher RGB).
+- QA-Skripte unter `tools/aurelia/qa/`: Dateien und Browser, jederzeit wiederholbar.
+
+### Geändert
+- Ansprache im ganzen Portal mit du, wie im Brand Board.
+- «Paleta 2» korrigiert zu «Palette 2».
+- Code für Web und Entwicklung (CSS, Google Fonts) ist eingeklappt.
+- Hinweis, welches PNG für Instagram reicht.
+- Logo-Kacheln und Instagram-Vorlagen in drei Spalten, die Seite ist auf dem iPhone rund 15 % kürzer.
+- Maximal vier Schriftgrössen pro Abschnitt, alle Abstände auf dem 4 px Raster.
+- Schriften liegen in `assets/schriften/web/`, mit `font-display: swap`.
+- Farbfelder haben einen feinen Rand, damit Creme auf Creme und Tiefe auf Tiefe sichtbar bleiben.
+
+### Behoben
+- Ein englisches Bildlabel war noch deutsch.
+- Kopieren auf iOS: robuster Rückfall, und wenn alles scheitert, zeigt die Meldung den Wert zum Abschreiben.
+
+### Geprüft
+- 114 Links, 9 Logo-SVGs (nur Pfade), 6 Druck-PDFs (Format, 3 mm Beschnitt, CMYK), 3 ZIPs.
+- DE und EN ohne Text in der falschen Sprache.
+- Kontrast von Logos und Farbfeldern in hell und dunkel.
+- Lighthouse mobil: Performance 98, Accessibility 100, Best Practices 100.
+
+## Runde 1, 19. 12. 2026
+- Erste Version des Portals mit Logo, Farben, Typografie, Vorlagen, Bildsprache, Regeln, Downloads und Kontakt, DE und EN, hell und dunkel.

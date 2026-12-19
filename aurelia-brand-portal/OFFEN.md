@@ -18,3 +18,5 @@ Erledigt aus dem Brand Board: Logo, Visitenkarte, Gutschein, Terminkarte, Treuek
 - [ ] **Neues Eingangsbild in Palette 2**: die Visualisierung zeigt die Schrift noch in Gold.
 - [ ] **Brand Book** an Fairweb, damit es mit dem Board abgeglichen wird.
 - [ ] **Druckerei und Papier**: Name der Druckerei, damit CMYK auf deren Profil abgestimmt wird (heute Näherungswerte).
+- [ ] **Druckprofil der Druckerei** (FOGRA39, PSO Coated v3 oder ein eigenes). Die Druck-PDFs sind CMYK mit 3 mm Beschnitt, aber kein zertifiziertes PDF/X. Für Digitaldruck reicht das meist, für Offset passt Fairweb die Dateien an das Profil an.
+- [ ] **Kopieren auf dem iPhone kurz testen**, sobald das Portal online ist: in «Farben» auf einen HEX-Wert tippen und in Notizen einfügen. In der Testumgebung lief es in einem iPhone-Profil, ein echtes iPhone war nicht verfügbar.

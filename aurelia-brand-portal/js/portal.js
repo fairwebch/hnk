@@ -65,6 +65,10 @@
         if (v) el.setAttribute(p[0], v);
       });
     });
+    document.querySelectorAll("[data-copy-label]").forEach(function (el) {
+      var v = t("meta.copy_hex");
+      if (v) el.setAttribute("aria-label", v.replace("{v}", el.dataset.copy));
+    });
     document.querySelectorAll(".lang button").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
     });
@@ -94,12 +98,12 @@
   /* ------------------------------------------------------------ copy */
   var toast = document.querySelector(".toast");
   var toastTimer;
-  function showToast(msg) {
+  function showToast(msg, ms) {
     if (!toast) return;
     toast.textContent = msg;
     toast.classList.add("is-on");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { toast.classList.remove("is-on"); }, 1600);
+    toastTimer = setTimeout(function () { toast.classList.remove("is-on"); }, ms || 1600);
   }
   function copyText(text) {
     if (navigator.clipboard && window.isSecureContext) {
@@ -108,16 +112,26 @@
     return legacyCopy(text);
   }
   function legacyCopy(text) {
+    // Fallback for older iOS Safari and http: iOS only copies from a real selection
+    // range, so select the node contents and the text range, 16px avoids zooming.
     return new Promise(function (resolve, reject) {
       var ta = document.createElement("textarea");
       ta.value = text;
       ta.setAttribute("readonly", "");
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
+      ta.contentEditable = "true";
+      ta.style.cssText = "position:fixed;top:0;left:0;opacity:0;font-size:16px;";
       document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand("copy") ? resolve() : reject(); } catch (e) { reject(e); }
+      var range = document.createRange();
+      range.selectNodeContents(ta);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      ta.setSelectionRange(0, text.length);
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      sel.removeAllRanges();
       document.body.removeChild(ta);
+      if (ok) { resolve(); } else { reject(new Error("copy")); }
     });
   }
   document.addEventListener("click", function (ev) {
@@ -130,6 +144,8 @@
     }
     copyText(text).then(function () {
       showToast((t("meta.copied") || "Kopiert") + ": " + (text.length > 24 ? text.slice(0, 24) + "…" : text));
+    }, function () {
+      showToast((t("meta.copy_fail") || "Kopieren ging nicht:") + " " + text.slice(0, 40), 5000);
     });
   });
 
@@ -183,6 +199,13 @@
       });
     }, { rootMargin: "-30% 0px -65% 0px" });
     document.querySelectorAll("main .section").forEach(function (s) { io.observe(s); });
+  }
+
+  /* ------------------------------------------------------------ guide box */
+  var howto = document.getElementById("howto");
+  if (howto) {
+    if (read("aurelia-howto") === "closed") howto.open = false;
+    howto.addEventListener("toggle", function () { store("aurelia-howto", howto.open ? "open" : "closed"); });
   }
 
   /* ------------------------------------------------------------ start */

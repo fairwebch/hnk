@@ -17,3 +17,5 @@ python3 tools/aurelia/build_html.py
 - `build_html.py` index.html aus i18n.json
 - `board/` QR und Eingangsbild aus dem Brand Board Paleta 2 (Quelle für Druck und Mockup)
 - `screenshots/` Kontrollbilder hell/dunkel, mobil/desktop
+- `qa/check_files.py` prüft Links, SVG, PDF (Format, Beschnitt, CMYK), ZIP und Schriften
+- `qa/check_browser.js` prüft im Browser Sprache, Kontrast, Kopieren, Schriftgrössen und Overflow (Server auf Port 8765)
