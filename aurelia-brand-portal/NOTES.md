@@ -2,21 +2,28 @@
 
 Stanje: 19. 12. 2026. Autor: Fairweb (Dani) uz Claude Code.
 
-## 0. Najvažnije upozorenje
+## 0. Izvor istine: Brand Board Paleta 2
 
-Priloženi fajlovi **Brand Board Paleta 2 (index.html)** i **Brand Book** nisu stigli u radnu sesiju (nisu bili u repozitoriju ni u prilogu). Sve vrijednosti uzete su iz Danijevog briefa, koji ih eksplicitno navodi:
+Board je preuzet iz Danijevog artefakta «Aurelia Beauty Brand Board · Paleta 2» (18. 12. 2026), zajedno s `qr-termin.svg` i `ulaz-salona.jpg` (kopije u `tools/aurelia/board/`). Prva verzija portala nastala je bez njega, samo iz briefa; ovo je sada usklađeno s boardom:
 
-- Italiana (logo, naslovi), DM Sans (tekst)
-- Paleta 2: #DDCDB0 primarna, #F4EFE6 i #E9E0CF pozadine, #7F7F65 akcent, #595C49 tekst, #3A3A2E tamno
-- Logo: AURELIA BEAUTY u Italiani, dva reda i jedan red, letter-spacing 0.2em, podnaslov «Nails · Lashes · Brows · PMU» u DM Sans uppercase
-- Vizitka 85 × 55 mm, Gutschein DL 210 × 99 mm
+- **Logo u dva reda:** AURELIA i BEAUTY **iste veličine** (prije sam BEAUTY stavio na 50 %, pogrešno). Razmak redova 1.1, podnaslov DM Sans 500 na 0.168 veličine loga, sperrung 0.3em, kao `.bc-logo` u boardu.
+- **Vizitka, Gutschein, Terminkarte, Treuekarte, Dankeskarte, Aufkleber:** prenesene iz boarda 1 : 1 (raspored, cqw mjere pretvorene u mm, tekstovi). Treuekarte je nova u portalu, Dankeskarte je sada A6 položeno (148 × 105) kao u boardu.
+- **Pravi podaci iz boarda:** Natalija Rajkovic, Mythen Center Schwyz, Mythencenterstrasse 18, 6438 Ibach, 076 543 21 32, aureliabeauty.ch. QR iz boarda vodi na `https://aureliabeauty.ch/termin` (provjereno dekodiranjem iz PDF-a).
+- **Tamna boja za tisak Nacht #2A2B22** dolazi iz boarda (prednje strane tiskovina, tamna verzija boarda). Nije u paleti od šest boja iz briefa, zato je u portalu navedena kao posebna boja samo za tisak.
+- **Du umjesto Sie:** board kaže da se klijenticama obraća s du. Tonalität, primjeri i Instagram predlošci prebačeni na du. Tekstovi za Fairweb/tiskaru (kontakt u portalu) ostaju u Sie.
+- **«Logo auf Foto»** je sada vizualizacija ulaza iz boarda. Na slici je natpis još u zlatu (paleta 1), u portalu to piše ispod slike.
 
-Zato **razlike između boarda i booka nisu mogle biti provjerene**. Sve što je ispod označeno kao «odluka» treba usporediti s boardom čim ga imamo. Posebno: raspored elemenata na vizitki i Gutscheinu, omjer veličina u logu u dva reda, kontrast napomene iz boarda (ovdje su izračunate po WCAG-u, ne prepisane).
+Razlike board ↔ brief i moje odluke:
+- Board na stražnjoj strani vizitke uz web adresu ima Instagram ikonu. Stavio sam globus, jer je sadržaj web adresa, a Instagram handle još nije zauzet.
+- Na Treuekarti riječ GESCHENK u boardu je 2.2cqw i ne stane u krug od 12cqw. Smanjio sam na 1.5cqw.
+- Gutschein u boardu ima CSS za lukove (`.gv-arc`), ali ih HTML ne koristi. Ni ja ih nisam stavio.
+- Monogram: board za avatar koristi «A» u bež krugu. Datoteke monograma ostaju samo «A», krug se dodaje u primjeni.
+- Brand Book još nisam vidio; ako se razlikuje od boarda, vrijedi board.
 
 ## 1. Odluke koje sam donio sam
 
 ### Logo
-- **Dva reda (zweizeilig):** AURELIA u punoj veličini, BEAUTY na 50 %, ispod podnaslov u DM Sans Regular na 17 % visine glavnog reda. Sva tri reda imaju 0.2em sperrung, centrirano. Razmaci: 0.55 i 0.6 visine slova A.
+- **Dva reda (zweizeilig):** prema boardu, vidi točku 0. AURELIA i BEAUTY iste veličine i 0.2em, podnaslov DM Sans 500 s 0.3em. Za tiskovine postoji i varijanta bez podnaslova (`stacked_plain` u brandlib), kao u boardu na Dankeskarti i Aufkleberu.
 - **Jedan red (einzeilig):** AURELIA BEAUTY u istoj veličini, bez podnaslova (podnaslov bi na toj širini bio nečitljiv).
 - **Monogram:** samo «A» iz Italiane, bez okvira i kruga, da ne izmišljamo novi znak.
 - Tekst je pretvoren u krivulje s fontTools (glifovi iz Italiana-Regular.ttf i DM Sans 14pt Regular). Kerning iz GPOS-a nije primijenjen jer ga 0.2em sperrung ionako prekriva.
@@ -37,7 +44,7 @@ Zato **razlike između boarda i booka nisu mogle biti provjerene**. Sve što je 
 - Portal fontove servira sam (woff2, latin + latin-ext subset), bez poziva Googleu. Brže i bez revDSG pitanja. Google Fonts link je u portalu samo kao snippet za druge.
 
 ### Tekstovi i ton
-- **«Sie», ne «du»**, svugdje (web, Instagram, kartice). Za elegantan studio u Švicarskoj to je sigurniji izbor. Ako Natalija na Instagramu piše «du», promijeniti u Tonalität sekciji i u predlošcima (Story 2).
+- **«du»** prema boardu (vidi točku 0).
 - Švicarski njemački: bez ß, «», CHF 120.–, 09.30 Uhr. Bez Gedankenstricha, bez uskličnika, bez AI fraza (provjereno po Dani Skillu).
 - Primjeri rečenica su primjeri stila, ne tvrdnje o ponudi. Konkretne činjenice (cijene, radno vrijeme, termini) su u predlošcima u [uglatim zagradama].
 

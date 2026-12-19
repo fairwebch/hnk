@@ -1,7 +1,7 @@
 {
  "zip": {
   "path": "assets/aurelia-beauty-brand-assets.zip",
-  "bytes": 1679875
+  "bytes": 3232144
  },
  "files": [
   {
@@ -51,21 +51,21 @@
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-beige.svg",
    "ext": "SVG",
-   "bytes": 10478
+   "bytes": 10315
   },
   {
    "path": "assets/logo/svg/aurelia-beauty-zweizeilig-creme.svg",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-creme.svg",
    "ext": "SVG",
-   "bytes": 10478
+   "bytes": 10315
   },
   {
    "path": "assets/logo/svg/aurelia-beauty-zweizeilig-dunkel.svg",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-dunkel.svg",
    "ext": "SVG",
-   "bytes": 10478
+   "bytes": 10315
   },
   {
    "path": "assets/logo/png/aurelia-beauty-einzeilig-beige-1024.png",
@@ -198,63 +198,63 @@
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-beige-1024.png",
    "ext": "PNG",
-   "bytes": 32678
+   "bytes": 39697
   },
   {
    "path": "assets/logo/png/aurelia-beauty-zweizeilig-beige-2048.png",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-beige-2048.png",
    "ext": "PNG",
-   "bytes": 70531
+   "bytes": 84935
   },
   {
    "path": "assets/logo/png/aurelia-beauty-zweizeilig-beige-512.png",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-beige-512.png",
    "ext": "PNG",
-   "bytes": 14976
+   "bytes": 18062
   },
   {
    "path": "assets/logo/png/aurelia-beauty-zweizeilig-creme-1024.png",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-creme-1024.png",
    "ext": "PNG",
-   "bytes": 31749
+   "bytes": 38608
   },
   {
    "path": "assets/logo/png/aurelia-beauty-zweizeilig-creme-2048.png",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-creme-2048.png",
    "ext": "PNG",
-   "bytes": 68827
+   "bytes": 82931
   },
   {
    "path": "assets/logo/png/aurelia-beauty-zweizeilig-creme-512.png",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-creme-512.png",
    "ext": "PNG",
-   "bytes": 14554
+   "bytes": 17656
   },
   {
    "path": "assets/logo/png/aurelia-beauty-zweizeilig-dunkel-1024.png",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-dunkel-1024.png",
    "ext": "PNG",
-   "bytes": 31964
+   "bytes": 38993
   },
   {
    "path": "assets/logo/png/aurelia-beauty-zweizeilig-dunkel-2048.png",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-dunkel-2048.png",
    "ext": "PNG",
-   "bytes": 69210
+   "bytes": 83143
   },
   {
    "path": "assets/logo/png/aurelia-beauty-zweizeilig-dunkel-512.png",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-dunkel-512.png",
    "ext": "PNG",
-   "bytes": 14567
+   "bytes": 17703
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-einzeilig-beige.pdf",
@@ -303,49 +303,49 @@
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-beige.pdf",
    "ext": "PDF",
-   "bytes": 7522
+   "bytes": 7550
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-zweizeilig-creme.pdf",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-creme.pdf",
    "ext": "PDF",
-   "bytes": 7521
+   "bytes": 7546
   },
   {
    "path": "assets/logo/pdf/aurelia-beauty-zweizeilig-dunkel.pdf",
    "group": "logo",
    "name": "aurelia-beauty-zweizeilig-dunkel.pdf",
    "ext": "PDF",
-   "bytes": 7517
+   "bytes": 7544
   },
   {
    "path": "assets/logo/mockups/logo-auf-beige.png",
    "group": "mockups",
    "name": "logo-auf-beige.png",
    "ext": "PNG",
-   "bytes": 31398
+   "bytes": 36355
   },
   {
    "path": "assets/logo/mockups/logo-auf-creme.png",
    "group": "mockups",
    "name": "logo-auf-creme.png",
    "ext": "PNG",
-   "bytes": 31785
+   "bytes": 36980
   },
   {
    "path": "assets/logo/mockups/logo-auf-dunkel.png",
    "group": "mockups",
    "name": "logo-auf-dunkel.png",
    "ext": "PNG",
-   "bytes": 31810
+   "bytes": 37001
   },
   {
    "path": "assets/logo/mockups/logo-auf-foto.png",
    "group": "mockups",
    "name": "logo-auf-foto.png",
    "ext": "PNG",
-   "bytes": 24861
+   "bytes": 1448579
   },
   {
    "path": "assets/farben/aurelia-beauty-farben.ase",
@@ -422,14 +422,14 @@
    "group": "instagram",
    "name": "instagram-post-2-foto.png",
    "ext": "PNG",
-   "bytes": 25202
+   "bytes": 25674
   },
   {
    "path": "assets/vorlagen/instagram/instagram-post-2-foto.svg",
    "group": "instagram",
    "name": "instagram-post-2-foto.svg",
    "ext": "SVG",
-   "bytes": 2937
+   "bytes": 2938
   },
   {
    "path": "assets/vorlagen/instagram/instagram-post-3-info-dunkel.png",
@@ -464,63 +464,70 @@
    "group": "instagram",
    "name": "instagram-story-2-termine.png",
    "ext": "PNG",
-   "bytes": 54499
+   "bytes": 54254
   },
   {
    "path": "assets/vorlagen/instagram/instagram-story-2-termine.svg",
    "group": "instagram",
    "name": "instagram-story-2-termine.svg",
    "ext": "SVG",
-   "bytes": 2386
+   "bytes": 2381
   },
   {
    "path": "assets/vorlagen/instagram/instagram-story-3-buchen-dunkel.png",
    "group": "instagram",
    "name": "instagram-story-3-buchen-dunkel.png",
    "ext": "PNG",
-   "bytes": 53132
+   "bytes": 57679
   },
   {
    "path": "assets/vorlagen/instagram/instagram-story-3-buchen-dunkel.svg",
    "group": "instagram",
    "name": "instagram-story-3-buchen-dunkel.svg",
    "ext": "SVG",
-   "bytes": 11452
+   "bytes": 11289
   },
   {
    "path": "assets/vorlagen/druck/aurelia-beauty-dankeskarte-a6.pdf",
    "group": "druck",
    "name": "aurelia-beauty-dankeskarte-a6.pdf",
    "ext": "PDF",
-   "bytes": 22004
+   "bytes": 30596
   },
   {
    "path": "assets/vorlagen/druck/aurelia-beauty-gutschein-dl-210x99.pdf",
    "group": "druck",
    "name": "aurelia-beauty-gutschein-dl-210x99.pdf",
    "ext": "PDF",
-   "bytes": 39608
+   "bytes": 39881
   },
   {
    "path": "assets/vorlagen/druck/aurelia-beauty-sticker-rund-50mm.pdf",
    "group": "druck",
    "name": "aurelia-beauty-sticker-rund-50mm.pdf",
    "ext": "PDF",
-   "bytes": 20433
+   "bytes": 13105
   },
   {
    "path": "assets/vorlagen/druck/aurelia-beauty-terminkarte-85x55.pdf",
    "group": "druck",
    "name": "aurelia-beauty-terminkarte-85x55.pdf",
    "ext": "PDF",
-   "bytes": 30407
+   "bytes": 28198
+  },
+  {
+   "path": "assets/vorlagen/druck/aurelia-beauty-treuekarte-85x55.pdf",
+   "group": "druck",
+   "name": "aurelia-beauty-treuekarte-85x55.pdf",
+   "ext": "PDF",
+   "bytes": 29078
   },
   {
    "path": "assets/vorlagen/druck/aurelia-beauty-visitenkarte-85x55.pdf",
    "group": "druck",
    "name": "aurelia-beauty-visitenkarte-85x55.pdf",
    "ext": "PDF",
-   "bytes": 37486
+   "bytes": 41375
   },
   {
    "path": "assets/favicon/apple-touch-icon.png",
@@ -583,14 +590,14 @@
    "group": "favicon",
    "name": "og-image.png",
    "ext": "PNG",
-   "bytes": 23906
+   "bytes": 27669
   },
   {
    "path": "assets/favicon/og-image.svg",
    "group": "favicon",
    "name": "og-image.svg",
    "ext": "SVG",
-   "bytes": 13807
+   "bytes": 13644
   },
   {
    "path": "assets/favicon/site.webmanifest",

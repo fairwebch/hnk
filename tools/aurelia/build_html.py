@@ -235,6 +235,7 @@ def sec_farben():
   <header class="sec-head">{tx("h2", "farben.title", "h2", ' id="farben-h"')}{tx("p", "farben.lead", "lead")}</header>
   <ul class="swatches">{"".join(swatches)}</ul>
   {tx("p", "farben.approx_note", "note")}
+  {tx("p", "farben.nacht_note", "note")}
   {tx("h3", "farben.ratio_title", "h3 sub")}
   {tx("p", "farben.ratio_text")}
   {ratio}
@@ -362,13 +363,15 @@ def sec_vorlagen():
     posts = ig("instagram-post-1-ankuendigung", "post1", 540, 540) + ig("instagram-post-2-foto", "post2", 540, 540) + ig("instagram-post-3-info-dunkel", "post3", 540, 540)
     stories = ig("instagram-story-1-foto", "story1", 540, 960) + ig("instagram-story-2-termine", "story2", 540, 960) + ig("instagram-story-3-buchen-dunkel", "story3", 540, 960)
     prints = [("vk", "aurelia-beauty-visitenkarte-85x55", "card"), ("gs", "aurelia-beauty-gutschein-dl-210x99", "dl"),
-              ("tk", "aurelia-beauty-terminkarte-85x55", "card"), ("dk", "aurelia-beauty-dankeskarte-a6", "a6"),
-              ("st", "aurelia-beauty-sticker-rund-50mm", "round")]
+              ("tk", "aurelia-beauty-terminkarte-85x55", "card"), ("tr", "aurelia-beauty-treuekarte-85x55", "card"),
+              ("dk", "aurelia-beauty-dankeskarte-a6", "a6"), ("st", "aurelia-beauty-sticker-rund-50mm", "round")]
     from PIL import Image
     cards = []
     for key, stem, shape in prints:
         imgs = []
-        sides = [(1, "var_tief"), (2, "var_beige")] if shape == "round" else [(1, "front"), (2, "back")]
+        sides = {"round": [(1, "front")], "card": [(1, "front"), (2, "back")]}.get(shape, [(1, "front"), (2, "back")])
+        if key == "vk":
+            sides = [(1, "front"), (2, "back"), (3, "front_alt")]
         for i, side in sides:
             p = ASSETS / f"vorlagen/vorschau/{stem}-{i}.webp"
             w, h = Image.open(p).size

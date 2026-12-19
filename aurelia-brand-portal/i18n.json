@@ -45,7 +45,7 @@
     },
     "logo": {
       "title": "Logo",
-      "lead": "Ein Schriftzug in Italiana, in Grossbuchstaben und mit 0.2em gesperrt. Es gibt ihn zweizeilig mit Zusatz, einzeilig und als Monogramm.",
+      "lead": "Ein Schriftzug in Italiana, in Grossbuchstaben und mit 0.2em gesperrt. AURELIA und BEAUTY stehen gleich gross übereinander, darunter der Zusatz in DM Sans. Es gibt ihn zweizeilig, einzeilig und als Monogramm.",
       "stacked": "Zweizeilig",
       "stacked_use": "Das Hauptlogo. Für Visitenkarten, Gutscheine, Schaufenster und überall, wo genug Platz ist.",
       "horizontal": "Einzeilig",
@@ -71,7 +71,7 @@
       "mock_creme": "Auf Creme",
       "mock_beige": "Auf Beige",
       "mock_dunkel": "Auf Tiefe",
-      "mock_foto": "Auf Foto (Platzhalter)"
+      "mock_foto": "Eingang im Mythen Center, Visualisierung aus dem Brand Board. Schrift und Bögen hier noch in Gold aus Palette 1, umgesetzt werden sie in Moos #595C49."
     },
     "farben": {
       "title": "Farben",
@@ -102,7 +102,8 @@
       "c_large": "Nur grosse Titel und Linien",
       "c_no": "Nicht für Text",
       "files_title": "Farbdateien",
-      "css_title": "CSS-Variablen"
+      "css_title": "CSS-Variablen",
+      "nacht_note": "Druckfarbe Nacht #2A2B22 (RGB 42 43 34, CMYK 67 61 75 82, Näherungswert): die dunklen Vorderseiten von Visitenkarte, Gutschein und Karten, wie im Brand Board. Nur für Druck, nicht für Text am Bildschirm."
     },
     "typo": {
       "title": "Typografie",
@@ -125,7 +126,7 @@
       "sample_body": "Zu jeder Behandlung gehört ein kurzes Gespräch: Was wünschen Sie sich, wie pflegen Sie zu Hause, wann kommen Sie wieder.",
       "sample_label": "Mythen Center Ibach",
       "print_title": "Grössen im Druck",
-      "print_text": "Visitenkarte: Name 15 pt Italiana, Text 7 pt DM Sans, Label 5.6 pt. Gutschein: Titel 34 pt, Text 8 pt.",
+      "print_text": "Visitenkarte: Logo in 10.6 mm Schriftgrösse, Kontakt 7.2 pt DM Sans, Label 5.3 pt. Gutschein: Titel 38 pt Italiana, Felder 12 pt Italiana, Kontakt 7.4 pt DM Sans.",
       "files_title": "Schriften und Code",
       "zip": "Schriftenpaket mit Lizenz (ZIP)",
       "google": "Google Fonts Link",
@@ -154,8 +155,8 @@
     "ton": {
       "title": "Tonalität",
       "lead": "Aurelia schreibt ruhig, klar und genau. Ohne Eile und ohne Übertreibung.",
-      "p1_t": "Sie, nicht du",
-      "p1": "Auf Deutsch sprechen wir die Kundin mit Sie an, überall: Website, Instagram, Karten. Auf Englisch einfach you.",
+      "p1_t": "Du, wie im Studio",
+      "p1": "Auf Deutsch sprechen wir die Kundin mit du an, so wie Natalija es im Studio tut und wie es im Brand Board steht: Karten, Instagram, Website. Auf Englisch einfach you.",
       "p2_t": "Kurz und konkret",
       "p2": "Ein Gedanke pro Satz. Behandlung, Dauer und Preis nennen statt Gefühle beschreiben.",
       "p3_t": "Schweizer Schreibweise",
@@ -163,15 +164,15 @@
       "p4_t": "Leise Zeichen",
       "p4": "Keine Ausrufezeichen, keine Reihen von Emojis, keine Grossbuchstaben im Fliesstext.",
       "ex_title": "Fünf Beispielsätze",
-      "ex1_de": "Ihre Nägel, sauber gefeilt und in Ruhe lackiert.",
+      "ex1_de": "Deine Nägel, sauber gefeilt und in Ruhe lackiert.",
       "ex1_en": "Your nails, neatly filed and polished without rush.",
       "ex2_de": "Freie Termine diese Woche: Dienstag und Freitag.",
       "ex2_en": "Open appointments this week: Tuesday and Friday.",
-      "ex3_de": "Brauen, die zu Ihrem Gesicht passen. Nicht zum Trend.",
+      "ex3_de": "Brauen, die zu deinem Gesicht passen. Nicht zum Trend.",
       "ex3_en": "Brows that suit your face. Not the trend.",
       "ex4_de": "Vor jedem PMU nehmen wir uns Zeit für die Beratung.",
       "ex4_en": "Before any PMU treatment, we take time to talk it through.",
-      "ex5_de": "Danke für Ihren Besuch im Mythen Center. Bis zum nächsten Termin.",
+      "ex5_de": "Danke für deinen Besuch im Mythen Center. Bis zum nächsten Termin.",
       "ex5_en": "Thank you for visiting us at Mythen Center. See you at your next appointment.",
       "yes_title": "Diese Wörter passen",
       "yes": "gepflegt, natürlich, ruhig, sorgfältig, Termin, Behandlung, Beratung, Studio, Haltbarkeit, Pflege zu Hause",
@@ -192,21 +193,22 @@
       "story2": "Freie Termine",
       "story3": "Termin buchen, dunkel",
       "print_title": "Druck",
-      "print_note": "Alle PDF in CMYK, 3 mm Beschnitt rundum, Schriften eingebettet, Logo in Pfaden. TrimBox und BleedBox sind gesetzt.",
+      "print_note": "Gestaltung wie im Brand Board. Alle PDF in CMYK, 3 mm Beschnitt rundum, Schriften eingebettet, Logo in Pfaden, TrimBox und BleedBox gesetzt. Der QR-Code führt auf aureliabeauty.ch/termin. Papier laut Board: matt 350 g, alles in einer Bestellung.",
       "vk": "Visitenkarte",
-      "vk_f": "85 × 55 mm, Vorder- und Rückseite",
+      "vk_f": "85 × 55 mm. Vorderseite Nacht mit Logo in Beige, Rückseite Beige mit Kontakt und QR für Online-Termine. Dazu eine alternative Vorderseite in Beige.",
       "gs": "Gutschein",
-      "gs_f": "DL 210 × 99 mm, Vorder- und Rückseite",
+      "gs_f": "DL 210 × 99 mm. Felder für Für, Betrag, Ort, Datum und Unterschrift werden von Hand ausgefüllt. Ohne Ablaufdatum, passt in ein DL-Couvert.",
       "tk": "Terminkarte",
-      "tk_f": "85 × 55 mm, Vorder- und Rückseite",
+      "tk_f": "85 × 55 mm. Datum, Uhrzeit und Behandlung, die Kundin bekommt sie nach dem Termin.",
       "dk": "Dankeskarte",
-      "dk_f": "A6 105 × 148 mm, Vorder- und Rückseite",
-      "st": "Sticker rund",
-      "st_f": "50 mm, zwei Farben, Schnittkontur als Sonderfarbe «CutContour»",
+      "dk_f": "A6 quer 148 × 105 mm. Liegt einem Gutschein oder einer Tüte mit Produkten bei.",
+      "st": "Aufkleber rund",
+      "st_f": "Ø 50 mm, für Tüten, Schachteln und Gutschein-Couverts. Schnittkontur als Sonderfarbe «CutContour».",
       "front": "Vorderseite",
       "back": "Rückseite",
-      "var_tief": "Tiefe",
-      "var_beige": "Beige"
+      "tr": "Treuekarte",
+      "tr_f": "85 × 55 mm. Zehn Felder für Stempel, die zehnte Behandlung ist das Geschenk.",
+      "front_alt": "Alternative Vorderseite"
     },
     "regeln": {
       "title": "Do's & Don'ts",
@@ -257,7 +259,7 @@
       "lead": "Fehlt eine Datei, braucht die Druckerei ein anderes Format oder stimmt etwas nicht? Schreiben Sie uns.",
       "agency": "Portal und Dateien",
       "studio": "Studio",
-      "studio_addr": "Aurelia Beauty, Mythen Center, 6438 Ibach SZ",
+      "studio_addr": "Aurelia Beauty, Natalija Rajkovic, Mythen Center Schwyz, Mythencenterstrasse 18, 6438 Ibach, 076 543 21 32",
       "foot": "Interner Link für Aurelia Beauty und Partner. Nicht für Suchmaschinen."
     }
   },
@@ -307,7 +309,7 @@
     },
     "logo": {
       "title": "Logo",
-      "lead": "A wordmark set in Italiana, in capitals with 0.2em letter spacing. It comes stacked with the descriptor, on one line and as a monogram.",
+      "lead": "A wordmark set in Italiana, in capitals with 0.2em letter spacing. AURELIA and BEAUTY sit on top of each other at the same size, with the descriptor in DM Sans below. It comes stacked, on one line and as a monogram.",
       "stacked": "Stacked",
       "stacked_use": "The main logo. For business cards, vouchers, the shop window and wherever there is enough room.",
       "horizontal": "One line",
@@ -333,7 +335,7 @@
       "mock_creme": "On Cream",
       "mock_beige": "On Beige",
       "mock_dunkel": "On Depth",
-      "mock_foto": "On a photo (placeholder)"
+      "mock_foto": "Entrance at Mythen Center, visual from the brand board. Lettering and arcs are still gold from palette 1 here; they are produced in Moss #595C49."
     },
     "farben": {
       "title": "Colours",
@@ -364,7 +366,8 @@
       "c_large": "Large headings and lines only",
       "c_no": "Not for text",
       "files_title": "Colour files",
-      "css_title": "CSS variables"
+      "css_title": "CSS variables",
+      "nacht_note": "Print colour Night #2A2B22 (RGB 42 43 34, CMYK 67 61 75 82, approximation): the dark fronts of the business card, voucher and cards, as on the brand board. Print only, not for text on screen."
     },
     "typo": {
       "title": "Typography",
@@ -387,7 +390,7 @@
       "sample_body": "Every treatment starts with a short talk: what you would like, how you care for it at home, when you come back.",
       "sample_label": "Mythen Center Ibach",
       "print_title": "Sizes in print",
-      "print_text": "Business card: name 15 pt Italiana, text 7 pt DM Sans, label 5.6 pt. Voucher: heading 34 pt, text 8 pt.",
+      "print_text": "Business card: logo at a 10.6 mm type size, contact 7.2 pt DM Sans, label 5.3 pt. Voucher: heading 38 pt Italiana, fields 12 pt Italiana, contact 7.4 pt DM Sans.",
       "files_title": "Fonts and code",
       "zip": "Font package with licence (ZIP)",
       "google": "Google Fonts link",
@@ -416,8 +419,8 @@
     "ton": {
       "title": "Tone of voice",
       "lead": "Aurelia writes calmly, clearly and precisely. No rush, no exaggeration.",
-      "p1_t": "Sie, not du",
-      "p1": "In German we address clients formally with Sie, everywhere: website, Instagram, cards. In English simply you.",
+      "p1_t": "Du, as in the studio",
+      "p1": "In German we address clients with du, the way Natalija does in the studio and as the brand board says: cards, Instagram, website. In English simply you.",
       "p2_t": "Short and specific",
       "p2": "One thought per sentence. Name the treatment, time and price instead of describing feelings.",
       "p3_t": "Swiss spelling",
@@ -425,15 +428,15 @@
       "p4_t": "Quiet punctuation",
       "p4": "No exclamation marks, no rows of emojis, no capitals in running text.",
       "ex_title": "Five example sentences",
-      "ex1_de": "Ihre Nägel, sauber gefeilt und in Ruhe lackiert.",
+      "ex1_de": "Deine Nägel, sauber gefeilt und in Ruhe lackiert.",
       "ex1_en": "Your nails, neatly filed and polished without rush.",
       "ex2_de": "Freie Termine diese Woche: Dienstag und Freitag.",
       "ex2_en": "Open appointments this week: Tuesday and Friday.",
-      "ex3_de": "Brauen, die zu Ihrem Gesicht passen. Nicht zum Trend.",
+      "ex3_de": "Brauen, die zu deinem Gesicht passen. Nicht zum Trend.",
       "ex3_en": "Brows that suit your face. Not the trend.",
       "ex4_de": "Vor jedem PMU nehmen wir uns Zeit für die Beratung.",
       "ex4_en": "Before any PMU treatment, we take time to talk it through.",
-      "ex5_de": "Danke für Ihren Besuch im Mythen Center. Bis zum nächsten Termin.",
+      "ex5_de": "Danke für deinen Besuch im Mythen Center. Bis zum nächsten Termin.",
       "ex5_en": "Thank you for visiting us at Mythen Center. See you at your next appointment.",
       "yes_title": "Words that fit",
       "yes": "well kept, natural, calm, careful, appointment, treatment, consultation, studio, durability, aftercare",
@@ -454,21 +457,22 @@
       "story2": "Open appointments",
       "story3": "Book an appointment, dark",
       "print_title": "Print",
-      "print_note": "All PDFs in CMYK, 3 mm bleed on every side, fonts embedded, logo as outlines. TrimBox and BleedBox are set.",
+      "print_note": "Design as on the brand board. All PDFs in CMYK, 3 mm bleed on every side, fonts embedded, logo as outlines, TrimBox and BleedBox set. The QR code leads to aureliabeauty.ch/termin. Paper as on the board: matt 350 gsm, all in one order.",
       "vk": "Business card",
-      "vk_f": "85 × 55 mm, front and back",
+      "vk_f": "85 × 55 mm. Front in Night with the logo in beige, back in beige with contact details and a QR code for online booking. Plus an alternative beige front.",
       "gs": "Gift voucher",
-      "gs_f": "DL 210 × 99 mm, front and back",
+      "gs_f": "DL 210 × 99 mm. Fields for recipient, amount, place, date and signature are filled in by hand. No expiry date, fits a DL envelope.",
       "tk": "Appointment card",
-      "tk_f": "85 × 55 mm, front and back",
+      "tk_f": "85 × 55 mm. Date, time and treatment, handed to the client after the appointment.",
       "dk": "Thank-you card",
-      "dk_f": "A6 105 × 148 mm, front and back",
+      "dk_f": "A6 landscape 148 × 105 mm. Goes with a voucher or into a bag with products.",
       "st": "Round sticker",
-      "st_f": "50 mm, two colours, cut line as spot colour «CutContour»",
+      "st_f": "Ø 50 mm, for bags, boxes and voucher envelopes. Cut contour as spot colour “CutContour”.",
       "front": "Front",
       "back": "Back",
-      "var_tief": "Depth",
-      "var_beige": "Beige"
+      "tr": "Loyalty card",
+      "tr_f": "85 × 55 mm. Ten stamp fields, the tenth treatment is the gift.",
+      "front_alt": "Alternative front"
     },
     "regeln": {
       "title": "Do's & Don'ts",
@@ -519,7 +523,7 @@
       "lead": "Missing a file, does the printer need another format or is something wrong? Write to us.",
       "agency": "Portal and files",
       "studio": "Studio",
-      "studio_addr": "Aurelia Beauty, Mythen Center, 6438 Ibach SZ",
+      "studio_addr": "Aurelia Beauty, Natalija Rajkovic, Mythen Center Schwyz, Mythencenterstrasse 18, 6438 Ibach, 076 543 21 32",
       "foot": "Internal link for Aurelia Beauty and partners. Not for search engines."
     }
   }

@@ -327,7 +327,7 @@ def instagram_templates():
     logo, lw, lh = B.logo_group("horizontal", C["tief"], W / 2, 905, target_width=420)
     inner = (f'<rect width="{W}" height="{W}" fill="{C["creme"]}"/>'
              f'{photo(0, 0, W, 760, "Arbeit im Detail, Tageslicht, Quadrat")}'
-             f'{t("Zeit für Ihre Hände", W / 2, 850, 52, C["tief"], "Italiana", anchor="middle", ls=0.03)}'
+             f'{t("Zeit für deine Hände", W / 2, 850, 52, C["tief"], "Italiana", anchor="middle", ls=0.03)}'
              f'{logo}')
     out.append(("instagram-post-2-foto", W, W, inner, "Instagram Post 2, Foto mit Titel"))
     # Post 3: dunkel, Info
@@ -360,7 +360,7 @@ def instagram_templates():
     inner = (f'<rect width="{W}" height="{H}" fill="{C["creme"]}"/>{mono}'
              f'{t("Freie Termine", W / 2, 600, 112, C["tief"], "Italiana", anchor="middle", ls=0.04)}{rows}'
              f'<line x1="120" y1="1350" x2="{W - 120}" y2="1350" stroke="{C["beige"]}" stroke-width="2"/>'
-             f'{t("Antworten Sie direkt auf diese Story", W / 2, 1520, 36, C["text"], anchor="middle")}'
+             f'{t("Antworte direkt auf diese Story", W / 2, 1520, 36, C["text"], anchor="middle")}'
              f'{t("Mythen Center Ibach", W / 2, 1760, 24, C["oliv"], weight=500, ls=0.2, anchor="middle", upper=True)}')
     out.append(("instagram-story-2-termine", W, H, inner, "Instagram Story 2, Freie Termine"))
     logo, lw, lh = B.logo_group("stacked", C["creme"], W / 2, 520, target_width=720)
@@ -400,18 +400,15 @@ def build_mockups():
         png_from_svg(svg, out)
         im = Image.open(out).convert("RGB")
         im.save(ASSETS / "logo/mockups" / f"{name}.webp", "WEBP", quality=85)
-    # on a photo: stand-in surface until real photos exist
-    logo, lw, lh = B.logo_group("horizontal", C["creme"], W / 2, 0, target_width=900)
-    logo, lw, lh = B.logo_group("horizontal", C["creme"], W / 2, (H - lh) / 2, target_width=900)
-    stand = (f'<rect width="{W}" height="{H}" fill="#9a9278"/>'
-             f'<rect x="0" y="0" width="{W * 0.58}" height="{H}" fill="#8c866d"/>'
-             f'<rect x="{W * 0.58}" y="{H * 0.62}" width="{W * 0.42}" height="{H * 0.38}" fill="#a69f86"/>'
-             f'<rect width="{W}" height="{H}" fill="{C["tief"]}" opacity="0.28"/>')
-    lab = t("PLATZHALTER: ECHTES FOTO FOLGT", 60, H - 60, 22, C["creme"], weight=500, ls=0.2)
-    svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}">{stand}{logo}{lab}</svg>'
-    png_from_svg(svg, ASSETS / "logo/mockups/logo-auf-foto.png")
-    Image.open(ASSETS / "logo/mockups/logo-auf-foto.png").convert("RGB").save(
-        ASSETS / "logo/mockups/logo-auf-foto.webp", "WEBP", quality=85)
+    # on a photo: the salon entrance visual from the Brand Board (board/ulaz-salona.jpg),
+    # cropped to the 16:10 frame of the other examples
+    im = Image.open(B.HERE / "board/ulaz-salona.jpg").convert("RGB")
+    w, h = im.size
+    ch = round(w * 10 / 16)
+    top = round((h - ch) * 0.45)
+    im = im.crop((0, top, w, top + ch)).resize((W, H), Image.LANCZOS)
+    im.save(ASSETS / "logo/mockups/logo-auf-foto.png", optimize=True)
+    im.save(ASSETS / "logo/mockups/logo-auf-foto.webp", "WEBP", quality=85)
 
 
 if __name__ == "__main__":

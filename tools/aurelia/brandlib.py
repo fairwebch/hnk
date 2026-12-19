@@ -77,6 +77,7 @@ DMSANS_MED = Face("DMSans-Medium.ttf")
 
 TAGLINE = "NAILS · LASHES · BROWS · PMU"
 TRACK = 0.2  # letter-spacing 0.2em from the brand board
+TAG_TRACK = 0.3  # tagline letter-spacing on the board (.bc-sub)
 
 
 def logo_runs(variant):
@@ -94,25 +95,30 @@ def logo_runs(variant):
         b = ITALIANA.ink_bounds(word, main, TRACK)
         runs.append((ITALIANA, word, main, -b[0], cap, TRACK))
         width, height = b[2] - b[0], cap
-    elif variant == "stacked":
+    elif variant in ("stacked", "stacked_plain"):
+        # Brand Board: AURELIA and BEAUTY the same size, line-height 1.1,
+        # tagline DM Sans 500 at 0.168 of the logo size, letter-spacing 0.3em,
+        # 0.16 below the second line box (values from the board's .bc-logo CSS).
         b1 = ITALIANA.ink_bounds("AURELIA", main, TRACK)
-        w1 = b1[2] - b1[0]
-        second = main * 0.5
-        cap2 = ITALIANA.cap / ITALIANA.upm * second
-        b2 = ITALIANA.ink_bounds("BEAUTY", second, TRACK)
-        w2 = b2[2] - b2[0]
-        tag = main * 0.17
-        capt = DMSANS.cap / DMSANS.upm * tag
-        bt = DMSANS.ink_bounds(TAGLINE, tag, TRACK)
-        wt = bt[2] - bt[0]
-        width = max(w1, w2, wt)
+        b2 = ITALIANA.ink_bounds("BEAUTY", main, TRACK)
+        w1, w2 = b1[2] - b1[0], b2[2] - b2[0]
         y1 = cap
-        y2 = y1 + cap * 0.55 + cap2
-        y3 = y2 + cap * 0.6 + capt
+        y2 = y1 + main * 1.1
+        width = max(w1, w2)
+        height = y2
+        tagrun = None
+        if variant == "stacked":
+            tag = main * 0.168
+            bt = DMSANS_MED.ink_bounds(TAGLINE, tag, TAG_TRACK)
+            wt = bt[2] - bt[0]
+            y3 = y1 + main * (2.552 - 0.889)
+            width = max(width, wt)
+            height = y3
+            tagrun = (DMSANS_MED, TAGLINE, tag, (width - wt) / 2 - bt[0], y3, TAG_TRACK)
         runs.append((ITALIANA, "AURELIA", main, (width - w1) / 2 - b1[0], y1, TRACK))
-        runs.append((ITALIANA, "BEAUTY", second, (width - w2) / 2 - b2[0], y2, TRACK))
-        runs.append((DMSANS, TAGLINE, tag, (width - wt) / 2 - bt[0], y3, TRACK))
-        height = y3
+        runs.append((ITALIANA, "BEAUTY", main, (width - w2) / 2 - b2[0], y2, TRACK))
+        if tagrun:
+            runs.append(tagrun)
     elif variant == "monogram":
         size = 100.0
         b = ITALIANA.ink_bounds("A", size)

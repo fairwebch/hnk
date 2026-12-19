@@ -405,7 +405,6 @@ main { padding-inline: var(--s3); }
 .print-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); align-items: start; }
 .side img { width: 100%; border: 1px solid var(--line); }
 .print-round .side img { border-radius: 50%; }
-.print-a6 .print-imgs { max-width: 26rem; }
 .print-round .print-imgs { max-width: 22rem; }
 .side figcaption { font-size: var(--t-label); letter-spacing: 0.15em; text-transform: uppercase; margin-top: 0.4rem; }
 .print-meta { display: grid; gap: var(--s1); align-content: start; justify-items: start; }
