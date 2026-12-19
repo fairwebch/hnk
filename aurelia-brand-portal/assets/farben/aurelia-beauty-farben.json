@@ -1,0 +1,128 @@
+[
+  {
+    "key": "creme",
+    "name_de": "Creme",
+    "name_en": "Cream",
+    "role_de": "Hauptfläche, Hintergrund",
+    "role_en": "Main surface, background",
+    "hex": "#F4EFE6",
+    "rgb": [
+      244,
+      239,
+      230
+    ],
+    "cmyk": [
+      3,
+      4,
+      9,
+      0
+    ],
+    "contrast_on_creme": 1.0,
+    "contrast_on_tief": 10.05
+  },
+  {
+    "key": "sand",
+    "name_de": "Sand",
+    "name_en": "Sand",
+    "role_de": "Zweite Fläche, Bänder",
+    "role_en": "Second surface, bands",
+    "hex": "#E9E0CF",
+    "rgb": [
+      233,
+      224,
+      207
+    ],
+    "cmyk": [
+      8,
+      10,
+      18,
+      0
+    ],
+    "contrast_on_creme": 1.14,
+    "contrast_on_tief": 8.78
+  },
+  {
+    "key": "beige",
+    "name_de": "Beige",
+    "name_en": "Beige",
+    "role_de": "Primärfarbe der Marke",
+    "role_en": "Primary brand colour",
+    "hex": "#DDCDB0",
+    "rgb": [
+      221,
+      205,
+      176
+    ],
+    "cmyk": [
+      13,
+      17,
+      33,
+      0
+    ],
+    "contrast_on_creme": 1.36,
+    "contrast_on_tief": 7.36
+  },
+  {
+    "key": "oliv",
+    "name_de": "Olivgrau",
+    "name_en": "Olive grey",
+    "role_de": "Akzent, Linien, Details",
+    "role_en": "Accent, lines, details",
+    "hex": "#7F7F65",
+    "rgb": [
+      127,
+      127,
+      101
+    ],
+    "cmyk": [
+      51,
+      41,
+      67,
+      15
+    ],
+    "contrast_on_creme": 3.58,
+    "contrast_on_tief": 2.81
+  },
+  {
+    "key": "text",
+    "name_de": "Moos",
+    "name_en": "Moss",
+    "role_de": "Fliesstext",
+    "role_en": "Body text",
+    "hex": "#595C49",
+    "rgb": [
+      89,
+      92,
+      73
+    ],
+    "cmyk": [
+      61,
+      50,
+      76,
+      39
+    ],
+    "contrast_on_creme": 6.01,
+    "contrast_on_tief": 1.67
+  },
+  {
+    "key": "tief",
+    "name_de": "Tiefe",
+    "name_en": "Depth",
+    "role_de": "Logo, Titel, dunkle Flächen",
+    "role_en": "Logo, headings, dark surfaces",
+    "hex": "#3A3A2E",
+    "rgb": [
+      58,
+      58,
+      46
+    ],
+    "cmyk": [
+      65,
+      60,
+      82,
+      72
+    ],
+    "contrast_on_creme": 10.05,
+    "contrast_on_tief": 1.0
+  }
+]

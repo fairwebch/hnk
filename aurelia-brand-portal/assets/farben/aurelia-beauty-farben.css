@@ -1,0 +1,14 @@
+:root {
+  /* Aurelia Beauty, Paleta 2 */
+  --aurelia-creme: #F4EFE6; /* Creme */
+  --aurelia-sand: #E9E0CF; /* Sand */
+  --aurelia-beige: #DDCDB0; /* Beige */
+  --aurelia-oliv: #7F7F65; /* Olivgrau */
+  --aurelia-text: #595C49; /* Moos */
+  --aurelia-tief: #3A3A2E; /* Tiefe */
+
+  /* Schriften */
+  --aurelia-font-display: 'Italiana', 'Times New Roman', serif;
+  --aurelia-font-text: 'DM Sans', system-ui, sans-serif;
+  --aurelia-tracking-logo: 0.2em;
+}

@@ -1,0 +1,603 @@
+{
+ "zip": {
+  "path": "assets/aurelia-beauty-brand-assets.zip",
+  "bytes": 1679875
+ },
+ "files": [
+  {
+   "path": "assets/logo/svg/aurelia-beauty-einzeilig-beige.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-beige.svg",
+   "ext": "SVG",
+   "bytes": 1964
+  },
+  {
+   "path": "assets/logo/svg/aurelia-beauty-einzeilig-creme.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-creme.svg",
+   "ext": "SVG",
+   "bytes": 1964
+  },
+  {
+   "path": "assets/logo/svg/aurelia-beauty-einzeilig-dunkel.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-dunkel.svg",
+   "ext": "SVG",
+   "bytes": 1964
+  },
+  {
+   "path": "assets/logo/svg/aurelia-beauty-monogramm-beige.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-beige.svg",
+   "ext": "SVG",
+   "bytes": 319
+  },
+  {
+   "path": "assets/logo/svg/aurelia-beauty-monogramm-creme.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-creme.svg",
+   "ext": "SVG",
+   "bytes": 319
+  },
+  {
+   "path": "assets/logo/svg/aurelia-beauty-monogramm-dunkel.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-dunkel.svg",
+   "ext": "SVG",
+   "bytes": 319
+  },
+  {
+   "path": "assets/logo/svg/aurelia-beauty-zweizeilig-beige.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-beige.svg",
+   "ext": "SVG",
+   "bytes": 10478
+  },
+  {
+   "path": "assets/logo/svg/aurelia-beauty-zweizeilig-creme.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-creme.svg",
+   "ext": "SVG",
+   "bytes": 10478
+  },
+  {
+   "path": "assets/logo/svg/aurelia-beauty-zweizeilig-dunkel.svg",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-dunkel.svg",
+   "ext": "SVG",
+   "bytes": 10478
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-beige-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-beige-1024.png",
+   "ext": "PNG",
+   "bytes": 13133
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-beige-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-beige-2048.png",
+   "ext": "PNG",
+   "bytes": 28688
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-beige-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-beige-512.png",
+   "ext": "PNG",
+   "bytes": 6412
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-creme-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-creme-1024.png",
+   "ext": "PNG",
+   "bytes": 12744
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-creme-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-creme-2048.png",
+   "ext": "PNG",
+   "bytes": 27891
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-creme-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-creme-512.png",
+   "ext": "PNG",
+   "bytes": 6198
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-dunkel-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-dunkel-1024.png",
+   "ext": "PNG",
+   "bytes": 12809
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-dunkel-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-dunkel-2048.png",
+   "ext": "PNG",
+   "bytes": 28106
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-einzeilig-dunkel-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-dunkel-512.png",
+   "ext": "PNG",
+   "bytes": 6207
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-beige-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-beige-1024.png",
+   "ext": "PNG",
+   "bytes": 27804
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-beige-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-beige-2048.png",
+   "ext": "PNG",
+   "bytes": 64150
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-beige-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-beige-512.png",
+   "ext": "PNG",
+   "bytes": 12241
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-creme-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-creme-1024.png",
+   "ext": "PNG",
+   "bytes": 27408
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-creme-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-creme-2048.png",
+   "ext": "PNG",
+   "bytes": 63331
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-creme-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-creme-512.png",
+   "ext": "PNG",
+   "bytes": 11973
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-dunkel-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-dunkel-1024.png",
+   "ext": "PNG",
+   "bytes": 27392
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-dunkel-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-dunkel-2048.png",
+   "ext": "PNG",
+   "bytes": 63262
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-monogramm-dunkel-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-dunkel-512.png",
+   "ext": "PNG",
+   "bytes": 12007
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-beige-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-beige-1024.png",
+   "ext": "PNG",
+   "bytes": 32678
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-beige-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-beige-2048.png",
+   "ext": "PNG",
+   "bytes": 70531
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-beige-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-beige-512.png",
+   "ext": "PNG",
+   "bytes": 14976
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-creme-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-creme-1024.png",
+   "ext": "PNG",
+   "bytes": 31749
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-creme-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-creme-2048.png",
+   "ext": "PNG",
+   "bytes": 68827
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-creme-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-creme-512.png",
+   "ext": "PNG",
+   "bytes": 14554
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-dunkel-1024.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-dunkel-1024.png",
+   "ext": "PNG",
+   "bytes": 31964
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-dunkel-2048.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-dunkel-2048.png",
+   "ext": "PNG",
+   "bytes": 69210
+  },
+  {
+   "path": "assets/logo/png/aurelia-beauty-zweizeilig-dunkel-512.png",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-dunkel-512.png",
+   "ext": "PNG",
+   "bytes": 14567
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-einzeilig-beige.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-beige.pdf",
+   "ext": "PDF",
+   "bytes": 2535
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-einzeilig-creme.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-creme.pdf",
+   "ext": "PDF",
+   "bytes": 2534
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-einzeilig-dunkel.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-einzeilig-dunkel.pdf",
+   "ext": "PDF",
+   "bytes": 2530
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-monogramm-beige.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-beige.pdf",
+   "ext": "PDF",
+   "bytes": 1125
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-monogramm-creme.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-creme.pdf",
+   "ext": "PDF",
+   "bytes": 1126
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-monogramm-dunkel.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-monogramm-dunkel.pdf",
+   "ext": "PDF",
+   "bytes": 1123
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-zweizeilig-beige.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-beige.pdf",
+   "ext": "PDF",
+   "bytes": 7522
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-zweizeilig-creme.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-creme.pdf",
+   "ext": "PDF",
+   "bytes": 7521
+  },
+  {
+   "path": "assets/logo/pdf/aurelia-beauty-zweizeilig-dunkel.pdf",
+   "group": "logo",
+   "name": "aurelia-beauty-zweizeilig-dunkel.pdf",
+   "ext": "PDF",
+   "bytes": 7517
+  },
+  {
+   "path": "assets/logo/mockups/logo-auf-beige.png",
+   "group": "mockups",
+   "name": "logo-auf-beige.png",
+   "ext": "PNG",
+   "bytes": 31398
+  },
+  {
+   "path": "assets/logo/mockups/logo-auf-creme.png",
+   "group": "mockups",
+   "name": "logo-auf-creme.png",
+   "ext": "PNG",
+   "bytes": 31785
+  },
+  {
+   "path": "assets/logo/mockups/logo-auf-dunkel.png",
+   "group": "mockups",
+   "name": "logo-auf-dunkel.png",
+   "ext": "PNG",
+   "bytes": 31810
+  },
+  {
+   "path": "assets/logo/mockups/logo-auf-foto.png",
+   "group": "mockups",
+   "name": "logo-auf-foto.png",
+   "ext": "PNG",
+   "bytes": 24861
+  },
+  {
+   "path": "assets/farben/aurelia-beauty-farben.ase",
+   "group": "farben",
+   "name": "aurelia-beauty-farben.ase",
+   "ext": "ASE",
+   "bytes": 400
+  },
+  {
+   "path": "assets/farben/aurelia-beauty-farben.css",
+   "group": "farben",
+   "name": "aurelia-beauty-farben.css",
+   "ext": "CSS",
+   "bytes": 454
+  },
+  {
+   "path": "assets/farben/aurelia-beauty-farben.json",
+   "group": "farben",
+   "name": "aurelia-beauty-farben.json",
+   "ext": "JSON",
+   "bytes": 2099
+  },
+  {
+   "path": "assets/farben/aurelia-beauty-farben.txt",
+   "group": "farben",
+   "name": "aurelia-beauty-farben.txt",
+   "ext": "TXT",
+   "bytes": 496
+  },
+  {
+   "path": "assets/schriften/OFL-DMSans.txt",
+   "group": "schriften",
+   "name": "OFL-DMSans.txt",
+   "ext": "TXT",
+   "bytes": 4482
+  },
+  {
+   "path": "assets/schriften/OFL-Italiana.txt",
+   "group": "schriften",
+   "name": "OFL-Italiana.txt",
+   "ext": "TXT",
+   "bytes": 4393
+  },
+  {
+   "path": "assets/schriften/aurelia-beauty-schriften.css",
+   "group": "schriften",
+   "name": "aurelia-beauty-schriften.css",
+   "ext": "CSS",
+   "bytes": 890
+  },
+  {
+   "path": "assets/schriften/aurelia-beauty-schriften.zip",
+   "group": "schriften",
+   "name": "aurelia-beauty-schriften.zip",
+   "ext": "ZIP",
+   "bytes": 423050
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-post-1-ankuendigung.png",
+   "group": "instagram",
+   "name": "instagram-post-1-ankuendigung.png",
+   "ext": "PNG",
+   "bytes": 39298
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-post-1-ankuendigung.svg",
+   "group": "instagram",
+   "name": "instagram-post-1-ankuendigung.svg",
+   "ext": "SVG",
+   "bytes": 1388
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-post-2-foto.png",
+   "group": "instagram",
+   "name": "instagram-post-2-foto.png",
+   "ext": "PNG",
+   "bytes": 25202
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-post-2-foto.svg",
+   "group": "instagram",
+   "name": "instagram-post-2-foto.svg",
+   "ext": "SVG",
+   "bytes": 2937
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-post-3-info-dunkel.png",
+   "group": "instagram",
+   "name": "instagram-post-3-info-dunkel.png",
+   "ext": "PNG",
+   "bytes": 45320
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-post-3-info-dunkel.svg",
+   "group": "instagram",
+   "name": "instagram-post-3-info-dunkel.svg",
+   "ext": "SVG",
+   "bytes": 1727
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-story-1-foto.png",
+   "group": "instagram",
+   "name": "instagram-story-1-foto.png",
+   "ext": "PNG",
+   "bytes": 42375
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-story-1-foto.svg",
+   "group": "instagram",
+   "name": "instagram-story-1-foto.svg",
+   "ext": "SVG",
+   "bytes": 3107
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-story-2-termine.png",
+   "group": "instagram",
+   "name": "instagram-story-2-termine.png",
+   "ext": "PNG",
+   "bytes": 54499
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-story-2-termine.svg",
+   "group": "instagram",
+   "name": "instagram-story-2-termine.svg",
+   "ext": "SVG",
+   "bytes": 2386
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-story-3-buchen-dunkel.png",
+   "group": "instagram",
+   "name": "instagram-story-3-buchen-dunkel.png",
+   "ext": "PNG",
+   "bytes": 53132
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-story-3-buchen-dunkel.svg",
+   "group": "instagram",
+   "name": "instagram-story-3-buchen-dunkel.svg",
+   "ext": "SVG",
+   "bytes": 11452
+  },
+  {
+   "path": "assets/vorlagen/druck/aurelia-beauty-dankeskarte-a6.pdf",
+   "group": "druck",
+   "name": "aurelia-beauty-dankeskarte-a6.pdf",
+   "ext": "PDF",
+   "bytes": 22004
+  },
+  {
+   "path": "assets/vorlagen/druck/aurelia-beauty-gutschein-dl-210x99.pdf",
+   "group": "druck",
+   "name": "aurelia-beauty-gutschein-dl-210x99.pdf",
+   "ext": "PDF",
+   "bytes": 39608
+  },
+  {
+   "path": "assets/vorlagen/druck/aurelia-beauty-sticker-rund-50mm.pdf",
+   "group": "druck",
+   "name": "aurelia-beauty-sticker-rund-50mm.pdf",
+   "ext": "PDF",
+   "bytes": 20433
+  },
+  {
+   "path": "assets/vorlagen/druck/aurelia-beauty-terminkarte-85x55.pdf",
+   "group": "druck",
+   "name": "aurelia-beauty-terminkarte-85x55.pdf",
+   "ext": "PDF",
+   "bytes": 30407
+  },
+  {
+   "path": "assets/vorlagen/druck/aurelia-beauty-visitenkarte-85x55.pdf",
+   "group": "druck",
+   "name": "aurelia-beauty-visitenkarte-85x55.pdf",
+   "ext": "PDF",
+   "bytes": 37486
+  },
+  {
+   "path": "assets/favicon/apple-touch-icon.png",
+   "group": "favicon",
+   "name": "apple-touch-icon.png",
+   "ext": "PNG",
+   "bytes": 3668
+  },
+  {
+   "path": "assets/favicon/favicon-16.png",
+   "group": "favicon",
+   "name": "favicon-16.png",
+   "ext": "PNG",
+   "bytes": 518
+  },
+  {
+   "path": "assets/favicon/favicon-32.png",
+   "group": "favicon",
+   "name": "favicon-32.png",
+   "ext": "PNG",
+   "bytes": 1034
+  },
+  {
+   "path": "assets/favicon/favicon-48.png",
+   "group": "favicon",
+   "name": "favicon-48.png",
+   "ext": "PNG",
+   "bytes": 1570
+  },
+  {
+   "path": "assets/favicon/favicon.ico",
+   "group": "favicon",
+   "name": "favicon.ico",
+   "ext": "ICO",
+   "bytes": 3122
+  },
+  {
+   "path": "assets/favicon/favicon.svg",
+   "group": "favicon",
+   "name": "favicon.svg",
+   "ext": "SVG",
+   "bytes": 461
+  },
+  {
+   "path": "assets/favicon/icon-192.png",
+   "group": "favicon",
+   "name": "icon-192.png",
+   "ext": "PNG",
+   "bytes": 3758
+  },
+  {
+   "path": "assets/favicon/icon-512-maskable.png",
+   "group": "favicon",
+   "name": "icon-512-maskable.png",
+   "ext": "PNG",
+   "bytes": 8897
+  },
+  {
+   "path": "assets/favicon/og-image.png",
+   "group": "favicon",
+   "name": "og-image.png",
+   "ext": "PNG",
+   "bytes": 23906
+  },
+  {
+   "path": "assets/favicon/og-image.svg",
+   "group": "favicon",
+   "name": "og-image.svg",
+   "ext": "SVG",
+   "bytes": 13807
+  },
+  {
+   "path": "assets/favicon/site.webmanifest",
+   "group": "favicon",
+   "name": "site.webmanifest",
+   "ext": "WEBMANIFEST",
+   "bytes": 430
+  }
+ ]
+}

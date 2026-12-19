@@ -1,0 +1,10 @@
+Aurelia Beauty, Farben Paleta 2
+CMYK = Naeherungswert (sRGB nach CMYK, relativ farbmetrisch).
+Vor dem Druck mit der Druckerei auf das Papier abstimmen (z. B. PSO Coated v3 / FOGRA51).
+
+Creme      #F4EFE6  RGB 244 239 230  CMYK 3 4 9 0
+Sand       #E9E0CF  RGB 233 224 207  CMYK 8 10 18 0
+Beige      #DDCDB0  RGB 221 205 176  CMYK 13 17 33 0
+Olivgrau   #7F7F65  RGB 127 127 101  CMYK 51 41 67 15
+Moos       #595C49  RGB 89 92 73  CMYK 61 50 76 39
+Tiefe      #3A3A2E  RGB 58 58 46  CMYK 65 60 82 72
