@@ -65,25 +65,43 @@ Zato **razlike između boarda i booka nisu mogle biti provjerene**. Sve što je 
 
 ## 2. Inspiracija: što preuzimam kao princip
 
-Izvori, stanje 19. 12. 2026:
-- **frontify.com/en/guide/brand-guidelines-examples** i **frontify.com/en/guide/brand-portals** sam pročitao (domene dodane u mrežu okruženja).
-- **brand.uber.com** je JavaScript aplikacija na Frontifyju. HTML je prazna ljuska, a sadržaj dolazi s cdn.frontify.com i media.ffycdn.net, koji su i dalje blokirani. Ono što o Uberu znam iz pročitanog dolazi iz Frontifyjevog opisa Uberovog portala.
-- Pojedinačne primjere (Bang & Olufsen, IBM, Netflix, Firefox) poznajem iz Frontifyjevih opisa na toj stranici. Same njihove stranice nisu otvorene jer su na drugim domenama.
+Izvori, pročitani 19. 12. 2026. Domene su dodane u mrežu okruženja, a Frontify portali su otvoreni u pregledniku:
+- **brand.uber.com**: početna i «Logos» (biblioteka od 309 logo fajlova).
+- **frontify.com/en/guide/brand-guidelines-examples** i **/brand-portals**.
+- Četiri primjera s te liste: **Firefox** (brand.mozilla.com: Visual Elements, Logos i Logo Library), **Bang & Olufsen** (brand.bang-olufsen.com: Brand identity), **IBM Design Language** (ibm.com/design/language) i **Herman Miller** (brandstandards.hermanmiller.com).
 
-Što sam pročitao i što preuzimam kao princip:
+### Redoslijed sekcija
+- **Uber:** Home, Identity system, Creative assets, Logos, Co-marketing, Support.
+- **Firefox:** Overview, Voice & Tone, Visual Elements (Logos, Mascot, Environment, Pictograms, Typography, Color, Motion, Brand in Action), Product Design. Zasebno pod «Downloads» su biblioteke (Logo, Type, Motion…).
+- **Bang & Olufsen:** Brand position, Tone of voice, Visual identity (Colours, Imagery, Wordmark & Logomark, Typography, Layouts…), Applications, Downloads.
+- **Herman Miller:** 21 numerirano poglavlje. Prvo vjerovanja i ton (Introduction, What we believe, Communication), zatim Identity, Color, Typography, Photography… i na kraju Applications, In use, Resources.
+- **IBM:** Philosophy, Gallery, Typography, Color, 2x Grid, Logos, Iconography, Illustration, Photography…, Resources, «What's new».
 
-1. **Portal živi na URL-u, ne u PDF-u** (Frontify, «They're live where the work happens»): link koji se može spremiti, otvoriti na mobitelu usred posla, pretražiti za hex kod i poslati agenciji bez priloga. Preuzeto: jedna stranica, mobile first, jedan link za Nataliju i tiskaru.
-2. **Ne-dizajneri moraju moći raditi iz njega** (Frontify kriterij «Non-designers can create from them»; B&O nudi fontove, loge i predloške za download). Preuzeto: gotovi Instagram i print predlošci, ne samo pravila.
-3. **Najčešće stvari tamo gdje ljudi prvo dođu** (Frontify FAQ: «Make it the fastest way to get the job done», predlošci za najčešće zahtjeve na prvom mjestu). Preuzeto: «Alles herunterladen» u introu, download botuni odmah ispod svakog loga.
-4. **Stari izvori se ukidaju** (Frontify FAQ: ako je stari logo na driveu jedan klik dalje, ljudi uzimaju drive). Preporuka za Nataliju: nakon lansiranja izbrisati stare logo fajlove s mobitela i Drivea.
-5. **Javno ono što partneri trebaju, ostalo iza logina** (Frontify FAQ; Netflix: logo javan, ostali materijali na zahtjev). Za Aureliju sve je bezopasno (logo, boje, predlošci), pa je portal javan po linku i noindex, bez logina.
-6. **Do's & Don'ts kao «things to avoid» uz primjere u upotrebi** (Netflix pokazuje kako logo NE koristiti; Firefox: točni kodovi boja uz do's i don'ts). Preuzeto: 10 vizualnih parova sa stvarnim logom i točni HEX/RGB/CMYK uz boje.
-7. **«What's new»** (IBM ima posebnu sekciju za promjene). Preuzeto u malom: datum «Stand» u introu. Kad dođe prva izmjena, dodati kratki popis promjena.
-8. **Alati za dizajnere uz pravila** (IBM: biblioteke za Sketch i Adobe). Preuzeto: ASE za Adobe, CSS varijable, editabilni SVG.
-9. **Predlošci zaključavaju brand, a sadržaj ostaje slobodan** (Frontify «Templates that enable without compromising»). Preuzeto: u SVG predlošcima je logo u krivuljama (ne može se pokvariti), a tekst i foto površina su slobodni.
-10. **Strukturirani sadržaj čitljiv i za AI alate** (Frontify: Uberov portal je strukturiran sadržaj koji čitaju MCP alati). Preuzeto u malom: boje i manifest postoje kao JSON (`assets/farben/…json`, `assets/manifest.json`), tekstovi su u i18n.json.
+**Princip koji preuzimam:** svi idu od smisla i tona prema elementima (logo, boja, tip, slika), pa prema primjeni (predlošci) i na kraju prema downloadima i kontaktu. Aurelijin redoslijed to prati. Kod Aurelije su Logo i Farben ispred Tonalität, jer su Natalija i tiskara najčešće tu zbog fajlova.
 
-Vizualno ništa nije preuzeto: nema Uberove crne, nema Frontify kartica. Portal koristi samo Paletu 2, Italianu, DM Sans i tanke linije.
+### Kako prikazuju logo varijante
+- **Firefox:** varijante su opisane riječima (Primary lockup, Symbol, Single color), svaka sa svojim botunom «Download …». Schutzzone se mjeri slovom iz samog loga: «x = visina malog slova x u Firefox». Minimalna veličina je navedena odvojeno za digital (20 px) i print (3.8 mm). Za pozadine postoji fiksna lista dozvoljenih kombinacija.
+- **Uber:** logo je biblioteka s filterima (Brand, Language, Color format, Orientation). Svaki fajl ima ime po shemi `Logo_Ime_Jezik_Stacked_Black` i uz njega format, dimenzije u px, datum i veličinu.
+- **Preuzeto:** Schutzzone u jedinici iz loga (kod nas visina slova A), minimalna veličina odvojeno za print i ekran, svaka boja loga prikazana na podlozi na kojoj je dozvoljena, imena fajlova po shemi `aurelia-beauty-{varijanta}-{boja}`.
+
+### Kako rade download
+- **Firefox Logo Library:** na vrhu jedan ZIP «all-firefox-logos», ispod pojedinačni fajlovi s formatom, dimenzijama, datumom i veličinom. Uz fajl stoji napomena «Please review the logo guidelines before downloading».
+- **Firefox Visual Elements:** download botun je direktno u sekciji pravila («Download lockups», «Download symbols»).
+- **Uber:** download je u biblioteci, ne u pravilima. Dio portala je iza «Sign-in».
+- **Preuzeto:** oba puta zajedno. Botuni stoje direktno ispod svake logo pločice, a Downloads ima tablicu s formatom i veličinom te jedan veliki ZIP na vrhu. Sve je bez logina, jer Aurelija nema tajnih materijala.
+
+### Kako pišu Do's & Don'ts
+- **Firefox:** samo Don'ts, mreža 4 × 2, svaka pločica je stvarni logo pogrešno upotrijebljen i **precrtan tankom dijagonalom**. Natpis je jedna kratka zapovijed: «Don't angle the logo», «Don't distort», «Don't outline», «Don't recolor», «Don't compromise contrast», «Don't retype our logo in a regular font».
+- Firefox za wordmark izričito piše: «should never be recreated by simply typing it out».
+- **Preuzeto:** vizualni primjeri sa stvarnim logom, kratki natpisi s glagolom, iste teme (rotacija, izobličenje, obris i efekti, druga boja, kontrast, pretipkani logo). **Promijenjeno u portalu nakon čitanja:** «Nicht so» pločice sada imaju tanku dijagonalu, da se pogrešan primjer prepozna i bez čitanja. Za razliku od Firefoxa, Aurelija prikazuje parove «So» i «Nicht so», jer Natalija i tiskara trebaju vidjeti i ispravno rješenje.
+
+### Ostali principi
+- **IBM «What's new»:** popis promjena s datumom. Preuzeto u malom: «Stand» u introu. Kod prve izmjene dodati popis promjena.
+- **Herman Miller:** «guidelines are just that, a guide. Always use your best judgment». Preuzeto kao ton: pravila su kratka i objašnjavaju zašto.
+- **Bang & Olufsen:** brand position i tone of voice su ispred vizuala. Za Aureliju je ton kratak (jedna sekcija), jer je publika mala.
+- **Frontify (vodiči):** portal živi na URL-u i čita se na mobitelu. Ne-dizajneri moraju moći raditi iz njega. Stari izvori se ukidaju. Javno je ono što partneri trebaju.
+
+Vizualno ništa nije preuzeto: nema Uberove crne, Firefoxove ljubičaste ni Frontify kartica. Jedina posuđena konvencija je dijagonala preko pogrešnih primjera.
 
 ## 3. Kako se assets ponovno generiraju
 

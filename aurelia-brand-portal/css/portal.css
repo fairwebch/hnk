@@ -420,7 +420,11 @@ main { padding-inline: var(--s3); }
 .mark { flex: none; width: 1rem; height: 1rem; margin-top: 0.15rem; color: var(--ink); }
 .pair-dont .mark { color: var(--text); }
 .ex { position: relative; display: grid; place-items: center; aspect-ratio: 3 / 2; border: 1px solid var(--line); overflow: hidden; }
-.pair-dont .ex::after { content: ""; position: absolute; inset: 0; border: 1px solid var(--line-strong); pointer-events: none; }
+.pair-dont .ex::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  border: 1px solid var(--line-strong);
+  background: linear-gradient(to top right, transparent calc(50% - 0.5px), rgb(127 127 101 / 0.7) 50%, transparent calc(50% + 0.5px));
+}
 .ex-logo { width: 78%; fill: var(--tief); }
 .ex-logo.s { width: 62%; }
 .ex-logo.on-dark { fill: var(--creme); }
