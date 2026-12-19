@@ -65,18 +65,25 @@ Zato **razlike između boarda i booka nisu mogle biti provjerene**. Sve što je 
 
 ## 2. Inspiracija: što preuzimam kao princip
 
-**Važno:** brand.uber.com i frontify.com su u ovoj sesiji bili blokirani mrežnom politikom (DNS ENOTFOUND), stranice nisam mogao otvoriti. Principi ispod su iz mog općeg poznavanja tih portala i Frontifyjevih vodiča, ne iz čitanja tih stranica sada. Kad se mreža otvori, vrijedi ih još jednom provjeriti.
+Izvori, stanje 19. 12. 2026:
+- **frontify.com/en/guide/brand-guidelines-examples** i **frontify.com/en/guide/brand-portals** sam pročitao (domene dodane u mrežu okruženja).
+- **brand.uber.com** je JavaScript aplikacija na Frontifyju. HTML je prazna ljuska, a sadržaj dolazi s cdn.frontify.com i media.ffycdn.net, koji su i dalje blokirani. Ono što o Uberu znam iz pročitanog dolazi iz Frontifyjevog opisa Uberovog portala.
+- Pojedinačne primjere (Bang & Olufsen, IBM, Netflix, Firefox) poznajem iz Frontifyjevih opisa na toj stranici. Same njihove stranice nisu otvorene jer su na drugim domenama.
 
-1. **Redoslijed od temelja prema primjeni** (Uber: Logo, Color, Type, Photography, Tone, pa primjene). Portal ide Intro, Logo, Farben, Typografie, Bildsprache, Tonalität, Vorlagen, Do's & Don'ts, Downloads, Kontakt.
-2. **Logo varijante u mreži, svaka na svojoj pravoj pozadini** i s imenom boje, umjesto jednog loga na bijelom. Preuzeto: tri boje po varijanti, svaka na podlozi na kojoj se smije koristiti.
-3. **Download točno uz asset**, ne samo na dnu (Uber i Frontify portali stavljaju format botune ispod svake pločice). Preuzeto: SVG, PNG 512/1024/2048 i PDF ispod svake pločice, plus jedan veliki «Alles herunterladen».
-4. **Schutzzone i minimalna veličina kao dijagram s mjernom jedinicom iz samog loga** (visina slova), ne u milimetrima. Preuzeto: jedinica je slovo A.
-5. **Do's & Don'ts uvijek vizualno i u paru**, kratki natpis, kvačica i križić, bez propovijedanja. Preuzeto: 10 parova, «So» lijevo, «Nicht so» desno.
-6. **Boje s kopiranjem na klik** i svim kodovima (HEX, RGB, CMYK) na jednom mjestu. Preuzeto.
-7. **Brand portal kao «single source of truth» s jednim linkom** (Frontify brand portals): jedan URL za tiskaru, dizajnera i tim, bez logina. Preuzeto: portal je javan po linku, ali noindex.
-8. **Kratka uputa za koga je portal i kome se javiti** na samom početku. Preuzeto u Intro.
-9. **Ton glasa kroz primjere rečenica, ne kroz pridjeve.** Preuzeto: 5 rečenica DE/EN i liste riječi.
-10. Vizualno ništa nije preuzeto: nema Uberove crne, nema Frontify kartica. Portal koristi samo Paletu 2, Italianu, DM Sans i tanke linije.
+Što sam pročitao i što preuzimam kao princip:
+
+1. **Portal živi na URL-u, ne u PDF-u** (Frontify, «They're live where the work happens»): link koji se može spremiti, otvoriti na mobitelu usred posla, pretražiti za hex kod i poslati agenciji bez priloga. Preuzeto: jedna stranica, mobile first, jedan link za Nataliju i tiskaru.
+2. **Ne-dizajneri moraju moći raditi iz njega** (Frontify kriterij «Non-designers can create from them»; B&O nudi fontove, loge i predloške za download). Preuzeto: gotovi Instagram i print predlošci, ne samo pravila.
+3. **Najčešće stvari tamo gdje ljudi prvo dođu** (Frontify FAQ: «Make it the fastest way to get the job done», predlošci za najčešće zahtjeve na prvom mjestu). Preuzeto: «Alles herunterladen» u introu, download botuni odmah ispod svakog loga.
+4. **Stari izvori se ukidaju** (Frontify FAQ: ako je stari logo na driveu jedan klik dalje, ljudi uzimaju drive). Preporuka za Nataliju: nakon lansiranja izbrisati stare logo fajlove s mobitela i Drivea.
+5. **Javno ono što partneri trebaju, ostalo iza logina** (Frontify FAQ; Netflix: logo javan, ostali materijali na zahtjev). Za Aureliju sve je bezopasno (logo, boje, predlošci), pa je portal javan po linku i noindex, bez logina.
+6. **Do's & Don'ts kao «things to avoid» uz primjere u upotrebi** (Netflix pokazuje kako logo NE koristiti; Firefox: točni kodovi boja uz do's i don'ts). Preuzeto: 10 vizualnih parova sa stvarnim logom i točni HEX/RGB/CMYK uz boje.
+7. **«What's new»** (IBM ima posebnu sekciju za promjene). Preuzeto u malom: datum «Stand» u introu. Kad dođe prva izmjena, dodati kratki popis promjena.
+8. **Alati za dizajnere uz pravila** (IBM: biblioteke za Sketch i Adobe). Preuzeto: ASE za Adobe, CSS varijable, editabilni SVG.
+9. **Predlošci zaključavaju brand, a sadržaj ostaje slobodan** (Frontify «Templates that enable without compromising»). Preuzeto: u SVG predlošcima je logo u krivuljama (ne može se pokvariti), a tekst i foto površina su slobodni.
+10. **Strukturirani sadržaj čitljiv i za AI alate** (Frontify: Uberov portal je strukturiran sadržaj koji čitaju MCP alati). Preuzeto u malom: boje i manifest postoje kao JSON (`assets/farben/…json`, `assets/manifest.json`), tekstovi su u i18n.json.
+
+Vizualno ništa nije preuzeto: nema Uberove crne, nema Frontify kartica. Portal koristi samo Paletu 2, Italianu, DM Sans i tanke linije.
 
 ## 3. Kako se assets ponovno generiraju
 
