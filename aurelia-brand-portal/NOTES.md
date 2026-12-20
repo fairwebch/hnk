@@ -192,3 +192,8 @@ Fali (zabilježeno, nije popravljeno):
 - Projekt «aurelia-brand-portal», URL https://aurelia-brand-portal.netlify.app, Zugang offen (kein Passwort, kein Team-Login), noindex per Header und Meta.
 - Neuer Deploy: Ordner `aurelia-brand-portal` erneut hochladen (Netlify MCP deploy-site oder Drag and Drop unter app.netlify.com, Projekt, Deploys).
 - `vercel.json` und `.vercelignore` bleiben liegen, stören Netlify nicht.
+
+## 8. Runde 4: neutraler Rahmen
+
+- Entscheid Dani, 20. 12. 2026: Hybrid. UI neutral, Marke nur im Inhalt. Tokens in `css/portal.css` (`--bg`, `--band`, `--ink`, `--text`, `--line`, `--btn-*`, neu `--logo`). Markenfarben selbst unverändert (Palette 2).
+- theme-color in `build_html.py`: #FFFFFF und #161616.

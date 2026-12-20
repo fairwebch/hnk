@@ -42,3 +42,9 @@
 - Portal ist online: https://aurelia-brand-portal.netlify.app (Netlify-Projekt «aurelia-brand-portal», ohne GitHub, Upload des Ordners).
 - `netlify.toml` neu: noindex-Header, Cache-Regeln, Weiterleitung der internen .md-Dateien auf die Startseite.
 - Live geprüft: 122 Links, alle Downloads 200, keine JS-Fehler, X-Robots-Tag noindex aktiv.
+
+## 20. 12. 2026: Neutraler Rahmen
+
+- Portal-Rahmen neutral statt in Markenfarben: hell Weiss #FFFFFF mit Band #F4F4F3, dunkel #161616 mit Band #222222. Text und Linien neutral grau.
+- Markenfarben nur noch im Inhalt: Farbmuster, Logo-Kacheln, Einstiegsbild (hell Beige, dunkel Tiefe), Vorlagen, Schaufenster. Logo in der Navigation bleibt Tiefe bzw. Creme.
+- Grund: auf neutralem Grund wirken die Markenfarben unverfälscht, so wie es grosse Brand-Portale machen. Kontraste geprüft (Text min. 7.7:1, Linien min. 3:1).

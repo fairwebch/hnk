@@ -566,8 +566,8 @@ def page():
 <title data-i18n="meta.title">{e(g("meta.title"))}</title>
 <meta name="description" content="{e(g("meta.description"))}" data-i18n-attr="content:meta.description">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="{HEX["creme"]}" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="{HEX["tief"]}" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(g("meta.title"))}">
 <meta property="og:description" content="{e(g("meta.description"))}">
