@@ -420,10 +420,12 @@ def sec_folierung():
     for v, vname in (("a", "a-nur-logo"), ("b", "b-logo-und-leistungen")):
         figs = []
         for key, nk, size, cls in glas:
-            name = f"{key}-{vname if key[:2] != '03' else 'a-nur-logo'}.webp"
+            door = {"a": "mit-qr-code", "b": "ohne-qr-code"}[v]
+            name = f"{key}-{door if key[:2] == '01' else vname if key[:2] != '03' else 'a-nur-logo'}.webp"
+            nk_ = nk + ("_q" if v == "a" else "_o") if nk == "tuer" else nk
             w, h = Image.open(ASSETS / "folierung/vorschau" / name).size
             figs.append(f'<figure class="fol-glas {cls}"><img src="assets/folierung/vorschau/{name}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async">'
-                        f'<figcaption>{tx("span", "folierung." + nk, "tpl-name")} <span class="muted">{size}</span></figcaption></figure>')
+                        f'<figcaption>{tx("span", "folierung." + nk_, "tpl-name")} <span class="muted">{size}</span></figcaption></figure>')
         rows.append(f'{tx("h3", "folierung." + v, "h3" + (" sub" if v == "b" else ""))}<div class="fol">{"".join(figs)}</div>')
     pdf = ASSETS / "folierung/aurelia-beauty-folierung-ansicht.pdf"
     zp = ASSETS / "folierung/aurelia-beauty-folierung-druckdaten.zip"

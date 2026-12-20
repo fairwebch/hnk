@@ -1,9 +1,10 @@
-"""Folierung der Glasflächen, Entwurf 05.
+"""Folierung der Glasflächen, Entwurf 06.
 
 Linien 1:1 wie das Bild «Eingang im Mythen Center», Farben aus Palette 2.
 Oben links ausserhalb des grossen Bogens bleibt das Glas klar (keine Folie), sonst Milchglas,
 unten links eine Fläche in Olivgrau, Bögen als Linie in Beige, Logo in Tiefe.
-Tür und grosses Schaufenster je in zwei Varianten: A nur Logo, B Logo mit Leistungen.
+Grosses Schaufenster in zwei Varianten: A nur Logo, B Logo mit Leistungen.
+Tür in zwei Varianten: Logo mit Öffnungszeiten, Online-Termin und QR-Code, oder dasselbe ohne QR-Code.
 
 Erzeugt in tools/aurelia/folierung/:
   druckdaten/*-lesbar-aussen.pdf      1:1, CMYK + Sonderfarben Milchglas, Weiss, Linie-Beige, CutContour
@@ -11,7 +12,7 @@ Erzeugt in tools/aurelia/folierung/:
   druckdaten/*.svg                    1:1 in mm, RGB, Ebenen getrennt, zum Bearbeiten
   LIESMICH-DRUCKEREI.txt              alle Angaben für die Werbetechnik
   aurelia-beauty-folierung-ansicht.pdf  A3 quer, 3 Seiten, zur Abstimmung
-  aurelia-beauty-folierung-entwurf-05.zip
+  aurelia-beauty-folierung-entwurf-06.zip
 """
 import json
 import zipfile
@@ -31,7 +32,9 @@ OUT = HERE / "folierung"
 BLEED = 10  # mm Beschnitt rundum
 INSET = 2  # mm Schneidekontur innerhalb des Glasmasses
 DATE = "20.12.2026"
-ENTWURF = "05"
+ENTWURF = "06"
+DOMAIN = "aureliabeauty.ch"
+QR_URL = "https://aureliabeauty.ch"
 
 FARBEN = {e["key"]: e for e in json.loads((B.ASSETS / "farben/aurelia-beauty-farben.json").read_text())}
 
@@ -41,13 +44,14 @@ FARBEN = {e["key"]: e for e in json.loads((B.ASSETS / "farben/aurelia-beauty-far
 # logo = Breite der Buchstaben, lx = Mitte X, ltop = Oberkante AURELIA in Variante B (mit Leistungen).
 GLAESER = [
     dict(key="01-glastuer", name="Glastür", w=790, h=1870, logo=526, lx=438, ltop=445, line=5,
-         arc=(790, 689, 790, 598), quarter=(545, 657), varianten=("a", "b")),
+         arc=(790, 689, 790, 598), quarter=(545, 657), varianten=("q", "o")),
     dict(key="02-grosses-schaufenster", name="Grosses Schaufenster", w=2290, h=1090, logo=1000, lx=1187, ltop=310,
          line=6, arc=(985, 669, 985, 669), quarter=(620, 416), varianten=("a", "b")),
     dict(key="03-kleines-schaufenster", name="Kleines Schaufenster", w=1035, h=725, logo=452, lx=536, ltop=206,
          line=4, arc=(445, 445, 445, 445), quarter=(280, 277), varianten=("a",)),
 ]
-VARIANTE = {"a": ("a-nur-logo", "Variante A: nur Logo"), "b": ("b-logo-und-leistungen", "Variante B: Logo und Leistungen")}
+VARIANTE = {"a": ("a-nur-logo", "Variante A: nur Logo"), "b": ("b-logo-und-leistungen", "Variante B: Logo und Leistungen"),
+            "q": ("mit-qr-code", "Tür mit QR-Code"), "o": ("ohne-qr-code", "Tür ohne QR-Code")}
 
 RGB = {
     "klar": (0xDF, 0xE4, 0xE3),  # nur Darstellung von klarem Glas
@@ -85,6 +89,77 @@ def logo_geom(g, tagline):
 def tagline_mm(g):
     _, w, _, _ = B.logo_runs("stacked")
     return round(12.0 / 493.5 * g["logo"], 1)  # Versalhöhe der Leistungen, am SVG gemessen
+
+
+# Tür: Öffnungszeiten und Online-Termin unter dem Logo, Masse in mm ab Oberkante Glas.
+INFO = dict(gap=70, label=18, label_track=0.2, value=44, pair_gap=50, plate=84, qr_gap=20, domain=24)
+
+
+def qr_matrix(url=QR_URL):
+    import qrcode
+    q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=0)
+    q.add_data(url)
+    q.make(fit=True)
+    return q.get_matrix()
+
+
+def info_block(g, v):
+    """Texte (face, text, grösse, x links, grundlinie ab oben, sperrung), weisse Platte und QR-Module."""
+    if v not in ("q", "o"):
+        return None
+    I = INFO
+    cx = g["lx"]
+    _, _, ltop, lh = logo_geom(g, False)
+    y = ltop + lh + I["gap"]
+    texts = []
+
+    def line(face, txt, size, track, top):
+        _, w = face.layout(txt, size, track)
+        base = top + face.cap / face.upm * size
+        texts.append((face, txt, size, cx - w / 2, base, track))
+        return base
+
+    lab = lambda t, top: line(B.DMSANS_MED, t, I["label"], I["label_track"], top)
+    val = lambda t, top: line(B.ITALIANA, t, I["value"], 0.0, top)
+    y = lab("ÖFFNUNGSZEITEN", y) + 16
+    y = val("Nach Vereinbarung", y) + I["pair_gap"]
+    y = lab("TERMIN ONLINE BUCHEN", y) + 16
+    plate, mods = None, []
+    if v == "q":
+        m = qr_matrix()
+        n = len(m)
+        mod = I["plate"] / (n + 8)  # 4 Module Ruhezone rundum
+        px = cx - I["plate"] / 2
+        plate = (px, y + 4, I["plate"])
+        for r, row in enumerate(m):
+            for c_, on in enumerate(row):
+                if on:
+                    mods.append((px + (c_ + 4) * mod, y + 4 + (r + 4) * mod, mod))
+        y = y + 4 + I["plate"] + I["qr_gap"]
+        line(B.DMSANS, DOMAIN, I["domain"], 0.02, y)
+    else:
+        val(DOMAIN, y)
+    return dict(texts=texts, plate=plate, mods=mods)
+
+
+def p_info_text(c, g, s, info):
+    H = g["h"]
+    path = c.beginPath()
+    for face, txt, size, x0, base, tr in info["texts"]:
+        fs = size / face.upm
+        items, _ = face.layout(txt, size, tr)
+        for gname, gx in items:
+            pen = P.PDFPathPen(face.gs, path)
+            face.gs[gname].draw(TransformPen(pen, (fs * s, 0, 0, fs * s, (x0 + gx) * s, (H - base) * s)))
+    return path
+
+
+def p_qr(c, g, s, info):
+    H = g["h"]
+    path = c.beginPath()
+    for x, y, m in info["mods"]:
+        path.rect(x * s, (H - y - m) * s, m * s, m * s)
+    return path
 
 
 # --- Zeichnen (PDF, Ursprung = untere linke Glasecke, s = pt pro mm) ------------------------------
@@ -144,8 +219,10 @@ def p_logo(c, g, s, tagline):
     return path
 
 
-def draw_glass(c, g, s, cmyk_mode, tagline, bleed=0.0, mirror=False):
+def draw_glass(c, g, s, cmyk_mode, v, bleed=0.0, mirror=False):
     W, H = g["w"], g["h"]
+    tagline = v == "b"
+    info = info_block(g, v)
     lw = g["line"]
     c.saveState()
     if mirror:
@@ -171,6 +248,11 @@ def draw_glass(c, g, s, cmyk_mode, tagline, bleed=0.0, mirror=False):
         for p in p_linien(c, g, s):
             c.drawPath(p, stroke=1, fill=0)
         c.drawPath(p_logo(c, g, s, tagline), stroke=0, fill=1, fillMode=0)
+        if info:
+            c.drawPath(p_info_text(c, g, s, info), stroke=0, fill=1, fillMode=0)
+            if info["plate"]:  # Weiss sichtbar als QR-Hintergrund
+                px, py, ps = info["plate"]
+                c.rect(px * s, (H - py - ps) * s, ps * s, ps * s, stroke=0, fill=1)
     # 3 Olivgrau
     c.setFillColor(col("oliv", cmyk_mode))
     c.drawPath(p_oliv(c, g, s, bleed), stroke=0, fill=1)
@@ -183,6 +265,15 @@ def draw_glass(c, g, s, cmyk_mode, tagline, bleed=0.0, mirror=False):
     # 5 Logo Tiefe, Originalpfade
     c.setFillColor(col("tief", cmyk_mode))
     c.drawPath(p_logo(c, g, s, tagline), stroke=0, fill=1, fillMode=0)
+    if info:
+        c.drawPath(p_info_text(c, g, s, info), stroke=0, fill=1, fillMode=0)
+        if info["plate"]:
+            if not cmyk_mode:
+                px, py, ps = info["plate"]
+                c.setFillColor(Color(1, 1, 1))
+                c.rect(px * s, (H - py - ps) * s, ps * s, ps * s, stroke=0, fill=1)
+                c.setFillColor(col("tief", False))
+            c.drawPath(p_qr(c, g, s, info), stroke=0, fill=1)
     if cmyk_mode:
         # 6 CutContour: Folienaussenkante 2 mm im Glas, Trennschnitt zum klaren Glas an der Aussenkante der Linie
         c.restoreState()
@@ -215,7 +306,7 @@ def production_pdf(g, v, mirror):
     c.setBleedBox((0, 0, W + 2 * b, H + 2 * b))
     c.setTrimBox((b, b, b + W, b + H))
     c.translate(b, b)
-    draw_glass(c, g, mm, True, v == "b", bleed=BLEED, mirror=mirror)
+    draw_glass(c, g, mm, True, v, bleed=BLEED, mirror=mirror)
     c.save()
 
 
@@ -256,6 +347,17 @@ def svg_file(g, v):
 </g>
 </svg>
 '''
+    info = info_block(g, v)
+    if info:
+        txt = "".join(face.path(t, size, x0, base, tr)[0] for face, t, size, x0, base, tr in info["texts"])
+        extra = f'<g id="ebene-5b-tuer-info"><path fill="{hx("tief")}" d="{txt}"/>'
+        if info["plate"]:
+            px, py, ps = info["plate"]
+            qd = "".join(f"M{x:.3f} {y:.3f}h{m:.3f}v{m:.3f}h-{m:.3f}z" for x, y, m in info["mods"])
+            extra += (f'<rect id="qr-weiss" x="{px:.2f}" y="{py:.2f}" width="{ps}" height="{ps}" fill="#FFFFFF"/>'
+                      f'<path id="qr-code" fill="{hx("tief")}" d="{qd}"/>')
+        extra += "</g>\n"
+        svg = svg.replace("</g>\n<g id=\"ebene-6-cutcontour\"", extra + "</g>\n<g id=\"ebene-6-cutcontour\"")
     (OUT / "druckdaten" / fname(g, v, ".svg")).write_text(svg)
 
 
@@ -312,12 +414,13 @@ def view_page(c, page, v):
     pos = {"02": (M, H - 52 * mm - 109 * mm), "03": (M, 26 * mm + 12 * mm), "01": (W - M - 79 * mm, H - 52 * mm - 187 * mm)}
     for k2, (x, y) in pos.items():
         g = gl[k2]
-        vv = v if v in g["varianten"] else "a"
-        label(c, f"{k2}  {g['name']}", x, y + g["h"] * s + 4 * mm)
+        vv = v if v in g["varianten"] else ({"a": "q", "b": "o"}[v] if k2 == "01" else "a")
+        name = g["name"] + {"q": ", mit QR-Code", "o": ", ohne QR-Code"}.get(vv, "")
+        label(c, f"{k2}  {name}", x, y + g["h"] * s + 4 * mm)
         text(c, f"{g['w']} × {g['h']} mm", x + g["w"] * s, y + g["h"] * s + 4 * mm, 7.5, anchor="end")
         c.saveState()
         c.translate(x, y)
-        draw_glass(c, g, s, False, vv == "b")
+        draw_glass(c, g, s, False, vv)
         c.restoreState()
         c.setStrokeColor(LINE)
         c.setLineWidth(0.5)
@@ -338,8 +441,8 @@ def view_page(c, page, v):
         text(c, a, lx + 13 * mm, yy + 1.5 * mm, 8.5, color=INK)
         text(c, b, lx + 13 * mm, yy - 2.2 * mm, 7.5)
         yy -= 11 * mm
-    note = ("Das kleine Schaufenster bleibt in beiden Varianten nur mit Logo." if v == "b"
-            else "Einzelansichten ohne Rahmen, die Anordnung zeigt keine Montageposition.")
+    note = ("Das kleine Schaufenster bleibt in beiden Varianten nur mit Logo. Tür und Schaufenster frei kombinierbar." if v == "b"
+            else "Tür und Schaufenster frei kombinierbar. QR-Code führt auf " + QR_URL + ".")
     text(c, note, W - M, 26 * mm, 7.5, anchor="end")
     c.showPage()
 
@@ -359,6 +462,8 @@ SPECS = [
         "zum klaren Glas an der Aussenkante der Linie. 0.25 pt, Überdrucken."]),
     ("Dateien", [
         "1:1, TrimBox = Glasmass, 10 mm Beschnitt. Logo und Schrift in Pfaden.",
+        f"Tür mit QR-Code: Code {INFO['plate']} mm inkl. Ruhezone auf Weiss deckend, nie spiegeln,",
+        f"führt auf {QR_URL}. Vor dem Druck mit dem Handy testen.",
         "Je Datei «lesbar-aussen» und «gespiegelt-innen». SVG in mm zum Bearbeiten."]),
 ]
 SPECS_R = [
@@ -392,14 +497,14 @@ def specs_page(c):
         c.setStrokeColor(LINE)
         c.line(M, y - 3 * mm, W - M, y - 3 * mm)
         y -= 9 * mm
-        var = "A und B" if len(g["varianten"]) == 2 else "nur A"
+        var = {("a", "b"): "A und B", ("q", "o"): "mit / ohne QR", ("a",): "nur A"}[tuple(g["varianten"])]
         tag = f"{tagline_mm(g)} mm (Variante B)" if "b" in g["varianten"] else "nicht vorgesehen"
         vals = [f"{g['key'][:2]}   {g['name']}", f"{g['w']} × {g['h']}", f"{g['logo']}", f"{g['lx']} / {g['ltop']}",
                 f"{g['line']}", var, tag]
         for x, t in zip(cols, vals):
             text(c, t, x, y, 8.5, color=INK)
     c.line(M, y - 3 * mm, W - M, y - 3 * mm)
-    text(c, "Oberkante = AURELIA in Variante B. In Variante A sitzt das Logo um die halbe Höhe der Leistungen tiefer.",
+    text(c, "Oberkante = AURELIA in Variante B. In Variante A und an der Tür sitzt das Logo um die halbe Höhe der Leistungen tiefer.",
          M, y - 9 * mm, 7.5)
     for blocks, x in ((SPECS, M), (SPECS_R, M + 205 * mm)):
         yy = H - 112 * mm
@@ -429,7 +534,9 @@ def liesmich():
              "Zur Abstimmung. Erst nach Masskontrolle und Freigabe des Musters produzieren.", ""]
     lines.append("GLASFLAECHEN (Glas ohne Rahmen, mm, Bezug obere linke Glasecke)")
     for g in GLAESER:
-        var = "Varianten A (nur Logo) und B (Logo und Leistungen)" if len(g["varianten"]) == 2 else "nur Variante A (nur Logo)"
+        var = {("a", "b"): "Varianten A (nur Logo) und B (Logo und Leistungen)",
+               ("q", "o"): f"Logo, Oeffnungszeiten nach Vereinbarung, Online-Termin {DOMAIN}, mit oder ohne QR-Code",
+               ("a",): "nur Variante A (nur Logo)"}[tuple(g["varianten"])]
         lines.append(f"  {g['key'][:2]} {g['name']}: {g['w']} x {g['h']}, Logobreite {g['logo']}, "
                      f"Linie {g['line']}, {var}")
     lines.append("")
@@ -502,7 +609,7 @@ def portal_previews():
             vv = v
             buf = io.BytesIO()
             c = canvas.Canvas(buf, pagesize=(g["w"] * s, g["h"] * s))
-            draw_glass(c, g, s, False, vv == "b")
+            draw_glass(c, g, s, False, vv)
             c.save()
             page = pdfium.PdfDocument(buf.getvalue())[0]
             img = page.render(scale=PX_PER_MM * 10 / (72 / 25.4)).to_pil().convert("RGB")

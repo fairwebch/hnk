@@ -48,3 +48,9 @@
 - Portal-Rahmen neutral statt in Markenfarben: hell Weiss #FFFFFF mit Band #F4F4F3, dunkel #161616 mit Band #222222. Text und Linien neutral grau.
 - Markenfarben nur noch im Inhalt: Farbmuster, Logo-Kacheln, Einstiegsbild (hell Beige, dunkel Tiefe), Vorlagen, Schaufenster. Logo in der Navigation bleibt Tiefe bzw. Creme.
 - Grund: auf neutralem Grund wirken die Markenfarben unverfälscht, so wie es grosse Brand-Portale machen. Kontraste geprüft (Text min. 7.7:1, Linien min. 3:1).
+
+## 20. 12. 2026: Tür mit und ohne QR-Code (Folierung Entwurf 06)
+
+- Tür neu in zwei Varianten: Logo mit «Öffnungszeiten / Nach Vereinbarung» und «Termin online buchen», einmal mit QR-Code und aureliabeauty.ch, einmal nur mit aureliabeauty.ch.
+- QR-Code 84 mm inkl. Ruhezone, Tiefe auf deckendem Weiss, Fehlerkorrektur M, führt auf https://aureliabeauty.ch. Dekodiert geprüft.
+- Tür und Schaufenster frei kombinierbar. Ansicht-PDF, Druckdaten-ZIP, LIESMICH und Portal-Sektion «Schaufenster» angepasst.

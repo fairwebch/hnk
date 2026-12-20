@@ -197,3 +197,11 @@ Fali (zabilježeno, nije popravljeno):
 
 - Entscheid Dani, 20. 12. 2026: Hybrid. UI neutral, Marke nur im Inhalt. Tokens in `css/portal.css` (`--bg`, `--band`, `--ink`, `--text`, `--line`, `--btn-*`, neu `--logo`). Markenfarben selbst unverändert (Palette 2).
 - theme-color in `build_html.py`: #FFFFFF und #161616.
+
+## 9. Runde 5: Tür mit Öffnungszeiten und QR-Code
+
+- Wunsch der Kundin über Dani, 20. 12. 2026: an der Tür nur Öffnungszeiten nach Vereinbarung, Online-Termin und QR-Code. Dani: eine Variante mit, eine ohne QR.
+- Texte ohne du/Sie: «ÖFFNUNGSZEITEN / Nach Vereinbarung», «TERMIN ONLINE BUCHEN», Domain aureliabeauty.ch (von Dani).
+- Tür-Logo ohne Leistungen (die Tür soll nur diese Angaben tragen), Lage wie Variante A. Infoblock 70 mm unter dem Logo, Mitte X = Logo-Mitte.
+- QR zeigt auf die Startseite, weil noch kein Buchungslink bekannt ist. Empfehlung: später eine feste Adresse wie aureliabeauty.ch/termin auf das Buchungssystem weiterleiten, dann bleibt die Folie gültig.
+- QR-Mitte liegt ca. 950 mm unter der Glasoberkante, also etwa 1 m über Boden. Vor Ort prüfen.

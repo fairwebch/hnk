@@ -1,9 +1,9 @@
-AURELIA BEAUTY, FOLIERUNG DER GLASFLAECHEN, ENTWURF 05, 20.12.2026
+AURELIA BEAUTY, FOLIERUNG DER GLASFLAECHEN, ENTWURF 06, 20.12.2026
 Mythen Center Schwyz, Mythencenterstrasse 18, 6438 Ibach
 Zur Abstimmung. Erst nach Masskontrolle und Freigabe des Musters produzieren.
 
 GLASFLAECHEN (Glas ohne Rahmen, mm, Bezug obere linke Glasecke)
-  01 Glastür: 790 x 1870, Logobreite 526, Linie 5, Varianten A (nur Logo) und B (Logo und Leistungen)
+  01 Glastür: 790 x 1870, Logobreite 526, Linie 5, Logo, Oeffnungszeiten nach Vereinbarung, Online-Termin aureliabeauty.ch, mit oder ohne QR-Code
   02 Grosses Schaufenster: 2290 x 1090, Logobreite 1000, Linie 6, Varianten A (nur Logo) und B (Logo und Leistungen)
   03 Kleines Schaufenster: 1035 x 725, Logobreite 452, Linie 4, nur Variante A (nur Logo)
 
@@ -14,7 +14,7 @@ EBENEN UND SONDERFARBEN
   Milchglas: Folienfläche. Oben links ausserhalb des Bogens bleibt klares Glas. Weiss: Unterdruck unter Olivgrau, Linien und Logo, auf Überdrucken, damit die Farben auch bei Licht von innen deckend wirken. Linie-Beige: Bögen, CMYK 13 / 17 / 33 / 0. Olivgrau und Tiefe in CMYK. CutContour: Folienkante 2 mm innerhalb des Glases und Trennschnitt zum klaren Glas an der Aussenkante der Linie. 0.25 pt, Überdrucken.
 
 DATEIEN
-  1:1, TrimBox = Glasmass, 10 mm Beschnitt. Logo und Schrift in Pfaden. Je Datei «lesbar-aussen» und «gespiegelt-innen». SVG in mm zum Bearbeiten.
+  1:1, TrimBox = Glasmass, 10 mm Beschnitt. Logo und Schrift in Pfaden. Tür mit QR-Code: Code 84 mm inkl. Ruhezone auf Weiss deckend, nie spiegeln, führt auf https://aureliabeauty.ch. Vor dem Druck mit dem Handy testen. Je Datei «lesbar-aussen» und «gespiegelt-innen». SVG in mm zum Bearbeiten.
 
 01 MONTAGESEITE
   Empfohlen auf der Korridorseite (aussen), lesbare Dateien. So liegt der Druck vorne und die Farben sind am klarsten. Bei Montage innen: Konterdruck auf klarer Folie, gespiegelte Dateien, Weiss als letzte Schicht. Bedruckte Milchglasfolie innen wirkt von aussen matt.

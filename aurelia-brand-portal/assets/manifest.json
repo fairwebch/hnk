@@ -1,7 +1,7 @@
 {
  "zip": {
   "path": "assets/aurelia-beauty-brand-assets.zip",
-  "bytes": 3287071
+  "bytes": 3315370
  },
  "print_zip": {
   "path": "assets/aurelia-beauty-druckpaket.zip",
@@ -538,14 +538,14 @@
    "group": "folierung",
    "name": "aurelia-beauty-folierung-ansicht.pdf",
    "ext": "PDF",
-   "bytes": 63088
+   "bytes": 97803
   },
   {
    "path": "assets/folierung/aurelia-beauty-folierung-druckdaten.zip",
    "group": "folierung",
    "name": "aurelia-beauty-folierung-druckdaten.zip",
    "ext": "ZIP",
-   "bytes": 146901
+   "bytes": 314131
   },
   {
    "path": "assets/favicon/apple-touch-icon.png",

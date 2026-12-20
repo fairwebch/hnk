@@ -229,13 +229,13 @@
     "folierung": {
       "title": "Schaufenster",
       "lead": "Folie für Tür und Schaufenster im Mythen Center. Die Linien folgen dem Bild vom Eingang, die Farben der Palette 2.",
-      "note": "Entwurf zur Abstimmung. Wähle Variante A oder B. Danach misst die Werbetechnik vor Ort und druckt ein Muster.",
+      "note": "Entwurf zur Abstimmung. Wähle für das Schaufenster Variante A oder B und für die Tür mit oder ohne QR-Code, beides ist frei kombinierbar. Danach misst die Werbetechnik vor Ort und druckt ein Muster.",
       "a": "Variante A: nur Logo",
       "b": "Variante B: Logo und Leistungen",
       "tuer": "Glastür",
       "gross": "Grosses Schaufenster",
       "klein": "Kleines Schaufenster",
-      "klein_note": "Das kleine Schaufenster zeigt in beiden Varianten nur das Logo.",
+      "klein_note": "Das kleine Schaufenster zeigt in beiden Varianten nur das Logo. Die Tür zeigt Öffnungszeiten nach Vereinbarung und den Online-Termin auf aureliabeauty.ch, der QR-Code führt dorthin.",
       "mat_title": "Material und Farben",
       "m1": "Oben links bleibt klares Glas.",
       "m2": "Sonst satinierte Milchglasfolie.",
@@ -245,7 +245,9 @@
       "dl_title": "Für die Werbetechnik",
       "dl_text": "Ein ZIP mit allen Dateien in 1:1, CMYK, 10 mm Beschnitt, Schneidekontur und Anleitung.",
       "dl_zip": "Druckdaten Schaufenster",
-      "dl_pdf": "Ansicht als PDF"
+      "dl_pdf": "Ansicht als PDF",
+      "tuer_q": "Glastür mit QR-Code",
+      "tuer_o": "Glastür ohne QR-Code"
     },
     "regeln": {
       "title": "Do's & Don'ts",
@@ -536,13 +538,13 @@
     "folierung": {
       "title": "Shop windows",
       "lead": "Film for the door and the shop windows at Mythen Center. The lines follow the entrance picture, the colours follow Palette 2.",
-      "note": "Draft for approval. Choose variant A or B. The sign maker then measures on site and prints a sample.",
+      "note": "Draft for approval. Choose variant A or B for the shop window and with or without QR code for the door, any combination works. The sign maker then measures on site and prints a sample.",
       "a": "Variant A: logo only",
       "b": "Variant B: logo and services",
       "tuer": "Glass door",
       "gross": "Large shop window",
       "klein": "Small shop window",
-      "klein_note": "The small window shows only the logo in both variants.",
+      "klein_note": "The small window shows only the logo in both variants. The door shows opening hours by appointment and online booking at aureliabeauty.ch, the QR code leads there.",
       "mat_title": "Material and colours",
       "m1": "Top left stays clear glass.",
       "m2": "Everything else is satin frosted film.",
@@ -552,7 +554,9 @@
       "dl_title": "For the sign maker",
       "dl_text": "One ZIP with all files at 1:1, CMYK, 10 mm bleed, cut contour and instructions.",
       "dl_zip": "Shop window print files",
-      "dl_pdf": "Overview as PDF"
+      "dl_pdf": "Overview as PDF",
+      "tuer_q": "Glass door with QR code",
+      "tuer_o": "Glass door without QR code"
     },
     "regeln": {
       "title": "Do's & Don'ts",
