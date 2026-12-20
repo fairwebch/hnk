@@ -66,7 +66,7 @@ def dl(href, label, cls="dl"):
 
 
 # ---------------------------------------------------------------- sections
-NAV = ["intro", "logo", "farben", "typo", "bild", "ton", "vorlagen", "regeln", "downloads", "kontakt"]
+NAV = ["intro", "logo", "farben", "typo", "bild", "ton", "vorlagen", "folierung", "regeln", "downloads", "kontakt"]
 
 
 def howto():
@@ -411,6 +411,45 @@ def sec_vorlagen():
 </section>'''
 
 
+def sec_folierung():
+    from PIL import Image
+    glas = [("02-grosses-schaufenster", "gross", "2290 × 1090 mm", "f-gross"),
+            ("01-glastuer", "tuer", "790 × 1870 mm", "f-tuer"),
+            ("03-kleines-schaufenster", "klein", "1035 × 725 mm", "f-klein")]
+    rows = []
+    for v, vname in (("a", "a-nur-logo"), ("b", "b-logo-und-leistungen")):
+        figs = []
+        for key, nk, size, cls in glas:
+            name = f"{key}-{vname if key[:2] != '03' else 'a-nur-logo'}.webp"
+            w, h = Image.open(ASSETS / "folierung/vorschau" / name).size
+            figs.append(f'<figure class="fol-glas {cls}"><img src="assets/folierung/vorschau/{name}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async">'
+                        f'<figcaption>{tx("span", "folierung." + nk, "tpl-name")} <span class="muted">{size}</span></figcaption></figure>')
+        rows.append(f'{tx("h3", "folierung." + v, "h3" + (" sub" if v == "b" else ""))}<div class="fol">{"".join(figs)}</div>')
+    pdf = ASSETS / "folierung/aurelia-beauty-folierung-ansicht.pdf"
+    zp = ASSETS / "folierung/aurelia-beauty-folierung-druckdaten.zip"
+    mats = "".join(f'<li data-i18n="folierung.m{i}">{e(g(f"folierung.m{i}"))}</li>' for i in range(1, 6))
+    return f'''
+<section id="folierung" class="section" aria-labelledby="folierung-h">
+  <header class="sec-head">{tx("h2", "folierung.title", "h2", ' id="folierung-h"')}{tx("p", "folierung.lead", "lead")}</header>
+  {tx("p", "folierung.note", "note")}
+  {rows[0]}
+  {rows[1]}
+  {tx("p", "folierung.klein_note", "note")}
+  <div class="fol-info">
+    <div>
+      {tx("p", "folierung.mat_title", "label small")}
+      <ul class="fol-mat">{mats}</ul>
+    </div>
+    <div class="printpack">
+      {tx("h3", "folierung.dl_title", "h3")}
+      {tx("p", "folierung.dl_text")}
+      <p><a class="btn" href="assets/folierung/{zp.name}" download>{ICON_DL}<span data-i18n="folierung.dl_zip">{e(g("folierung.dl_zip"))}</span><span class="btn-meta">ZIP, {size_fmt(zp.stat().st_size)}</span></a></p>
+      <p><a class="btn btn-quiet" href="assets/folierung/{pdf.name}" download>{ICON_DL}<span data-i18n="folierung.dl_pdf">{e(g("folierung.dl_pdf"))}</span><span class="btn-meta">PDF, {size_fmt(pdf.stat().st_size)}</span></a></p>
+    </div>
+  </div>
+</section>'''
+
+
 def sec_regeln():
     H = "lg-h"
     S = "lg-s"
@@ -518,7 +557,7 @@ def page():
         <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M10 3.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
       </button>
     </div>'''
-    body = "".join([sec_intro(), sec_logo(), sec_farben(), sec_typo(), sec_bild(), sec_ton(), sec_vorlagen(), sec_regeln(), sec_downloads(), sec_kontakt()])
+    body = "".join([sec_intro(), sec_logo(), sec_farben(), sec_typo(), sec_bild(), sec_ton(), sec_vorlagen(), sec_folierung(), sec_regeln(), sec_downloads(), sec_kontakt()])
     return f'''<!DOCTYPE html>
 <html lang="de-CH" data-theme="light">
 <head>

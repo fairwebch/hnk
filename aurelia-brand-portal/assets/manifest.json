@@ -1,7 +1,7 @@
 {
  "zip": {
   "path": "assets/aurelia-beauty-brand-assets.zip",
-  "bytes": 3233300
+  "bytes": 3287071
  },
  "print_zip": {
   "path": "assets/aurelia-beauty-druckpaket.zip",
@@ -532,6 +532,20 @@
    "name": "aurelia-beauty-visitenkarte-85x55.pdf",
    "ext": "PDF",
    "bytes": 41375
+  },
+  {
+   "path": "assets/folierung/aurelia-beauty-folierung-ansicht.pdf",
+   "group": "folierung",
+   "name": "aurelia-beauty-folierung-ansicht.pdf",
+   "ext": "PDF",
+   "bytes": 63088
+  },
+  {
+   "path": "assets/folierung/aurelia-beauty-folierung-druckdaten.zip",
+   "group": "folierung",
+   "name": "aurelia-beauty-folierung-druckdaten.zip",
+   "ext": "ZIP",
+   "bytes": 146901
   },
   {
    "path": "assets/favicon/apple-touch-icon.png",

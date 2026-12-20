@@ -26,6 +26,7 @@
       "bild": "Bildsprache",
       "ton": "Tonalität",
       "vorlagen": "Vorlagen",
+      "folierung": "Schaufenster",
       "regeln": "Do's & Don'ts",
       "downloads": "Downloads",
       "kontakt": "Kontakt"
@@ -225,6 +226,27 @@
       "tr_f": "85 × 55 mm. Zehn Felder für Stempel, die zehnte Behandlung ist das Geschenk.",
       "front_alt": "Alternative Vorderseite"
     },
+    "folierung": {
+      "title": "Schaufenster",
+      "lead": "Folie für Tür und Schaufenster im Mythen Center. Die Linien folgen dem Bild vom Eingang, die Farben der Palette 2.",
+      "note": "Entwurf zur Abstimmung. Wähle Variante A oder B. Danach misst die Werbetechnik vor Ort und druckt ein Muster.",
+      "a": "Variante A: nur Logo",
+      "b": "Variante B: Logo und Leistungen",
+      "tuer": "Glastür",
+      "gross": "Grosses Schaufenster",
+      "klein": "Kleines Schaufenster",
+      "klein_note": "Das kleine Schaufenster zeigt in beiden Varianten nur das Logo.",
+      "mat_title": "Material und Farben",
+      "m1": "Oben links bleibt klares Glas.",
+      "m2": "Sonst satinierte Milchglasfolie.",
+      "m3": "Fläche unten links in Olivgrau.",
+      "m4": "Bögen als Linie in Beige.",
+      "m5": "Logo in Tiefe, mit Weiss hinterlegt.",
+      "dl_title": "Für die Werbetechnik",
+      "dl_text": "Ein ZIP mit allen Dateien in 1:1, CMYK, 10 mm Beschnitt, Schneidekontur und Anleitung.",
+      "dl_zip": "Druckdaten Schaufenster",
+      "dl_pdf": "Ansicht als PDF"
+    },
     "regeln": {
       "title": "Do's & Don'ts",
       "lead": "Zehn Regeln, damit das Logo überall gleich wirkt. Links richtig, rechts falsch.",
@@ -272,7 +294,8 @@
       "print_text": "Ein ZIP mit allen Drucksachen als PDF, dem Logo als PDF und SVG, den Farbwerten und einer Anleitung für die Druckerei. Diese eine Datei reicht.",
       "print_btn": "Druckpaket herunterladen",
       "print_list": "Visitenkarte, Gutschein, Terminkarte, Treuekarte, Dankeskarte, Aufkleber",
-      "all_title": "Alle Dateien"
+      "all_title": "Alle Dateien",
+      "g_folierung": "Schaufenster"
     },
     "kontakt": {
       "title": "Kontakt",
@@ -310,6 +333,7 @@
       "bild": "Imagery",
       "ton": "Tone of voice",
       "vorlagen": "Templates",
+      "folierung": "Shop windows",
       "regeln": "Do's & Don'ts",
       "downloads": "Downloads",
       "kontakt": "Contact"
@@ -509,6 +533,27 @@
       "tr_f": "85 × 55 mm. Ten stamp fields, the tenth treatment is the gift.",
       "front_alt": "Alternative front"
     },
+    "folierung": {
+      "title": "Shop windows",
+      "lead": "Film for the door and the shop windows at Mythen Center. The lines follow the entrance picture, the colours follow Palette 2.",
+      "note": "Draft for approval. Choose variant A or B. The sign maker then measures on site and prints a sample.",
+      "a": "Variant A: logo only",
+      "b": "Variant B: logo and services",
+      "tuer": "Glass door",
+      "gross": "Large shop window",
+      "klein": "Small shop window",
+      "klein_note": "The small window shows only the logo in both variants.",
+      "mat_title": "Material and colours",
+      "m1": "Top left stays clear glass.",
+      "m2": "Everything else is satin frosted film.",
+      "m3": "Area at the bottom left in Olive grey.",
+      "m4": "Arcs as a line in Beige.",
+      "m5": "Logo in Depth, backed with white.",
+      "dl_title": "For the sign maker",
+      "dl_text": "One ZIP with all files at 1:1, CMYK, 10 mm bleed, cut contour and instructions.",
+      "dl_zip": "Shop window print files",
+      "dl_pdf": "Overview as PDF"
+    },
     "regeln": {
       "title": "Do's & Don'ts",
       "lead": "Ten rules so the logo looks the same everywhere. Right on the left, wrong on the right.",
@@ -556,7 +601,8 @@
       "print_text": "One ZIP with all print items as PDF, the logo as PDF and SVG, the colour values and a note for the printer. This one file is enough.",
       "print_btn": "Download print pack",
       "print_list": "Business card, voucher, appointment card, loyalty card, thank-you card, sticker",
-      "all_title": "All files"
+      "all_title": "All files",
+      "g_folierung": "Shop windows"
     },
     "kontakt": {
       "title": "Contact",

@@ -1,5 +1,11 @@
 # Changelog Brand Portal Aurelia Beauty
 
+## Runde 3, 20. 12. 2026: Schaufenster
+- Neue Sektion «Schaufenster» mit der Folierung für Glastür, grosses und kleines Schaufenster.
+- Linien wie das Bild vom Eingang, Farben aus Palette 2: oben links klares Glas, sonst Milchglasfolie, unten links Olivgrau, Bögen in Beige, Logo in Tiefe.
+- Variante A nur Logo, Variante B Logo und Leistungen. Natalija wählt.
+- Download für die Werbetechnik: Druckdaten 1:1 in CMYK mit 10 mm Beschnitt, Weiss-Unterdruck, CutContour, lesbar und gespiegelt, SVG, Anleitung. Dazu die Ansicht als PDF.
+
 ## Runde 2, 19. 12. 2026: QA und Feinschliff
 
 ### Neu

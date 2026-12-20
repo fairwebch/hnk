@@ -20,3 +20,4 @@ Erledigt aus dem Brand Board: Logo, Visitenkarte, Gutschein, Terminkarte, Treuek
 - [ ] **Druckerei und Papier**: Name der Druckerei, damit CMYK auf deren Profil abgestimmt wird (heute Näherungswerte).
 - [ ] **Druckprofil der Druckerei** (FOGRA39, PSO Coated v3 oder ein eigenes). Die Druck-PDFs sind CMYK mit 3 mm Beschnitt, aber kein zertifiziertes PDF/X. Für Digitaldruck reicht das meist, für Offset passt Fairweb die Dateien an das Profil an.
 - [ ] **Kopieren auf dem iPhone kurz testen**, sobald das Portal online ist: in «Farben» auf einen HEX-Wert tippen und in Notizen einfügen. In der Testumgebung lief es in einem iPhone-Profil, ein echtes iPhone war nicht verfügbar.
+- [ ] **Schaufenster: Variante A oder B** wählen (Sektion «Schaufenster»), danach Werbetechnik bestimmen, vor Ort messen lassen und Muster freigeben. Vorher mit der Verwaltung des Mythen Center klären, ob die Folierung erlaubt ist.

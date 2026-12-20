@@ -480,5 +480,51 @@ def main():
     print("ok")
 
 
-if __name__ == "__main__":
+
+
+# --- Brand Portal -------------------------------------------------------------------
+PORTAL_DIR = B.ASSETS / "folierung"
+PORTAL_ZIP = "aurelia-beauty-folierung-druckdaten.zip"
+PORTAL_PDF = "aurelia-beauty-folierung-ansicht.pdf"
+PX_PER_MM = 0.5
+
+
+def portal_previews():
+    """WebP je Glas und Variante für die Sektion «Schaufenster», alle im selben Massstab."""
+    import io
+    import pypdfium2 as pdfium
+    out = PORTAL_DIR / "vorschau"
+    out.mkdir(parents=True, exist_ok=True)
+    s = mm / 10
+    sizes = {}
+    for g in GLAESER:
+        for v in g["varianten"]:
+            vv = v
+            buf = io.BytesIO()
+            c = canvas.Canvas(buf, pagesize=(g["w"] * s, g["h"] * s))
+            draw_glass(c, g, s, False, vv == "b")
+            c.save()
+            page = pdfium.PdfDocument(buf.getvalue())[0]
+            img = page.render(scale=PX_PER_MM * 10 / (72 / 25.4)).to_pil().convert("RGB")
+            name = f"{g['key']}-{VARIANTE[v][0]}.webp"
+            img.save(out / name, "WEBP", quality=86)
+            sizes[name] = img.size
+    return sizes
+
+
+def to_portal():
+    """Kopiert Ansicht und Druckdaten ins Portal und erzeugt die Vorschaubilder."""
+    import shutil
     main()
+    if PORTAL_DIR.exists():
+        shutil.rmtree(PORTAL_DIR)
+    PORTAL_DIR.mkdir(parents=True)
+    shutil.copy(OUT / "aurelia-beauty-folierung-ansicht.pdf", PORTAL_DIR / PORTAL_PDF)
+    shutil.copy(OUT / f"aurelia-beauty-folierung-entwurf-{ENTWURF}.zip", PORTAL_DIR / PORTAL_ZIP)
+    return portal_previews()
+
+
+if __name__ == "__main__":
+    import sys
+    to_portal() if "--portal" in sys.argv else main()
+    print("portal" if "--portal" in sys.argv else "")

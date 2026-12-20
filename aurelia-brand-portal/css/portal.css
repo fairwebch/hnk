@@ -551,3 +551,22 @@ main { padding-inline: var(--s3); }
 .printpack .note { margin-top: 0; }
 .printpack .btn { margin: var(--s1) 0 0 !important; }
 .who-t { margin-bottom: var(--s3); }
+
+/* Schaufenster: alle Gläser im selben Massstab */
+.fol { display: grid; grid-template-columns: 79fr 103.5fr; grid-template-areas: "gross gross" "tuer klein"; gap: var(--s3) var(--s2); align-items: end; margin-top: var(--s2); }
+.fol-glas img { width: 100%; height: auto; border: 1px solid var(--line); }
+.fol-glas figcaption { margin-top: 0.5rem; font-size: var(--t-small); }
+.f-gross { grid-area: gross; }
+.f-tuer { grid-area: tuer; }
+.f-klein { grid-area: klein; }
+.fol > * { min-width: 0; }
+@media (min-width: 64em) {
+  .fol { grid-template-columns: 229fr 79fr 103.5fr; grid-template-areas: "gross tuer klein"; gap: var(--s3); }
+}
+.fol-info { display: grid; gap: var(--s4); margin-top: var(--s4); }
+.fol-mat { margin-top: var(--s1); padding-left: 1.25rem; list-style: disc; }
+.fol-mat li { margin-top: 0.25rem; }
+.fol-info .printpack { margin-top: 0; }
+.fol-info .btn { margin: var(--s1) 0 0 !important; }
+@media (min-width: 48em) { .fol-info { grid-template-columns: 1fr 1fr; } }
+#folierung .note + .h3 { margin-top: var(--s4); }

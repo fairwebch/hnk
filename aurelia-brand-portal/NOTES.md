@@ -177,3 +177,11 @@ Fali (zabilježeno, nije popravljeno):
 - **Razmaci:** svi razmaci u CSS-u su na 4 px mreži (8 px baza, 4 px pola koraka za unutarnje razmake gumba i liste). Vrijednosti tipa 0.35rem ili 0.6rem su zaokružene skriptom.
 - **«AI dashboard» provjera:** najbliže tome je bila sekcija Downloads (samo tablice). Sada počinje s jasnim blokom za tiskaru, a tablice su ispod. Ostale sekcije su urednički raspored (tekst, primjer, pravilo), bez metrika, ikona u krugovima i kartica sa sjenama.
 
+
+## 6. Runda 3: Schaufenster (folija za staklo)
+
+- Izvor: slika ulaza iz boarda (`tools/aurelia/board/ulaz-salona.jpg`) i Danijeva druga slika s maslinastom plohom. Linije i plohe izmjerene sa slike i preračunate u mm (`GLAESER` u `tools/aurelia/build_folierung.py`). Mjere stakla iz GPT nacrta (790 × 1870, 2290 × 1090, 1035 × 725), na licu mjesta ih treba izmjeriti.
+- Boje samo iz Palette 2: gore lijevo klar (bez folije), Milchglas, ploha dolje lijevo Olivgrau, lukovi Beige (umjesto zlata sa slike), logo Tiefe. Na slici je «BEAUTY STUDIO», ostao je pravi logo.
+- Varijanta A samo logo, B logo s uslugama (vrata i veliki izlog). Mali izlog uvijek samo logo, usluge bi bile ispod 12 mm.
+- Za tiskaru: Milchglas je materijal (spot «Milchglas», ne printa se), Weiss kao podloga ispod boja, CutContour 2 mm unutar stakla i uz vanjski rub luka, 10 mm Beschnitt, lesbar i gespiegelt, LIESMICH. Veliki izlog poprečno na rolu 1370 mm, bez spoja kroz logo.
+- Generator: `python3 tools/aurelia/build_folierung.py --portal` (piše u `tools/aurelia/folierung/` i `assets/folierung/`). `build_assets.py` ga poziva sam.

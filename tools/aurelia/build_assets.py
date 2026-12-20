@@ -426,6 +426,9 @@ if __name__ == "__main__":
     import build_print
     build_print.build(data)
     print("print")
+    import build_folierung
+    build_folierung.to_portal()
+    print("folierung")
     import build_index
     build_index.build()
     print("zip + manifest")

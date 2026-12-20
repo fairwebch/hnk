@@ -11,13 +11,13 @@ SKIP_DIRS = {"web", "vorschau"}
 GROUPS = [
     ("logo/svg", "logo"), ("logo/png", "logo"), ("logo/pdf", "logo"), ("logo/mockups", "mockups"),
     ("farben", "farben"), ("schriften", "schriften"), ("vorlagen/instagram", "instagram"),
-    ("vorlagen/druck", "druck"), ("favicon", "favicon"),
+    ("vorlagen/druck", "druck"), ("folierung", "folierung"), ("favicon", "favicon"),
 ]
 
 
 def files_for_zip():
     for p in sorted(ASSETS.rglob("*")):
-        if p.is_dir() or p.name in (ZIP_NAME, PRINT_ZIP) or p.name == "manifest.json":
+        if p.is_dir() or p.name in (ZIP_NAME, PRINT_ZIP, "aurelia-beauty-folierung-druckdaten.zip") or p.name == "manifest.json":
             continue
         rel = p.relative_to(ASSETS)
         if rel.parts[0] in SKIP_DIRS or (len(rel.parts) > 1 and rel.parts[1] in SKIP_DIRS):
