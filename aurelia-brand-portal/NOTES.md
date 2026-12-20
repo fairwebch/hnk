@@ -185,3 +185,10 @@ Fali (zabilježeno, nije popravljeno):
 - Varijanta A samo logo, B logo s uslugama (vrata i veliki izlog). Mali izlog uvijek samo logo, usluge bi bile ispod 12 mm.
 - Za tiskaru: Milchglas je materijal (spot «Milchglas», ne printa se), Weiss kao podloga ispod boja, CutContour 2 mm unutar stakla i uz vanjski rub luka, 10 mm Beschnitt, lesbar i gespiegelt, LIESMICH. Veliki izlog poprečno na rolu 1370 mm, bez spoja kroz logo.
 - Generator: `python3 tools/aurelia/build_folierung.py --portal` (piše u `tools/aurelia/folierung/` i `assets/folierung/`). `build_assets.py` ga poziva sam.
+
+## 7. Hosting: Netlify
+
+- Entscheid Dani, 20. 12. 2026: Netlify statt Vercel, ohne GitHub-Anbindung.
+- Projekt «aurelia-brand-portal», URL https://aurelia-brand-portal.netlify.app, Zugang offen (kein Passwort, kein Team-Login), noindex per Header und Meta.
+- Neuer Deploy: Ordner `aurelia-brand-portal` erneut hochladen (Netlify MCP deploy-site oder Drag and Drop unter app.netlify.com, Projekt, Deploys).
+- `vercel.json` und `.vercelignore` bleiben liegen, stören Netlify nicht.

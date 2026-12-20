@@ -36,3 +36,9 @@
 
 ## Runde 1, 19. 12. 2026
 - Erste Version des Portals mit Logo, Farben, Typografie, Vorlagen, Bildsprache, Regeln, Downloads und Kontakt, DE und EN, hell und dunkel.
+
+## 20. 12. 2026: Live auf Netlify
+
+- Portal ist online: https://aurelia-brand-portal.netlify.app (Netlify-Projekt «aurelia-brand-portal», ohne GitHub, Upload des Ordners).
+- `netlify.toml` neu: noindex-Header, Cache-Regeln, Weiterleitung der internen .md-Dateien auf die Startseite.
+- Live geprüft: 122 Links, alle Downloads 200, keine JS-Fehler, X-Robots-Tag noindex aktiv.
