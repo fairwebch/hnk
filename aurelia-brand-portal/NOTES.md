@@ -203,5 +203,5 @@ Fali (zabilježeno, nije popravljeno):
 - Wunsch der Kundin über Dani, 20. 12. 2026: an der Tür nur Öffnungszeiten nach Vereinbarung, Online-Termin und QR-Code. Dani: eine Variante mit, eine ohne QR.
 - Texte ohne du/Sie: «ÖFFNUNGSZEITEN / Nach Vereinbarung», «TERMIN ONLINE BUCHEN», Domain aureliabeauty.ch (von Dani).
 - Tür-Logo ohne Leistungen (die Tür soll nur diese Angaben tragen), Lage wie Variante A. Infoblock 70 mm unter dem Logo, Mitte X = Logo-Mitte.
-- QR zeigt auf die Startseite, weil noch kein Buchungslink bekannt ist. Empfehlung: später eine feste Adresse wie aureliabeauty.ch/termin auf das Buchungssystem weiterleiten, dann bleibt die Folie gültig.
+- QR zeigt direkt auf die Startseite https://aureliabeauty.ch. Entscheid Dani, 20. 12. 2026: dort ist gleich der Button für den Termin, keine eigene /termin-Adresse.
 - QR-Mitte liegt ca. 950 mm unter der Glasoberkante, also etwa 1 m über Boden. Vor Ort prüfen.

@@ -24,4 +24,4 @@ Erledigt aus dem Brand Board: Logo, Visitenkarte, Gutschein, Terminkarte, Treuek
 
 - [ ] Netlify: Badge «Powered by Netlify» unten rechts prüfen und, falls gewünscht, in den Projekteinstellungen entfernen. Eigene Domain (z. B. brand.<domain>) erst nach Antwort von Natalija zur Domain.
 
-- [ ] Tür: mit oder ohne QR-Code wählen. Buchungslink von Natalija klären; wenn möglich aureliabeauty.ch/termin als feste Weiterleitung einrichten und QR darauf umstellen (vor dem Druck). Muster vor Ort mit dem Handy scannen.
+- [ ] Tür: mit oder ohne QR-Code wählen. QR führt bewusst direkt auf https://aureliabeauty.ch (dort gleich der Button für den Termin, Entscheid Dani 20. 12. 2026). Muster vor Ort mit dem Handy scannen.
