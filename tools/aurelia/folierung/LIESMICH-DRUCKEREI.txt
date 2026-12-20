@@ -1,0 +1,39 @@
+AURELIA BEAUTY, FOLIERUNG DER GLASFLAECHEN, ENTWURF 05, 20.12.2026
+Mythen Center Schwyz, Mythencenterstrasse 18, 6438 Ibach
+Zur Abstimmung. Erst nach Masskontrolle und Freigabe des Musters produzieren.
+
+GLASFLAECHEN (Glas ohne Rahmen, mm, Bezug obere linke Glasecke)
+  01 Glastür: 790 x 1870, Logobreite 526, Linie 5, Varianten A (nur Logo) und B (Logo und Leistungen)
+  02 Grosses Schaufenster: 2290 x 1090, Logobreite 1000, Linie 6, Varianten A (nur Logo) und B (Logo und Leistungen)
+  03 Kleines Schaufenster: 1035 x 725, Logobreite 452, Linie 4, nur Variante A (nur Logo)
+
+VERFAHREN
+  Empfohlen: Milchglasfolie (satiniert) digital bedrucken und konturschneiden. Der Milchglas-Effekt ist das Material, nicht gedruckt. Sonderfarbe «Milchglas» zeigt nur die Fläche der Folie und wird nicht in CMYK gedruckt. Alternative: klare Folie mit Weiss als Mattierung, dann «Milchglas» = Weiss reduziert.
+
+EBENEN UND SONDERFARBEN
+  Milchglas: Folienfläche. Oben links ausserhalb des Bogens bleibt klares Glas. Weiss: Unterdruck unter Olivgrau, Linien und Logo, auf Überdrucken, damit die Farben auch bei Licht von innen deckend wirken. Linie-Beige: Bögen, CMYK 13 / 17 / 33 / 0. Olivgrau und Tiefe in CMYK. CutContour: Folienkante 2 mm innerhalb des Glases und Trennschnitt zum klaren Glas an der Aussenkante der Linie. 0.25 pt, Überdrucken.
+
+DATEIEN
+  1:1, TrimBox = Glasmass, 10 mm Beschnitt. Logo und Schrift in Pfaden. Je Datei «lesbar-aussen» und «gespiegelt-innen». SVG in mm zum Bearbeiten.
+
+01 MONTAGESEITE
+  Empfohlen auf der Korridorseite (aussen), lesbare Dateien. So liegt der Druck vorne und die Farben sind am klarsten. Bei Montage innen: Konterdruck auf klarer Folie, gespiegelte Dateien, Weiss als letzte Schicht. Bedruckte Milchglasfolie innen wirkt von aussen matt.
+
+02 ROLLENBREITE UND NÄHTE
+  Grosses Schaufenster quer verarbeiten: 1090 mm plus Beschnitt passt auf eine 1370er Rolle, so gibt es keine Naht durch das Logo. Tür und kleines Schaufenster passen ohne Naht.
+
+03 VOR ORT UND MUSTER
+  Glas ohne Rahmen messen, Türgriff, Schloss und Beschläge aussparen. Muster in Originalgrösse bei Ladenlicht prüfen, erst nach Freigabe drucken. Beschriftung vorab mit der Verwaltung des Mythen Center abstimmen.
+
+DATEIEN IN druckdaten/
+  <glas>-<variante>-lesbar-aussen.pdf     Montage aussen, ungespiegelt
+  <glas>-<variante>-gespiegelt-innen.pdf  Konterdruck, Montage innen
+  <glas>-<variante>.svg                   bearbeitbar, RGB, Ebenen getrennt
+
+FARBEN (Palette 2 des Brand Portals)
+  Olivgrau  #7F7F65  CMYK 51 / 41 / 67 / 15
+  Beige     #DDCDB0  CMYK 13 / 17 / 33 / 0
+  Tiefe     #3A3A2E  CMYK 65 / 60 / 82 / 72
+
+KONTAKT
+  Natalija Rajkovic, Aurelia Beauty, 076 543 21 32
