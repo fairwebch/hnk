@@ -8,7 +8,7 @@ Board je preuzet iz Danijevog artefakta «Aurelia Beauty Brand Board · Paleta 2
 
 - **Logo u dva reda:** AURELIA i BEAUTY **iste veličine** (prije sam BEAUTY stavio na 50 %, pogrešno). Razmak redova 1.1, podnaslov DM Sans 500 na 0.168 veličine loga, sperrung 0.3em, kao `.bc-logo` u boardu.
 - **Vizitka, Gutschein, Terminkarte, Treuekarte, Dankeskarte, Aufkleber:** prenesene iz boarda 1 : 1 (raspored, cqw mjere pretvorene u mm, tekstovi). Treuekarte je nova u portalu, Dankeskarte je sada A6 položeno (148 × 105) kao u boardu.
-- **Pravi podaci iz boarda:** Natalija Rajkovic, Mythen Center Schwyz, Mythencenterstrasse 18, 6438 Ibach, 076 543 21 32, aureliabeauty.ch. QR iz boarda vodi na `https://aureliabeauty.ch/termin` (provjereno dekodiranjem iz PDF-a).
+- **Pravi podaci iz boarda:** Natalija Rajkovic, Mythen Center Schwyz, Mythencenterstrasse 18, 6438 Ibach, 076 543 21 32, aureliabeauty.ch. QR iz boarda vodi na `https://aureliabeauty.ch/termin` (provjereno dekodiranjem iz PDF-a). **Ažurirano 21. 12. 2026:** po odluci Danija svi QR kodovi vode samo na `https://aureliabeauty.ch`; kod se generira u `build_print.py` (QR_URL).
 - **Tamna boja za tisak Nacht #2A2B22** dolazi iz boarda (prednje strane tiskovina, tamna verzija boarda). Nije u paleti od šest boja iz briefa, zato je u portalu navedena kao posebna boja samo za tisak.
 - **Du umjesto Sie:** board kaže da se klijenticama obraća s du. Tonalität, primjeri i Instagram predlošci prebačeni na du. Tekstovi za Fairweb/tiskaru (kontakt u portalu) ostaju u Sie.
 - **«Logo auf Foto»** je sada vizualizacija ulaza iz boarda. Na slici je natpis još u zlatu (paleta 1), u portalu to piše ispod slike.

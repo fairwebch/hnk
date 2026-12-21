@@ -59,3 +59,8 @@
 
 - Terminkarte Vorderseite: «AURELIA BEAUTY» ohne «IBACH».
 - Treuekarte: 12 Stempelfelder statt 10, das 12. Feld «20 %» statt «GESCHENK». Vorderseite «12 BEHANDLUNGEN · 20 % RABATT», Rückseite «Jede Behandlung ein Stempel · die 12. mit 20 % Rabatt». Raster mittig über der Fusszeile.
+
+## 21. 12. 2026: QR nur auf die Domain
+
+- QR-Code auf Visitenkarte und Gutschein führt neu auf https://aureliabeauty.ch statt auf /termin (Entscheid Dani). Code wird im Generator erzeugt, nicht mehr aus dem Board übernommen. Dekodiert geprüft.
+- Hinweis im Portal bei «Vorlagen» angepasst (DE und EN).

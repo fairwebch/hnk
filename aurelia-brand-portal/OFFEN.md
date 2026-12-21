@@ -11,7 +11,7 @@ Erledigt aus dem Brand Board: Logo, Visitenkarte, Gutschein, Terminkarte, Treuek
   - Arbeitsplatz im Studio, Querformat 3 : 2
   - Bei Gesichtern: schriftliche Einwilligung der Kundin
 - [ ] **Domain aureliabeauty.ch reservieren** (laut Board noch frei, aber nicht reserviert) und aurelia-beauty.ch als Weiterleitung. Die Karten drucken diese Adresse schon.
-- [ ] **Buchungslink bestätigen.** Der QR auf Visitenkarte und Gutschein führt auf aureliabeauty.ch/termin. Diese Seite muss es geben, oder der QR wird mit dem echten Link neu erzeugt.
+- [x] **QR-Ziel.** Alle QR-Codes (Visitenkarte, Gutschein, Tür) führen auf https://aureliabeauty.ch. Entscheid Dani, 21. 12. 2026; dort ist gleich der Button für den Termin.
 - [ ] **Instagram-Handle** prüfen und sichern (Vorschlag im Board: @aureliabeauty.ch oder @aureliabeauty.ibach). Er steht noch auf keiner Karte.
 - [ ] **Telefonnummer 076 543 21 32** vor dem Druck noch einmal bestätigen.
 - [ ] **Öffnungszeiten** für Instagram Post 3 (`[Zeiten eintragen]`).

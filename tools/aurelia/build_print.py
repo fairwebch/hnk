@@ -43,7 +43,7 @@ NAME = "Natalija Rajkovic"
 ADDR = ["Mythen Center Schwyz", "Mythencenterstrasse 18", "6438 Ibach"]
 PHONE = "076 543 21 32"
 WEB = "aureliabeauty.ch"
-QR_SVG = B.HERE / "board/qr-termin.svg"  # from the board, points to aureliabeauty.ch/termin
+QR_URL = "https://aureliabeauty.ch"  # Entscheid Dani 21. 12. 2026: QR nur auf die Domain (Board hatte /termin)
 
 # Print-only dark colour from the board (.bc.front, .gv.front, .px-dark)
 NACHT_RGB = (0x2A, 0x2B, 0x22)
@@ -189,24 +189,24 @@ class Doc:
         renderPDF.draw(dr, self.c, x, top - size)
 
     def qr(self, x, top, size, key, pad, frame=True):
-        """QR from the board's SVG (horizontal runs of 1 module), framed like the board."""
-        import re
-        d = re.search(r' d="([^"]+)"', QR_SVG.read_text()).group(1)
-        tokens = re.findall(r"[Mmh]|-?[\d.]+", d)
-        cx = cy = 0.0
-        runs = []
-        i = 0
-        while i < len(tokens):
-            t = tokens[i]
-            if t == "M":
-                cx, cy = float(tokens[i + 1]), float(tokens[i + 2]); i += 3
-            elif t == "m":
-                cx += float(tokens[i + 1]); cy += float(tokens[i + 2]); i += 3
-            elif t == "h":
-                dx = float(tokens[i + 1]); runs.append((cx, cy - 0.5, dx)); cx += dx; i += 2
-            else:
-                i += 1
-        n = 31  # viewBox 248 / scale 8
+        """QR auf QR_URL (Entscheid Dani: nur die Domain), framed like the board."""
+        import qrcode
+        q = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=1)
+        q.add_data(QR_URL)
+        q.make(fit=True)
+        m = q.get_matrix()
+        n = len(m)
+        runs = []  # horizontal runs, so a RIP shows no hairlines between modules
+        for cy, row in enumerate(m):
+            cx = 0
+            while cx < n:
+                if row[cx]:
+                    start = cx
+                    while cx < n and row[cx]:
+                        cx += 1
+                    runs.append((start, cy, cx - start))
+                else:
+                    cx += 1
         c = self.c
         if frame:
             c.setStrokeColor(cmyk(key))

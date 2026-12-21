@@ -40,7 +40,7 @@ Druckdaten
   - Schriften eingebettet (Italiana, DM Sans), Logo in Pfaden
   - Aufkleber: Schnittkontur als Sonderfarbe CutContour, ueberdruckend
   - Papier laut Brand Board: matt 350 g, alles in einer Bestellung
-  - QR-Code auf Visitenkarte und Gutschein fuehrt auf https://aureliabeauty.ch/termin
+  - QR-Code auf Visitenkarte und Gutschein fuehrt auf https://aureliabeauty.ch
 
 Farben (CMYK sind Naeherungswerte aus sRGB, bitte auf Ihr Papier abstimmen)
   Nacht   #2A2B22  CMYK 67 61 75 82   dunkle Vorderseiten
