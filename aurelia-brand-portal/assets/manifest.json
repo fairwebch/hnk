@@ -1,11 +1,11 @@
 {
  "zip": {
   "path": "assets/aurelia-beauty-brand-assets.zip",
-  "bytes": 3315370
+  "bytes": 3315300
  },
  "print_zip": {
   "path": "assets/aurelia-beauty-druckpaket.zip",
-  "bytes": 211105
+  "bytes": 211033
  },
  "files": [
   {
@@ -517,14 +517,14 @@
    "group": "druck",
    "name": "aurelia-beauty-terminkarte-85x55.pdf",
    "ext": "PDF",
-   "bytes": 28198
+   "bytes": 28159
   },
   {
    "path": "assets/vorlagen/druck/aurelia-beauty-treuekarte-85x55.pdf",
    "group": "druck",
    "name": "aurelia-beauty-treuekarte-85x55.pdf",
    "ext": "PDF",
-   "bytes": 29078
+   "bytes": 29154
   },
   {
    "path": "assets/vorlagen/druck/aurelia-beauty-visitenkarte-85x55.pdf",
@@ -545,7 +545,7 @@
    "group": "folierung",
    "name": "aurelia-beauty-folierung-druckdaten.zip",
    "ext": "ZIP",
-   "bytes": 314131
+   "bytes": 314144
   },
   {
    "path": "assets/favicon/apple-touch-icon.png",

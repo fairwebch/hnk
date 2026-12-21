@@ -54,3 +54,8 @@
 - Tür neu in zwei Varianten: Logo mit «Öffnungszeiten / Nach Vereinbarung» und «Termin online buchen», einmal mit QR-Code und aureliabeauty.ch, einmal nur mit aureliabeauty.ch.
 - QR-Code 84 mm inkl. Ruhezone, Tiefe auf deckendem Weiss, Fehlerkorrektur M, führt auf https://aureliabeauty.ch. Dekodiert geprüft.
 - Tür und Schaufenster frei kombinierbar. Ansicht-PDF, Druckdaten-ZIP, LIESMICH und Portal-Sektion «Schaufenster» angepasst.
+
+## 21. 12. 2026: Terminkarte und Treuekarte
+
+- Terminkarte Vorderseite: «AURELIA BEAUTY» ohne «IBACH».
+- Treuekarte: 12 Stempelfelder statt 10, das 12. Feld «20 %» statt «GESCHENK». Vorderseite «12 BEHANDLUNGEN · 20 % RABATT», Rückseite «Jede Behandlung ein Stempel · die 12. mit 20 % Rabatt». Raster mittig über der Fusszeile.

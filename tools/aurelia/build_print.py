@@ -342,7 +342,7 @@ def terminkarte():
     d = Doc(OUT["dir"] / "aurelia-beauty-terminkarte-85x55.pdf", 85, 55, "Terminkarte Aurelia Beauty")
     W, H = d.w, d.h
     cq = 0.85 * mm
-    _px_front(d, "TERMIN", "AURELIA BEAUTY · IBACH", cq)
+    _px_front(d, "TERMIN", "AURELIA BEAUTY", cq)
     d.new_page()
     d.bg("beige")
     px, py = 7 * cq, 6 * cq
@@ -365,23 +365,29 @@ def treuekarte():
     d = Doc(OUT["dir"] / "aurelia-beauty-treuekarte-85x55.pdf", 85, 55, "Treuekarte Aurelia Beauty")
     W, H = d.w, d.h
     cq = 0.85 * mm
-    _px_front(d, "TREUE", "10 BEHANDLUNGEN · 1 GESCHENK", cq)
+    _px_front(d, "TREUE", "12 BEHANDLUNGEN · 20 % RABATT", cq)
     d.new_page()
     d.bg("beige")
     px, py = 6 * cq, 5 * cq
     r = 6 * cq
     gap = 2.6 * cq
-    colw = ((W - 2 * px) - 4 * gap) / 5
+    n_col = 6  # 12 Felder, das 12. mit 20 % Rabatt (Entscheid Dani, 21. 12. 2026)
+    gap = 1.6 * cq
+    r = min(r, ((W - 2 * px) - (n_col - 1) * gap) / n_col / 2)
+    colw = ((W - 2 * px) - (n_col - 1) * gap) / n_col
     c = d.c
-    for i in range(10):
-        row, col = divmod(i, 5)
+    for i in range(12):
+        row, col = divmod(i, n_col)
         cx = px + col * (colw + gap) + colw / 2
-        cy = H - py - r - row * (2 * r + gap)
-        if i == 9:
+        foot_top = py + 2.1 * cq * 1.6  # Oberkante Fusszeile
+        grid_h = 2 * (2 * r) + gap
+        top0 = H - ((H - foot_top) - grid_h) / 2 + 0.6 * cq  # Raster mittig über der Fusszeile
+        cy = top0 - r - row * (2 * r + gap)
+        if i == 11:
             c.setFillColor(cmyk("text"))
             c.circle(cx, cy, r, stroke=0, fill=1)
-            gf = 1.5 * cq  # board: 2.2cqw, set smaller so the word fits the circle
-            d.text("GESCHENK", cx, cy - 0.35 * gf, gf, "beige", "DMSans-Medium", 0.1, "middle")
+            gf = 3.6 * cq
+            d.text("20 %", cx, cy - 0.35 * gf, gf, "beige", "Italiana", 0, "middle")
         else:
             c.setStrokeColor(cmyk(("text", "beige", 0.85)))
             c.setLineWidth(0.26 * mm)
@@ -389,7 +395,7 @@ def treuekarte():
             nf = 4.6 * cq
             d.text(str(i + 1), cx, cy - 0.35 * nf, nf, ("text", "beige", 0.85), "Italiana", 0, "middle")
     foot = 2.1 * cq
-    d.text("Jede Behandlung ein Stempel · die 10. ist unser Dankeschön", W / 2, py + 0.4 * foot, foot,
+    d.text("Jede Behandlung ein Stempel · die 12. mit 20 % Rabatt", W / 2, py + 0.4 * foot, foot,
            ("text", "beige", 0.8), tracking=0.06, anchor="middle")
     d.save()
 
