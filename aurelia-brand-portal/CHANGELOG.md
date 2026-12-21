@@ -64,3 +64,8 @@
 
 - QR-Code auf Visitenkarte und Gutschein führt neu auf https://aureliabeauty.ch statt auf /termin (Entscheid Dani). Code wird im Generator erzeugt, nicht mehr aus dem Board übernommen. Dekodiert geprüft.
 - Hinweis im Portal bei «Vorlagen» angepasst (DE und EN).
+
+## 21. 12. 2026: Aufkleber und Instagram-Profilbild
+
+- Aufkleber rund 50 mm: nur noch das Logo, mittig, ohne «IBACH».
+- Neu: Instagram-Profilbild 1080 × 1080 wie der Aufkleber (Ring bei 88 % des Radius, Logo zweizeilig, 59 % Breite), dunkel und hell, je SVG und PNG, in «Vorlagen» und im ZIP «Alles herunterladen».

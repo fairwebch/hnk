@@ -442,14 +442,8 @@ def sticker():
     c.circle(W / 2, H / 2, W / 2 * 0.88, stroke=1, fill=0)
     _, lw, lh, _ = B.logo_runs("stacked_plain")
     k = 12 * cq / 100
-    sf = 3.4 * cq
-    gap = 2 * cq
-    F = 12 * cq
-    below = 0.211 * F + gap + 1.141 * sf  # BEAUTY baseline -> IBACH baseline
-    tot = lh * k + below
-    top = H / 2 + tot / 2
+    top = H / 2 + lh * k / 2  # nur Logo, mittig (ohne IBACH, Entscheid Dani 21. 12. 2026)
     d.logo("stacked_plain", W / 2, top, lw * k, "beige")
-    d.text("IBACH", W / 2, top - lh * k - below, sf, ("beige", "nacht", 0.9), "DMSans-Medium", 0.3, "middle")
     if MODE["cmyk"]:
         c.setStrokeColor(CUT)
         c.setStrokeOverprint(True)

@@ -381,6 +381,32 @@ def instagram_templates():
     return [o[0] for o in out]
 
 
+def instagram_profile():
+    """Profilbild wie der runde Aufkleber: Ring bei 88 % des Radius, Logo zweizeilig ohne Leistungen,
+    Logobreite 59 % des Durchmessers. Instagram schneidet das Quadrat rund zu."""
+    W = 1080
+    mix = lambda f, b, a: "#%02X%02X%02X" % tuple(round(int(f[i:i + 2], 16) * a + int(b[i:i + 2], 16) * (1 - a))
+                                                  for i in (1, 3, 5))
+    nacht = "#2A2B22"  # Druck-Dunkel aus dem Board, wie Aufkleber und Karten
+    specs = [("instagram-profilbild-dunkel", nacht, HEX["beige"], mix(HEX["beige"], nacht, 0.45), "Instagram Profilbild, dunkel"),
+             ("instagram-profilbild-hell", HEX["creme"], HEX["tief"], mix(HEX["tief"], HEX["creme"], 0.35), "Instagram Profilbild, hell")]
+    d = ASSETS / "vorlagen/instagram"
+    names = []
+    for name, bg, fg, ring, title in specs:
+        _, lw, lh = B.logo_group("stacked_plain", fg, W / 2, 0, target_width=W * 0.5924)
+        logo, lw, lh = B.logo_group("stacked_plain", fg, W / 2, (W - lh) / 2, target_width=W * 0.5924)
+        inner = (f'<rect width="{W}" height="{W}" fill="{bg}"/>'
+                 f'<circle cx="{W / 2}" cy="{W / 2}" r="{W / 2 * 0.88:.1f}" fill="none" stroke="{ring}" stroke-width="{W * 0.0052:.1f}"/>{logo}')
+        svg = svg_doc(W, W, inner, title)
+        (d / f"{name}.svg").write_text(svg)
+        png_from_svg(svg, d / f"{name}.png")
+        im = Image.open(d / f"{name}.png").convert("RGB")
+        im.thumbnail((540, 540))
+        im.save(ASSETS / "vorlagen/vorschau" / f"{name}.webp", "WEBP", quality=86)
+        names.append(name)
+    return names
+
+
 # ---------------------------------------------------------------- mockups
 def build_mockups():
     C = HEX
@@ -421,6 +447,7 @@ if __name__ == "__main__":
     print("fonts")
     names = instagram_templates()
     print("instagram", names)
+    print("profilbild", instagram_profile())
     build_mockups()
     print("mockups")
     import build_print

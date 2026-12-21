@@ -1,11 +1,11 @@
 {
  "zip": {
   "path": "assets/aurelia-beauty-brand-assets.zip",
-  "bytes": 3314769
+  "bytes": 3417262
  },
  "print_zip": {
   "path": "assets/aurelia-beauty-druckpaket.zip",
-  "bytes": 210498
+  "bytes": 202211
  },
  "files": [
   {
@@ -450,6 +450,34 @@
    "bytes": 1727
   },
   {
+   "path": "assets/vorlagen/instagram/instagram-profilbild-dunkel.png",
+   "group": "instagram",
+   "name": "instagram-profilbild-dunkel.png",
+   "ext": "PNG",
+   "bytes": 57058
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-profilbild-dunkel.svg",
+   "group": "instagram",
+   "name": "instagram-profilbild-dunkel.svg",
+   "ext": "SVG",
+   "bytes": 2403
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-profilbild-hell.png",
+   "group": "instagram",
+   "name": "instagram-profilbild-hell.png",
+   "ext": "PNG",
+   "bytes": 55289
+  },
+  {
+   "path": "assets/vorlagen/instagram/instagram-profilbild-hell.svg",
+   "group": "instagram",
+   "name": "instagram-profilbild-hell.svg",
+   "ext": "SVG",
+   "bytes": 2401
+  },
+  {
    "path": "assets/vorlagen/instagram/instagram-story-1-foto.png",
    "group": "instagram",
    "name": "instagram-story-1-foto.png",
@@ -510,7 +538,7 @@
    "group": "druck",
    "name": "aurelia-beauty-sticker-rund-50mm.pdf",
    "ext": "PDF",
-   "bytes": 13105
+   "bytes": 4468
   },
   {
    "path": "assets/vorlagen/druck/aurelia-beauty-terminkarte-85x55.pdf",
@@ -545,7 +573,7 @@
    "group": "folierung",
    "name": "aurelia-beauty-folierung-druckdaten.zip",
    "ext": "ZIP",
-   "bytes": 314141
+   "bytes": 314142
   },
   {
    "path": "assets/favicon/apple-touch-icon.png",

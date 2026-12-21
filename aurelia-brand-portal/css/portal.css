@@ -572,3 +572,4 @@ main { padding-inline: var(--s3); }
 .fol-info .btn { margin: var(--s1) 0 0 !important; }
 @media (min-width: 48em) { .fol-info { grid-template-columns: 1fr 1fr; } }
 #folierung .note + .h3 { margin-top: var(--s4); }
+.tpls.profil img { border-radius: 50%; }

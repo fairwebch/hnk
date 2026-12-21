@@ -371,6 +371,7 @@ def sec_vorlagen():
                 f'{dl(f"assets/vorlagen/instagram/{name}.svg", "SVG")} {dl(f"assets/vorlagen/instagram/{name}.png", "PNG")}</span></figcaption></figure>')
     posts = ig("instagram-post-1-ankuendigung", "post1", 540, 540) + ig("instagram-post-2-foto", "post2", 540, 540) + ig("instagram-post-3-info-dunkel", "post3", 540, 540)
     stories = ig("instagram-story-1-foto", "story1", 540, 960) + ig("instagram-story-2-termine", "story2", 540, 960) + ig("instagram-story-3-buchen-dunkel", "story3", 540, 960)
+    profil = ig("instagram-profilbild-dunkel", "profil1", 540, 540) + ig("instagram-profilbild-hell", "profil2", 540, 540)
     prints = [("vk", "aurelia-beauty-visitenkarte-85x55", "card"), ("gs", "aurelia-beauty-gutschein-dl-210x99", "dl"),
               ("tk", "aurelia-beauty-terminkarte-85x55", "card"), ("tr", "aurelia-beauty-treuekarte-85x55", "card"),
               ("dk", "aurelia-beauty-dankeskarte-a6", "a6"), ("st", "aurelia-beauty-sticker-rund-50mm", "round")]
@@ -405,6 +406,8 @@ def sec_vorlagen():
   <div class="tpls posts">{posts}</div>
   {tx("p", "vorlagen.story", "label small")}
   <div class="tpls stories">{stories}</div>
+  {tx("p", "vorlagen.profil", "label small")}
+  <div class="tpls posts profil">{profil}</div>
   {tx("h3", "vorlagen.print_title", "h3 sub")}
   {tx("p", "vorlagen.print_note", "note")}
   <div class="prints">{"".join(cards)}</div>

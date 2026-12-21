@@ -224,7 +224,10 @@
       "back": "Rückseite",
       "tr": "Treuekarte",
       "tr_f": "85 × 55 mm. Zwölf Felder für Stempel, die zwölfte Behandlung gibt 20 % Rabatt.",
-      "front_alt": "Alternative Vorderseite"
+      "front_alt": "Alternative Vorderseite",
+      "profil": "Profilbild 1080 × 1080, Instagram zeigt es rund",
+      "profil1": "Dunkel, wie der Aufkleber",
+      "profil2": "Hell"
     },
     "folierung": {
       "title": "Schaufenster",
@@ -533,7 +536,10 @@
       "back": "Back",
       "tr": "Loyalty card",
       "tr_f": "85 × 55 mm. Twelve stamp fields, the twelfth treatment comes with 20 % off.",
-      "front_alt": "Alternative front"
+      "front_alt": "Alternative front",
+      "profil": "Profile picture 1080 × 1080, Instagram shows it round",
+      "profil1": "Dark, like the sticker",
+      "profil2": "Light"
     },
     "folierung": {
       "title": "Shop windows",
